@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c0392b">
+<title>Español A1→B1</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f7f5f2;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3e0db;--acc:#c0392b;--acc2:#f6e7e4;--ok:#1e8a4c;--okbg:#e5f4ea;--bad:#c62828;--badbg:#fbe9e9;--warn:#9a6700;--warnbg:#fff4d6;--r:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1e1e1e;--ink:#ececec;--mute:#9a9a9f;--line:#333;--acc:#ff6b5b;--acc2:#3a2220;--ok:#5fd38d;--okbg:#17301f;--bad:#ff7b7b;--badbg:#3a1c1c;--warn:#f2c14e;--warnbg:#352a10}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 16px}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.ghost{border-color:transparent;background:transparent}
+button:disabled{opacity:.5;cursor:default}
+input[type=text],textarea,select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px}
+input[type=text]:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:-1px}
+.wrap{max-width:720px;margin:0 auto;padding:12px 16px 96px}
+header.top{display:flex;align-items:center;gap:8px;padding:10px 16px;max-width:720px;margin:0 auto}
+header.top h1{font-size:18px;margin:0;flex:1;font-weight:600}
+nav.tabs{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav.tabs button{border:0;border-radius:0;background:none;flex:1;max-width:180px;padding:10px 4px;font-size:13px;color:var(--mute)}
+nav.tabs button.on{color:var(--acc);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:12px 0}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mute{color:var(--mute)}.small{font-size:13px}
+.big{font-size:22px;font-weight:600}
+.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--acc2);color:var(--acc)}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.grey{background:var(--line);color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--acc)}
+.unit{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.unit:last-child{border-bottom:0}.unit .t{flex:1;min-width:0}.unit .t b{font-weight:500}
+.theory h3{margin:18px 0 6px;font-size:17px}.theory table{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px}
+.theory td,.theory th{border:1px solid var(--line);padding:6px 8px;text-align:left}.theory th{background:var(--bg);font-weight:600}
+.theory .ex{padding:8px 12px;border-left:3px solid var(--acc);background:var(--bg);margin:8px 0}
+.theory em{font-style:normal;color:var(--acc);font-weight:500}
+.q{font-size:19px;margin:6px 0 14px;line-height:1.5}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px}
+.opt.ok,.chip.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.opt.bad,.chip.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.chip{padding:6px 12px;margin:4px;border-radius:999px}
+.fb{border-radius:10px;padding:10px 14px;margin:12px 0}
+.fb.ok{background:var(--okbg);color:var(--ok)}.fb.bad{background:var(--badbg);color:var(--bad)}.fb.warn{background:var(--warnbg);color:var(--warn)}
+.fb .exp{color:var(--ink);margin-top:4px;font-size:15px}
+.gap{display:inline-block;min-width:80px;border:0;border-bottom:2px solid var(--mute);border-radius:0;padding:0 6px;margin:0 2px;background:transparent;text-align:center}
+input.gapin{display:inline-block;width:auto;min-width:90px;padding:2px 6px;margin:2px;border-radius:6px}
+.keys{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px}.keys button{padding:4px 10px;font-size:15px}
+.sesbar{display:flex;align-items:center;gap:10px;margin:4px 0 8px}.sesbar .bar{flex:1}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.stat b{display:block;font-size:22px}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;font-size:14px;z-index:9;max-width:90%}
+.speak{border:0;background:none;padding:2px 6px;font-size:18px;color:var(--acc)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:8px}.match button{text-align:left}
+.match button.sel{outline:2px solid var(--acc)}.match button.done{opacity:.4}
+.heat{display:flex;gap:3px;flex-wrap:wrap}.heat i{width:12px;height:12px;border-radius:3px;background:var(--line)}
+.lvl{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.04em}
+.sticky-actions{position:sticky;bottom:60px;background:linear-gradient(transparent,var(--bg) 30%);padding-top:16px}
+details summary{cursor:pointer}
+label{display:block;margin:8px 0}
+label.chip,label.row{display:inline-flex}
+</style>
+</head>
+<body>
+<header class="top"><h1 id="title">Español A1→B1</h1><span id="sync" class="small mute"></span></header>
+<main class="wrap" id="view"></main>
+<nav class="tabs" id="tabs">
+  <button data-go="home">Сегодня</button>
+  <button data-go="course">Курс</button>
+  <button data-go="drill">Тренажёр</button>
+  <button data-go="stats">Прогресс</button>
+  <button data-go="settings">Настройки</button>
+</nav>
+<script src="js/config.js"></script>
+<script src="js/conj.js"></script>
+<script src="js/app.js"></script>
+<script src="js/dict.js"></script>
+</body>
+</html>

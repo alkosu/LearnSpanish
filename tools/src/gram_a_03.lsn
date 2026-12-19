@@ -1,0 +1,324 @@
+@id g-a-17
+@level A1
+@title Los posesivos I (mi, tu, su…)
+@ru Притяжательные: краткие формы
+# Формы перед существительным
+| | один предмет | несколько |
+| yo | mi | mis |
+| tú | tu | tus |
+| él, ella, usted | su | sus |
+| nosotros | nuestro, nuestra | nuestros, nuestras |
+| vosotros | vuestro, vuestra | vuestros, vuestras |
+| ellos, ellas, ustedes | su | sus |
+Согласуются с тем, **чем владеют**, а не с владельцем: *nuestra casa, nuestros hijos*.
+> Mi hermana vive en Moscú. | Моя сестра живёт в Москве.
+> Nuestros vecinos son muy amables. | Наши соседи очень любезные.
+! *Su* многозначно: его, её, их, ваш (usted). Для ясности: *el coche de Ana*, *la casa de ellos*.
+! Нет аналога русского «свой»: *Juan quiere a su madre* — «Хуан любит свою маму».
+*Tu* (твой) — без ударения; *tú* (ты) — с ударением.
+С частями тела и одеждой обычно артикль, а не притяжательное: *Me duele la cabeza.*
+== EX
+c: ___ coche es nuevo (мой). | Mío | *Mi | Mis
+c: ___ padres viven en Rusia (мои). | Mi | *Mis
+c: ¿Dónde está ___ casa? (ваша, vosotros) | vuestro | *vuestra | su
+c: ___ hijas estudian aquí (наши). | Nuestros | *Nuestras | Nuestra
+c: Ana y ___ marido. (её) | tu | *su | sus
+c: Señor López, ¿es este ___ abrigo? (ваш, usted) | tu | *su | vuestro
+i: ___ amigos (твои) son simpáticos. = Tus
+i: ___ ciudad (наш) es pequeña. = Nuestra
+i: Los niños juegan con ___ perro. (их) = su
+c: Me lavo ___ manos. | mis | *las
+g: [Mi] hermano y [su] mujer viven con [sus] hijos en Valencia.
+t: Наша квартира маленькая. = Nuestro piso es pequeño. / Nuestra casa es pequeña.
+== TEST
+c: ___ libros (твои) | Tu | *Tus | Tú
+c: ___ clase (наш) | Nuestro | *Nuestra
+c: ___ abuelos (ваши, vosotros) | *Vuestros | Vuestras | Sus
+i: Pedro vive con ___ novia. (своей) = su
+c: ___ casa (их) es grande. | Sus | *Su
+t: Мой брат работает в банке. = Mi hermano trabaja en un banco.
+
+@id g-a-18
+@level A1
+@title Los posesivos II (mío, tuyo, suyo…)
+@ru Притяжательные: полные формы
+# Формы
+| | м. р. | ж. р. |
+| yo | mío, míos | mía, mías |
+| tú | tuyo, tuyos | tuya, tuyas |
+| él, ella, usted | suyo, suyos | suya, suyas |
+| nosotros | nuestro(s) | nuestra(s) |
+| vosotros | vuestro(s) | vuestra(s) |
+| ellos, ustedes | suyo(s) | suya(s) |
+# Употребление
+- После *ser*: *Este libro es mío. ¿Es tuya esta chaqueta?*
+- После существительного: *un amigo mío* — «один мой друг».
+- Как местоимение с артиклем: *Mi coche es rojo, y el tuyo? — El mío es negro.*
+- В обращениях: *¡Hijo mío! ¡Dios mío!*
+> ¿De quién es esta bolsa? — Es mía. | Чья это сумка? — Моя.
+> Un amigo mío vive en Alicante. | Один мой друг живёт в Аликанте.
+> Tu casa es más grande que la nuestra. | Твой дом больше нашего.
+! После *ser* артикль обычно не нужен: *es mío*. С артиклем — когда выбираем: *Este es el mío* (вот этот — мой).
+== EX
+c: Este bolígrafo es ___ . (мой) | mi | *mío | mía
+c: ¿Es ___ esta maleta? (твоя) | tu | tuyo | *tuya
+c: Las llaves son ___ . (её) | su | *suyas | suyos
+c: Mi coche es azul, ¿y ___ ? (твоя) | tuyo | *el tuyo | el tu
+c: Es un compañero ___ . (мой) | mi | *mío
+c: Vuestra casa es grande, pero ___ es más bonita. (наш) | nuestra | *la nuestra | nuestro
+i: Estos zapatos son ___ . (мои) = míos
+i: ¿Son ___ estas gafas, señora? (ваши, usted) = suyas
+i: ¡Dios ___ ! = mío
+g: — ¿De quién es este móvil? ¿Es [tuyo]? — No, el [mío] es negro.
+t: Это не моё, это твоё. = No es mío, es tuyo. / Esto no es mío, es tuyo.
+t: Одна моя подруга живёт в Мадриде. = Una amiga mía vive en Madrid.
+== TEST
+c: La culpa es ___ . (моя) | mi | *mía
+c: Estos libros son ___ . (наши) | *nuestros | nuestras
+c: Tu piso es pequeño, ___ es más grande. (мой) | mío | *el mío
+i: Unos amigos ___ (мои) viven aquí. = míos
+c: ¿Es ___ este paraguas? (ваш, vosotros) | vuestra | *vuestro
+t: Чья это машина? — Моя. = ¿De quién es este coche? — Es mío.
+
+@id g-a-19
+@level A1
+@title Los exclamativos
+@ru Восклицательные конструкции
+# Основные модели
+- *¡Qué + прилагательное/наречие!*: *¡Qué bonito! ¡Qué bien!*
+- *¡Qué + существительное!*: *¡Qué calor! ¡Qué suerte!*
+- *¡Qué + сущ. + más/tan + прилаг.!*: *¡Qué casa más grande! ¡Qué día tan bonito!*
+- *¡Cuánto/cuánta/cuántos/cuántas + сущ.!*: *¡Cuánta gente! ¡Cuántos libros!*
+- *¡Cuánto + глагол!*: *¡Cuánto te quiero! ¡Cuánto llueve!*
+- *¡Cómo + глагол!*: *¡Cómo canta! ¡Cómo llueve!*
+- *¡Quién + глагол!* (желание): *¡Quién pudiera!*
+! Восклицательные слова пишутся с ударением и знаками *¡ !*.
+> ¡Qué frío hace hoy! | Как сегодня холодно!
+> ¡Qué piso tan luminoso! | Какая светлая квартира!
+> ¡Cuánto tiempo sin verte! | Сколько лет, сколько зим!
+== EX
+c: ¡___ calor hace! | Cuánto | *Qué | Cómo
+c: ¡___ gente hay en la playa! | Cuánto | *Cuánta | Qué tanto
+c: ¡___ habla tu hijo! Nunca está callado. | Qué | *Cómo | Cuál
+c: ¡Qué coche ___ caro! | mucho | *más | muy
+c: ¡Qué día ___ bonito! | muy | *tan | mucho
+c: ¡___ libros tienes! | Cuántas | *Cuántos | Qué muchos
+i: ¡___ suerte! (как повезло) = Qué
+i: ¡___ tiempo sin verte! = Cuánto
+g: ¡[Qué] vistas [más|tan] bonitas tiene este piso!
+t: Как хорошо! = ¡Qué bien!
+t: Сколько людей! = ¡Cuánta gente!
+o: ¡Qué piso tan grande! = Какая большая квартира!
+== TEST
+c: ¡___ bonito! | Cuánto | *Qué
+c: ¡___ niños hay! | Cuántas | *Cuántos
+c: ¡___ canta! Es fantástica. | *Cómo | Qué tan | Cuál
+c: ¡Qué playa ___ limpia! | mucho | *más
+t: Как жарко! = ¡Qué calor!
+i: ¡___ te quiero! = Cuánto
+
+@id g-a-20
+@level A1
+@title Ir a + infinitivo
+@ru Ir a + инфинитив: планы и намерения
+# Форма
+*ir* (в настоящем) + *a* + инфинитив.
+| voy a | vamos a |
+| vas a | vais a |
+| va a | van a + comer, viajar… |
+# Употребление
+- Планы и намерения: *Este verano voy a viajar a Rusia.*
+- Предсказание по очевидным признакам: *Mira las nubes: va a llover.*
+- Ближайшее будущее: *El tren va a salir.*
+> ¿Qué vas a hacer el fin de semana? — Voy a descansar. | Что будешь делать в выходные? — Отдыхать.
+> Vamos a comprar un piso. | Мы собираемся купить квартиру.
+Возвратные местоимения: *Voy a ducharme* = *Me voy a duchar*.
+*Vamos a + инф.* также значит «давайте…»: *¡Vamos a bailar!*
+Маркеры: *mañana, esta tarde, este fin de semana, el próximo mes, la semana que viene, dentro de dos días*.
+== EX
+i: Mañana yo ___ estudiar. {ir a} = voy a
+i: ¿Qué ___ hacer tú esta noche? {ir a} = vas a
+i: Nosotros ___ cenar fuera. {ir a} = vamos a
+i: Mis padres ___ visitarnos en mayo. {ir a} = van a
+c: Mira el cielo: ___ llover. | va | *va a | van a
+c: ¿Vais ___ venir a la fiesta? | — | *a | de
+c: Voy a ___ ahora. | me duchar | *ducharme
+g: El próximo año [voy] a aprender a conducir y [vamos] a comprar un coche.
+o: ¿Qué vais a hacer este verano? = Что вы собираетесь делать этим летом?
+t: Я собираюсь позвонить маме. = Voy a llamar a mi madre. / Voy a llamar a mamá.
+t: Сейчас пойдёт дождь. = Va a llover.
+t: Мы будем отдыхать в выходные. = Vamos a descansar el fin de semana. / El fin de semana vamos a descansar.
+== TEST
+i: Ella ___ trabajar en Madrid. {ir a} = va a
+i: Vosotros ___ ganar. {ir a} = vais a
+c: ¡Cuidado! Te ___ caer. | vas | *vas a | va a
+t: Что ты будешь делать завтра? = ¿Qué vas a hacer mañana?
+o: Este fin de semana vamos a ir a la playa. = В эти выходные мы поедем на пляж.
+c: ___ a cenar, ya es tarde. (давайте) | Vais | *Vamos | Van
+
+@id g-a-21
+@level A1
+@title Estar + gerundio
+@ru Estar + герундий: действие в процессе
+# Герундий
+- *-ar → -ando*: *hablar → hablando*
+- *-er, -ir → -iendo*: *comer → comiendo, vivir → viviendo*
+- гласная перед окончанием → *-yendo*: *leer → leyendo, oír → oyendo, construir → construyendo, ir → yendo*
+- *-ir* с чередованием e→i, o→u: *pedir → pidiendo, decir → diciendo, dormir → durmiendo, venir → viniendo*
+# Употребление
+*estar* + герундий — действие происходит прямо сейчас или в текущий период.
+> ¿Qué estás haciendo? — Estoy cocinando. | Что ты делаешь? — Готовлю.
+> Este mes estoy trabajando mucho. | В этом месяце я много работаю.
+Местоимения — перед *estar* или в конце герундия (с ударением): *Me estoy duchando = Estoy duchándome.*
+! С *ser, estar, ir, venir* эта конструкция обычно не используется: *Voy a casa* (не «estoy yendo» в базовой речи).
+@drill ger: hablar comer vivir leer oír pedir decir dormir venir ir construir escribir trabajar seguir
+== EX
+i: hablar → ___ = hablando
+i: comer → ___ = comiendo
+i: leer → ___ = leyendo
+i: dormir → ___ = durmiendo
+i: pedir → ___ = pidiendo
+i: decir → ___ = diciendo
+i: Ahora yo ___ la tele. {estar + ver} = estoy viendo
+i: Los niños ___ en el jardín. {estar + jugar} = están jugando
+i: ¿Qué ___ (tú)? {estar + hacer} = estás haciendo
+c: No puedo hablar, ___ conduciendo. | soy | *estoy | estás
+c: Me estoy ___ . | duchar | *duchando | duchándome
+c: Estoy ___ las manos. | lavandome | *lavándome | lavanme || Ударение обязательно: *lavándome*.
+t: Я сейчас читаю. = Estoy leyendo ahora. / Ahora estoy leyendo.
+t: Что ты делаешь? = ¿Qué estás haciendo?
+== TEST
+i: oír → ___ = oyendo
+i: venir → ___ = viniendo
+i: Nosotros ___ español. {estar + aprender} = estamos aprendiendo
+i: El bebé ___ . {estar + dormir} = está durmiendo
+c: ¿Me ___ escuchando? | eres | *estás
+t: Мы ужинаем. = Estamos cenando.
+
+@id g-a-22
+@level A2
+@title Algunas perífrasis verbales
+@ru Глагольные конструкции: tener que, hay que, empezar a…
+# Обязанность и возможность
+- *tener que* + инф. — личная необходимость: *Tengo que trabajar mañana.*
+- *hay que* + инф. — безличная: *Hay que reservar mesa.*
+- *poder* + инф. — возможность, разрешение: *¿Puedo pasar?*
+- *deber* + инф. — моральный долг, совет: *Debes descansar.*
+# Фазы действия
+- *empezar a* + инф. — начинать: *Empiezo a trabajar a las ocho.*
+- *volver a* + инф. — снова делать: *Vuelvo a leer el libro.*
+- *terminar de / acabar de* + инф. — закончить: *Termino de comer y salgo.*
+- *acabar de* + инф. — только что: *Acabo de llegar.*
+- *seguir* + герундий — продолжать: *Sigue lloviendo.*
+- *dejar de* + инф. — перестать: *He dejado de fumar.*
+> No tienes que venir si no quieres. | Тебе не обязательно приходить, если не хочешь.
+> Mi hijo vuelve a llegar tarde. | Сын снова опаздывает.
+> ¿Sigues viviendo en Torrevieja? | Ты всё ещё живёшь в Торревьехе?
+! *No hay que* — «не нужно»; *no tener que* — «не обязан».
+== EX
+c: Mañana ___ trabajar temprano. | hay que | *tengo que | tengo
+c: Para entrar ___ comprar una entrada. | tengo que | *hay que | hay
+c: ¿___ abrir la ventana? Hace calor. | Debo | *Puedo | Hay que
+c: Empiezo ___ trabajar a las nueve. | de | *a | —
+c: Acabo ___ llegar a casa. | a | *de | —
+c: ¿Sigues ___ en la misma empresa? | trabajar | *trabajando | a trabajar
+c: Mi padre dejó ___ fumar hace años. | a | *de
+c: He vuelto ___ perder las llaves. | de | *a
+i: Tú ___ que estudiar más. {tener} = tienes
+i: Los niños ___ jugando en el parque. {seguir} = siguen
+g: Cuando termino [de] cenar, empiezo [a] leer.
+t: Нужно купить хлеб. = Hay que comprar pan.
+t: Я только что поел. = Acabo de comer.
+t: Мне надо позвонить врачу. = Tengo que llamar al médico.
+== TEST
+c: ___ tener paciencia con los niños. | Tiene | *Hay que
+c: Esta noche ___ estudiar para el examen. | hay que | *tengo que
+c: Vuelve ___ llover. | de | *a
+c: El tren acaba ___ salir. | a | *de
+i: Mi abuela ___ viviendo sola. {seguir} = sigue
+t: Ты должен больше отдыхать. = Debes descansar más. / Tienes que descansar más.
+
+@id g-a-23
+@level A2
+@title Imperativo afirmativo
+@ru Повелительное наклонение (утвердительное)
+= conj imp: hablar comer abrir
+@drill imp: hablar comer abrir escribir cerrar volver pedir hacer poner salir tener venir decir ir ser
+# Формы
+- *tú*: = форма 3-го лица настоящего: *habla, come, abre, cierra, vuelve*.
+- *vosotros*: инфинитив *-r → -d*: *hablad, comed, abrid*.
+- *usted / ustedes*: «обратное» окончание: *-ar → -e/-en*, *-er/-ir → -a/-an*, от основы формы *yo*: *hable, coma, abra; haga, ponga, salga*.
+# Неправильные «tú»
+*decir → di, hacer → haz, ir → ve, poner → pon, salir → sal, ser → sé, tener → ten, venir → ven*.
+# Местоимения
+Присоединяются в конце, часто появляется знак ударения: *siéntate, dímelo, levántese, cómpralo*.
+С *vosotros* + *os* выпадает *-d*: *sentaos, levantaos* (но *idos*).
+> Gire a la derecha y siga recto. | Поверните направо и идите прямо.
+> Pasa, pasa, siéntate. | Проходи, садись.
+> Dame el libro, por favor. | Дай мне книгу, пожалуйста.
+Используется для инструкций, советов, приглашений, просьб.
+== EX
+i: (tú, hablar) ___ más alto. = habla
+i: (tú, cerrar) ___ la puerta. = cierra
+i: (tú, hacer) ___ los deberes. = haz
+i: (tú, poner) ___ la mesa. = pon
+i: (tú, venir) ___ aquí. = ven
+i: (vosotros, comer) ___ más fruta. = comed
+i: (usted, pasar) ___ , por favor. = pase
+i: (usted, girar) ___ a la izquierda. = gire
+i: (ustedes, abrir) ___ los libros. = abran
+c: (tú, sentarse) | siéntete | *siéntate | sentate
+c: (vosotros, levantarse) | levantados | *levantaos | levantáis
+c: (tú, decir) ___ la verdad. | dice | *di | dí
+c: (usted, salir) ___ por esta puerta. | sale | *salga | salgue
+t: Дай мне воды, пожалуйста. = Dame agua, por favor. / Dame un poco de agua, por favor.
+t: Поверните направо (usted). = Gire a la derecha.
+== TEST
+i: (tú, escribir) ___ tu nombre. = escribe
+i: (tú, ir) ___ a la tienda. = ve
+i: (tú, tener) ___ cuidado. = ten
+i: (usted, hacer) ___ el favor. = haga
+c: (tú, levantarse) | *levántate | levantate | levantete
+c: (vosotros, venir) ___ mañana. | venís | *venid | venir
+t: Садись! = ¡Siéntate!
+c: (ustedes, esperar) ___ aquí. | esperan | *esperen | espered
+
+@id g-a-24
+@level A2
+@title Los indefinidos poco, mucho, bastante, demasiado, todo
+@ru Неопределённые: poco, mucho, bastante, demasiado, todo
+# С существительным — согласуются
+| poco, poca, pocos, pocas | мало |
+| mucho, mucha, muchos, muchas | много |
+| bastante, bastantes | достаточно, довольно много |
+| demasiado, demasiada, demasiados, demasiadas | слишком много |
+> Hay muchos turistas y poca agua. | Много туристов и мало воды.
+> Tengo bastantes amigos aquí. | У меня здесь довольно много друзей.
+# С глаголом и прилагательным — не изменяются
+*Trabajo mucho. Duermo poco. Es bastante caro. Está demasiado lejos.*
+! *Un poco* (немного, положительно) ≠ *poco* (мало, отрицательно): *Hablo un poco de español* / *Hablo poco.* *Un poco de* + неисчисляемое: *un poco de agua*.
+# Todo
+*todo el día* (весь день), *toda la semana*, *todos los días* (каждый день), *todas las mañanas*. Без существительного: *Todo está bien. Todos están aquí.*
+! *Todo el día* — весь день; *todos los días* — каждый день.
+== EX
+c: Hay ___ gente en la calle. | mucho | *mucha | muchos
+c: Tengo ___ problemas. | mucho | *muchos | muchas
+c: Este piso es ___ caro para nosotros. | demasiados | *demasiado | demasiada
+c: Hablo ___ de inglés. | poco | *un poco | pocos
+c: Mi hijo come ___ : no tiene hambre nunca. | *poco | un poco | pocos
+c: Voy al gimnasio ___ los días. | todo | *todos | todas
+c: He trabajado ___ el día. | todos | *todo | toda
+c: Hay ___ sillas para todos. | bastante | *bastantes
+i: Estoy ___ cansado. (слишком) = demasiado
+i: Tenemos ___ tiempo. (мало) = poco
+i: Bebo ___ agua. (много) = mucha
+g: Hay [demasiados] coches y [poco] espacio en el centro.
+t: Я каждый день работаю. = Trabajo todos los días. / Todos los días trabajo.
+t: Это довольно дорого. = Es bastante caro.
+== TEST
+c: Hay ___ tiendas en mi barrio. | poco | *pocas | pocos
+c: Duermes ___ . Estás cansado. | pocos | *poco
+c: ___ la familia está aquí. | Todo | *Toda | Todas
+c: Quiero ___ de pan. | poco | *un poco
+i: Hace ___ calor. (слишком) = demasiado
+t: Весь день идёт дождь. = Llueve todo el día. / Todo el día llueve. / Está lloviendo todo el día.

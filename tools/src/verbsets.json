@@ -1,0 +1,7 @@
+{"names":{"basic":"Базовые A1","irr":"Неправильные","stem":"С чередованием","refl":"Возвратные","b1":"Частые глаголы B1"},
+"sets":{
+"basic":["hablar","trabajar","estudiar","comer","beber","vivir","escribir","ser","estar","tener","ir","hacer","querer","poder"],
+"irr":["ser","estar","ir","tener","venir","hacer","poner","salir","decir","traer","oír","saber","conocer","conducir","dar","ver","poder","querer","haber"],
+"stem":["pensar","empezar","cerrar","entender","preferir","sentir","volver","dormir","contar","encontrar","recordar","costar","pedir","repetir","seguir","servir","jugar","mover"],
+"refl":["levantarse","ducharse","vestirse","acostarse","despertarse","sentarse","divertirse","irse","ponerse","quedarse","llamarse","reírse"],
+"b1":["conseguir","elegir","proponer","mantener","obtener","traducir","producir","construir","destruir","incluir","caer","oler","valer","ofrecer","agradecer","corregir","sugerir","advertir","resolver","devolver","romper","descubrir","morir","nacer","crecer","reducir","atraer","prever","convenir","satisfacer"]}}
