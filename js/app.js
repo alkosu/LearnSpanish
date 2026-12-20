@@ -14,10 +14,12 @@
   const defState = () => ({
     device: 'd' + Math.random().toString(36).slice(2, 8),
     cards: {}, lessons: {}, sessions: {}, log: [], logSynced: 0,
-    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', autoSpeak: true },
+    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0 },
     sheetId: '', lastSync: 0, pointer: { grammar: '', vocab: '' }, myWords: []
   });
   let S = load();
+  if (S.settings.autoSpeak === false && S.settings.sound === true && !S.settings._mig) { S.settings.sound = false; }
+  S.settings._mig = 1; delete S.settings.autoSpeak;
   function load() {
     try { const s = JSON.parse(localStorage.getItem(LKEY)); if (s) return Object.assign(defState(), s, { settings: Object.assign(defState().settings, s.settings || {}) }); } catch (e) { }
     return defState();
@@ -49,8 +51,9 @@
   let voices = [];
   function loadVoices() { try { voices = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang)); } catch (e) { } }
   if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
-  function speak(text) {
+  function speak(text, force) {
     if (!('speechSynthesis' in window) || !text) return;
+    if (!force && !S.settings.sound) return;
     try {
       const u = new SpeechSynthesisUtterance(String(text).replace(/\[|\]|_+/g, ' '));
       u.lang = 'es-ES'; u.rate = S.settings.rate || 0.95;
@@ -60,7 +63,7 @@
     } catch (e) { }
   }
   const spk = t => `<button class="speak" data-say="${esc(t)}" aria-label="Озвучить">🔊</button>`;
-  document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.preventDefault(); speak(b.dataset.say); } });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.preventDefault(); speak(b.dataset.say, true); } });
 
   // ---------- data ----------
   let COURSE = null; const UNITS = {}; const cache = {};
@@ -136,6 +139,7 @@
     else if (reps < 1) kinds = ['wchoice', 'wrev'];
     else if (reps < 3) kinds = ['wrev', 'waudio'].concat(cloze ? ['wcloze'] : []).concat(art ? ['wart'] : []);
     else kinds = ['wtype', 'wtype', 'waudio'].concat(cloze ? ['wcloze'] : []).concat(art ? ['wart'] : []);
+    if (!S.settings.sound) kinds = kinds.filter(x => x !== 'waudio'); if (!kinds.length) kinds = ['wrev'];
     const k = pick(kinds);
     return { t: k, cid, unit: V.id, w, art, key, clozeKey, distract: shuffle(pool).slice(0, 3) };
   }
@@ -303,7 +307,7 @@
   R.wintro = (it, done) => {
     const w = it.w;
     const box = el(`<div style="text-align:center;padding:12px 0"><div class="small mute">Новое слово</div><div class="big" style="font-size:30px;margin:8px 0">${esc(w.es)} ${spk(w.es)}</div><div style="font-size:20px">${esc(w.ru)}</div>${w.ex ? `<div class="mute" style="margin-top:14px">${esc(w.ex)} ${spk(w.ex)}</div>` : ''}${w.exRu ? `<div class="small mute">${esc(w.exRu)}</div>` : ''}</div>`);
-    if (S.settings.autoSpeak) setTimeout(() => speak(w.es), 150);
+    setTimeout(() => speak(w.es), 150);
     box.submit = () => { done('intro'); return true; }; box.isIntro = true; return box;
   };
   function optList(box, opts, correctIdx, onPick) {
@@ -316,7 +320,7 @@
   R.wchoice = (it, done) => {
     const w = it.w, opts = shuffle([w].concat(it.distract));
     const box = el(`<div><div class="small mute">Что значит?</div><div class="q big">${esc(w.es)} ${spk(w.es)}</div></div>`);
-    if (S.settings.autoSpeak) setTimeout(() => speak(w.es), 150);
+    setTimeout(() => speak(w.es), 150);
     optList(box, opts.map(o => o.ru), opts.indexOf(w), ok => { feedback(box, ok ? 'ok' : 'bad', null, w.ex ? w.ex : ''); done(ok ? 'ok' : 'bad'); });
     return box;
   };
@@ -329,7 +333,7 @@
   R.waudio = (it, done) => {
     const w = it.w, opts = shuffle([w].concat(it.distract));
     const box = el(`<div style=""><div class="small mute">Послушайте и выберите перевод</div><div class="q"><button class="pri" data-say="${esc(w.es)}">🔊 Прослушать</button></div></div>`);
-    setTimeout(() => speak(w.es), 200);
+    setTimeout(() => speak(w.es, true), 200);
     optList(box, opts.map(o => o.ru), opts.indexOf(w), ok => { feedback(box, ok ? 'ok' : 'bad', w.es, ''); done(ok ? 'ok' : 'bad'); });
     return box;
   };
@@ -371,6 +375,7 @@
   }
   function conjTable(verbs, tense) {
     const f = verbs.map(v => Conj.conj(v, tense));
+    if (tense === 'ger' || tense === 'part') return `<div style="overflow-x:auto"><table>${verbs.map((v, i) => `<tr><td class="mute">${esc(v)}</td><td>${esc(f[i][0])}</td></tr>`).join('')}</table></div>`;
     const P = tense === 'imp' || tense === 'impneg' ? [1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5];
     return `<div style="overflow-x:auto"><table><tr><th></th>${verbs.map(v => `<th>${esc(v)}</th>`).join('')}</tr>${P.map(p => `<tr><td class="mute">${Conj.PERS[p]}</td>${f.map(x => `<td>${esc(x[p])}</td>`).join('')}</tr>`).join('')}</table></div>`;
   }
@@ -399,8 +404,9 @@
     const it = r.queue[r.i];
     const d = S.sessions[today()] || { sec: 0 };
     view.innerHTML = '';
-    const head = el(`<div class="sesbar"><button class="ghost" id="quit" aria-label="Закончить">✕</button><div class="bar"><i style="width:${Math.round(100 * r.i / r.queue.length)}%"></i></div><span class="small mute" id="sestime">${fmtMin(d.sec)}</span></div>`);
+    const head = el(`<div class="sesbar"><button class="ghost" id="quit" aria-label="Закончить">✕</button><div class="bar"><i style="width:${Math.round(100 * r.i / r.queue.length)}%"></i></div><button class="ghost" id="snd" aria-label="Озвучка" title="Озвучка вкл/выкл" style="padding:4px 8px">${S.settings.sound ? '🔊' : '🔇'}</button><span class="small mute" id="sestime">${fmtMin(d.sec)}</span></div>`);
     view.appendChild(head);
+    $('#snd').onclick = () => { S.settings.sound = !S.settings.sound; save(); $('#snd').textContent = S.settings.sound ? '🔊' : '🔇'; if (!S.settings.sound) try { speechSynthesis.cancel(); } catch (e) { } toast(S.settings.sound ? 'Озвучка включена' : 'Озвучка выключена', 1200); };
     $('#quit').onclick = () => { if (confirm('Закончить занятие? Результаты сохранятся.')) finish(true); };
     const c = el('<div class="card"></div>'); view.appendChild(c);
     const actions = el('<div class="row sticky-actions" style="justify-content:flex-end"></div>');
@@ -428,6 +434,7 @@
     if (first) r.firstTry[it.cid] = res;
     r.results.push({ it, res, first });
     if (r.opts.test || r.opts.practice) return; // test/practice: no SRS changes, just score
+    if (it.noGrade) { if (res === 'bad') { const n = r.retries[it.cid] = (r.retries[it.cid] || 0) + 1; if (n <= 1) r.queue.splice(Math.min(r.queue.length, r.i + 3), 0, it); } return; }
     if (first && !it.noSrs) grade(it.cid, res === 'ok' ? 4 : res === 'accent' ? 3 : 1, it.t);
     if (it.noSrs && first) { grade(it.cid, res === 'ok' ? 4 : res === 'accent' ? 3 : 2, 'drill'); }
     if (res === 'bad') {
@@ -522,6 +529,10 @@
       const intro = fresh.slice(0, n);
       intro.forEach(w => { newV.push({ t: 'wintro', w, cid: 'intro:' + V.id + ':' + wordKey(w), unit: V.id }); used += cost.wintro; });
       intro.forEach(w => { const it = wordItems(V, w); it.t = 'wchoice'; newV.push(it); used += c(it); });
+    }
+    // 4. мои глаголы
+    if (S.settings.verbsDaily && (S.settings.myVerbs || []).length && (S.settings.myTenses || []).length) {
+      myVerbItems(S.settings.verbsPerDay || 5).forEach(it => { newG.push(it); used += c(it); });
     }
     // order: theory first, then interleave
     const out = [];
@@ -657,25 +668,64 @@
     const ud = $('#undone'); if (ud) ud.onclick = () => { ls.done = 0; touchLesson(id); go('unit', id); };
   };
 
+  const VERB_RE = /^[a-záéíóúñü]+(ar|er|ir|ír)(se)?$/;
+  function myVerbItems(n) {
+    const st = S.settings;
+    const seen = new Set(), out = [];
+    const pool = drillItems({ id: 'myverbs', drills: [{ tenses: st.myTenses, verbs: st.myVerbs }] }, n * 4);
+    for (const x of pool) { const id = x.verb + ':' + x.tense + ':' + x.person; if (seen.has(id)) continue; seen.add(id); out.push(Object.assign(x, { cid: 'mv:' + id, noSrs: 0, noGrade: 1 })); if (out.length >= n) break; }
+    return out;
+  }
   screens.drill = async () => {
-    const T = ['pres', 'indef', 'imperf', 'perf', 'fut', 'cond', 'subj', 'imp', 'plus'];
-    const sets = COURSE.verbSets || { basic: ['hablar', 'comer', 'vivir', 'ser', 'estar', 'tener', 'ir', 'hacer'] };
-    const sel = JSON.parse(localStorage.getItem('espB1.drill') || '{"t":["pres"],"s":"basic"}');
-    view.innerHTML = `<div class="card"><h2 style="margin-top:0">Тренажёр спряжений</h2>
-      <div class="mute small">Времена</div><div class="row" id="tt">${T.map(t => `<label class="chip" style="border:1px solid var(--line)"><input type="checkbox" value="${t}" ${sel.t.includes(t) ? 'checked' : ''}> ${Conj.TENSES[t]}</label>`).join('')}</div>
-      <div class="mute small" style="margin-top:10px">Глаголы</div><select id="vs">${Object.keys(sets).map(k => `<option value="${k}" ${sel.s === k ? 'selected' : ''}>${esc((COURSE.verbSetNames || {})[k] || k)} (${sets[k].length})</option>`).join('')}</select>
-      <div class="row" style="margin-top:14px"><button class="pri" id="go">20 вопросов</button></div>
-      <div id="err" class="small" style="color:var(--bad)"></div></div>
-      <div class="card"><div class="mute small">Таблица спряжения</div><div class="row"><input type="text" id="cv" placeholder="глагол, напр. volver" style="flex:1"><select id="ct" style="width:auto">${T.concat(['impneg']).map(t => `<option value="${t}">${Conj.TENSES[t]}</option>`).join('')}</select></div><div id="ctab"></div></div>`;
-    $('#go').onclick = () => {
-      const ts = [...view.querySelectorAll('#tt input:checked')].map(i => i.value);
-      if (!ts.length) { $('#err').textContent = 'Выберите хотя бы одно время'; return; }
-      const s = $('#vs').value; localStorage.setItem('espB1.drill', JSON.stringify({ t: ts, s }));
-      const items = drillItems({ id: 'drill', drills: [{ tenses: ts, verbs: sets[s] }] }, 20).map(x => Object.assign(x, { cid: 'x:' + x.verb + ':' + x.tense + ':' + x.person, noSrs: 0, practice: 1 }));
-      runQueue(items, { test: null, practice: 1 });
+    const T = ['pres', 'indef', 'imperf', 'perf', 'fut', 'cond', 'subj', 'imp', 'impneg', 'plus', 'ger', 'part'];
+    const sets = COURSE.verbSets || {};
+    const names = COURSE.verbSetNames || {};
+    const st = S.settings;
+    const touch = () => { st.verbsUpd = Date.now(); save(); syncSoon(); };
+    const render = () => {
+      const mv = st.myVerbs || [];
+      view.innerHTML = `<div class="card"><h2 style="margin-top:0">Мои глаголы</h2>
+        <div class="small mute">Задайте, какие глаголы и времена учить. Их можно гонять здесь и добавлять в ежедневное занятие.</div>
+        <div id="chips" style="margin:10px 0">${mv.length ? mv.map((v, i) => `<span class="chip" style="display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card)">${esc(v)}<button class="ghost" data-rm="${i}" aria-label="Убрать ${esc(v)}" style="padding:0 4px">✕</button></span>`).join('') : '<span class="small mute">Список пуст — добавьте глаголы ниже.</span>'}</div>
+        <div class="row"><input type="text" id="addv" placeholder="напр. volver, pedir, salir" autocapitalize="off" spellcheck="false" style="flex:1"><button id="addbtn">Добавить</button></div>
+        <div id="verr" class="small" style="color:var(--bad);min-height:18px"></div>
+        <div class="mute small">или готовый набор</div><select id="vs">${Object.keys(sets).map(k => `<option value="${k}">${esc(names[k] || k)} (${sets[k].length})</option>`).join('')}</select><div class="row" style="margin-top:8px"><button id="addset">Добавить набор</button>${mv.length ? '<button id="clr" class="ghost" style="color:var(--bad)">Очистить список</button>' : ''}</div>
+        <div class="mute small" style="margin-top:14px">Времена</div>
+        <div id="tt" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px;margin-top:6px">${T.map(t => `<label class="chip" style="border:1px solid var(--line);display:flex;gap:6px;align-items:center;margin:0;font-size:14px"><input type="checkbox" value="${t}" ${(st.myTenses || []).includes(t) ? 'checked' : ''} style="width:auto"> ${Conj.TENSES[t]}</label>`).join('')}</div>
+        <label class="row" style="margin-top:12px;gap:8px"><input type="checkbox" id="daily" ${st.verbsDaily ? 'checked' : ''} style="width:auto"> Включать в ежедневное занятие</label>
+        <label style="margin-left:0">Вопросов за занятие <select id="vpd" style="width:auto">${[3, 5, 8, 10].map(n => `<option ${n === (st.verbsPerDay || 5) ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <div class="row" style="margin-top:12px"><button class="pri" id="go">Тренировка: 20 вопросов</button></div>
+        <div id="err" class="small" style="color:var(--bad);min-height:18px"></div></div>
+        <div class="card"><div class="mute small">Таблица спряжения</div><div class="row"><input type="text" id="cv" placeholder="глагол, напр. volver" autocapitalize="off" style="flex:1"><select id="ct" style="width:auto">${T.map(t => `<option value="${t}">${Conj.TENSES[t]}</option>`).join('')}</select></div><div id="ctab"></div></div>`;
+      view.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { st.myVerbs.splice(+b.dataset.rm, 1); touch(); render(); });
+      const add = () => {
+        const raw = $('#addv').value.toLowerCase().split(/[\s,;]+/).map(x => x.trim()).filter(Boolean);
+        if (!raw.length) { $('#verr').textContent = 'Введите глагол в инфинитиве'; return; }
+        const badV = raw.filter(v => !VERB_RE.test(v));
+        const good = raw.filter(v => VERB_RE.test(v) && !(st.myVerbs || []).includes(v));
+        st.myVerbs = (st.myVerbs || []).concat(good);
+        if (good.length) touch();
+        render();
+        if (badV.length) { $('#verr').textContent = 'Не похоже на инфинитив: ' + badV.join(', ') + ' (нужно -ar, -er, -ir)'; $('#addv').value = badV.join(' '); }
+        else if (good.length) toast('Добавлено: ' + good.join(', '));
+      };
+      $('#addbtn').onclick = add;
+      $('#addv').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); add(); } });
+      $('#addv').addEventListener('input', () => $('#verr').textContent = '');
+      $('#addset').onclick = () => { const set = sets[$('#vs').value] || []; const add2 = set.filter(v => !(st.myVerbs || []).includes(v)); st.myVerbs = (st.myVerbs || []).concat(add2); touch(); render(); toast(add2.length ? 'Добавлено глаголов: ' + add2.length : 'Все уже в списке'); };
+      const cl = $('#clr'); if (cl) cl.onclick = () => { if (confirm('Очистить список глаголов?')) { st.myVerbs = []; touch(); render(); } };
+      view.querySelectorAll('#tt input').forEach(i => i.onchange = () => { st.myTenses = [...view.querySelectorAll('#tt input:checked')].map(x => x.value); touch(); $('#err').textContent = ''; });
+      $('#daily').onchange = e => { st.verbsDaily = e.target.checked; touch(); };
+      $('#vpd').onchange = e => { st.verbsPerDay = +e.target.value; touch(); };
+      $('#go').onclick = () => {
+        if (!(st.myVerbs || []).length) { $('#err').textContent = 'Добавьте хотя бы один глагол'; return; }
+        if (!(st.myTenses || []).length) { $('#err').textContent = 'Выберите хотя бы одно время'; return; }
+        runQueue(myVerbItems(20), { practice: 1 });
+      };
+      const show = () => { const v = $('#cv').value.trim().toLowerCase(); if (!VERB_RE.test(v)) { $('#ctab').innerHTML = v ? '<div class="small mute">Введите инфинитив (-ar, -er, -ir)</div>' : ''; return; } const t = $('#ct').value; $('#ctab').innerHTML = `<div class="theory">${conjTable([v], t)}</div><div class="small mute">Генератор знает основные неправильные глаголы; редкие могут спрягаться неточно.</div>${(st.myVerbs || []).includes(v) ? '' : `<button id="addone" style="margin-top:8px">+ В мои глаголы</button>`}`; const a1 = $('#addone'); if (a1) a1.onclick = () => { st.myVerbs = (st.myVerbs || []).concat(v); touch(); render(); $('#cv').value = v; }; };
+      $('#cv').oninput = show; $('#ct').onchange = show;
     };
-    const show = () => { const v = $('#cv').value.trim().toLowerCase(); if (!/^[a-záéíóúñü]+(se)?$/.test(v) || !/(ar|er|ir|ír)(se)?$/.test(v)) { $('#ctab').innerHTML = v ? '<div class="small mute">Введите инфинитив (-ar, -er, -ir)</div>' : ''; return; } const t = $('#ct').value; $('#ctab').innerHTML = `<div class="theory">${conjTable([v], t)}</div><div class="small mute">Генератор знает основные неправильные глаголы; редкие могут спрягаться неточно.</div>`; };
-    $('#cv').oninput = show; $('#ct').onchange = show;
+    render();
     for (const h of HOOKS.drill) await h(view);
   };
 
@@ -710,7 +760,7 @@
       <div class="card"><h2 style="margin-top:0">Озвучка</h2>
       <label>Голос <select id="vo"><option value="">по умолчанию (es-ES)</option>${voices.map(v => `<option ${v.name === st.voice ? 'selected' : ''} value="${esc(v.name)}">${esc(v.name)} (${v.lang})</option>`).join('')}</select></label>
       <label>Скорость <select id="rt">${[0.7, 0.8, 0.9, 0.95, 1, 1.1].map(r => `<option ${r === st.rate ? 'selected' : ''}>${r}</option>`).join('')}</select></label>
-      <label class="row" style="margin-top:8px"><input type="checkbox" id="as" ${st.autoSpeak ? 'checked' : ''} style="width:auto"> Озвучивать слова автоматически</label>
+      <label class="row" style="margin-top:8px;gap:8px"><input type="checkbox" id="as" ${st.sound ? 'checked' : ''} style="width:auto"> Озвучка включена</label><div class="small mute">Если выключить, слова и фразы не произносятся сами и нет упражнений «на слух». Кнопка 🔊 у слова работает по нажатию. Переключать можно и в занятии — значок 🔊/🔇 вверху.</div>
       <div class="row" style="margin-top:8px"><button data-say="Hola, ¿qué tal? Vamos a aprender español.">Проверить голос</button></div>
       ${voices.length ? '' : '<div class="small mute">Испанский голос в браузере не найден. На Android: Настройки → Синтез речи → установить испанский; на iOS/macOS: Универсальный доступ → Устный контент → Голоса.</div>'}
       </div>
@@ -726,7 +776,7 @@
     $('#lv').onchange = e => { set('startLevel', e.target.value); S.pointer = { grammar: '', vocab: '' }; save(); };
     $('#vo').onchange = e => set('voice', e.target.value);
     $('#rt').onchange = e => set('rate', +e.target.value);
-    $('#as').onchange = e => set('autoSpeak', e.target.checked);
+    $('#as').onchange = e => { set('sound', e.target.checked); if (!e.target.checked) try { speechSynthesis.cancel(); } catch (x) { } };
     $('#exp').onclick = () => { const b = new Blob([JSON.stringify(S)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'espanol-progress-' + today() + '.json'; a.click(); };
     $('#imp').onchange = async e => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.cards) throw 0; mergeIn({ cards: d.cards, lessons: d.lessons, sessions: d.sessions || {} }); toast('Импортировано'); } catch (x) { toast('Не тот файл'); } };
     $('#rst').onclick = () => { if (confirm('Удалить весь прогресс на этом устройстве? Данные в Google-таблице останутся.')) { const dev = S.device, sid = S.sheetId; S = defState(); S.device = dev; S.sheetId = sid; save(); go('home'); } };
@@ -763,7 +813,7 @@
     return r.status === 204 ? null : r.json();
   }
   const SH = 'https://sheets.googleapis.com/v4/spreadsheets/', DR = 'https://www.googleapis.com/drive/v3/files';
-  const HEAD = { Cards: ['id', 'due', 'interval_days', 'ease', 'reps', 'lapses', 'updated'], Lessons: ['unit', 'title', 'theory', 'test_best', 'done', 'updated'], Sessions: ['date', 'device', 'seconds', 'answers', 'correct', 'updated'], Log: ['time', 'card', 'kind', 'correct', 'ms', 'device'], MyWords: ['es', 'ru', 'example', 'updated'] };
+  const HEAD = { Cards: ['id', 'due', 'interval_days', 'ease', 'reps', 'lapses', 'updated'], Lessons: ['unit', 'title', 'theory', 'test_best', 'done', 'updated'], Sessions: ['date', 'device', 'seconds', 'answers', 'correct', 'updated'], Log: ['time', 'card', 'kind', 'correct', 'ms', 'device'], MyWords: ['es', 'ru', 'example', 'updated'], Settings: ['key', 'value', 'updated'] };
   let sheetsChecked = false;
   async function ensureTabs(id) {
     if (sheetsChecked) return; const m = await gapi(`${SH}${id}?fields=sheets.properties.title`);
@@ -797,8 +847,10 @@
     try {
       if (interactive) await getToken(true);
       const id = await ensureSheet(); await ensureTabs(id);
-      const g = await gapi(`${SH}${id}/values:batchGet?ranges=Cards!A2:G&ranges=Lessons!A2:F&ranges=Sessions!A2:F&ranges=MyWords!A2:D`);
-      const [cR, lR, sR, mR] = g.valueRanges.map(v => v.values || []);
+      const g = await gapi(`${SH}${id}/values:batchGet?ranges=Cards!A2:G&ranges=Lessons!A2:F&ranges=Sessions!A2:F&ranges=MyWords!A2:D&ranges=Settings!A2:C`);
+      const [cR, lR, sR, mR, stR] = g.valueRanges.map(v => v.values || []);
+      const remSet = {}; stR.forEach(r => { if (r[0]) remSet[r[0]] = r; });
+      if (remSet.myVerbs && fromIso(remSet.myVerbs[2]) > (S.settings.verbsUpd || 0)) { try { const v = JSON.parse(remSet.myVerbs[1]); S.settings.myVerbs = v.myVerbs || []; S.settings.myTenses = v.myTenses || ['pres']; S.settings.verbsDaily = !!v.verbsDaily; S.settings.verbsPerDay = v.verbsPerDay || 5; S.settings.verbsUpd = fromIso(remSet.myVerbs[2]); } catch (e) { } }
       const del = new Set(S.myWordsDeleted || []);
       mR.forEach(r => { if (!r[0] || del.has(r[0])) return; const ex = (S.myWords = S.myWords || []).find(w => w.es === r[0]); const upd = fromIso(r[3]); if (!ex) S.myWords.push({ es: r[0], ru: r[1] || '', ex: r[2] || '', upd }); else if (upd > (ex.upd || 0)) Object.assign(ex, { ru: r[1] || '', ex: r[2] || '', upd }); });
       const rem = { cards: {}, lessons: {}, sessionsByDev: {} };
@@ -812,8 +864,8 @@
       const cards = Object.values(S.cards).map(c => [c.id, iso(c.due), c.iv, Math.round(c.ef * 100) / 100, c.reps, c.lapses, iso(c.upd)]);
       const lessons = Object.entries(S.lessons).filter(([k, v]) => v.upd).map(([k, v]) => [k, UNITS[k] ? UNITS[k].title : '', v.theory ? 1 : 0, v.test || 0, v.done ? 1 : 0, iso(v.upd)]);
       const myRowsW = (S.myWords || []).map(w => [w.es, w.ru, w.ex || '', iso(w.upd)]);
-      await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:D'] }) });
-      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }] }) });
+      await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:D', 'Settings!A2:C'] }) });
+      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
       S.myWordsDeleted = [];
       const newLog = S.log.slice(S.logSynced);
       if (newLog.length) { await gapi(`${SH}${id}/values/Log!A1:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`, { method: 'POST', body: JSON.stringify({ values: newLog }) }); S.logSynced = S.log.length; }
