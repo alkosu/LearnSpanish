@@ -155,7 +155,7 @@
       try { const d = await A.unitData(u.id); d.words.forEach(w => { const keys = [w.es].concat(w.alt || []).map(k => norm(k.replace(/^(el|la|los|las)\s+/i, ''))); keys.forEach(k => { if (!VOC.has(k)) VOC.set(k, { ru: w.ru, es: w.es, src: u.title, exs: w.exs || (w.ex ? [w.ex] : []) }); }); }); } catch (e) { }
     }));
     (A.verbs() || []).forEach(x => { const k = norm(x.v.replace(/se$/, '')); if (!VOC.has(k)) VOC.set(k, { ru: x.ru, es: x.v, src: 'частотные глаголы' }); });
-    (A.S().myWords || []).forEach(w => VOC.set(norm(w.es.replace(/^(el|la|los|las)\s+/i, '')), { ru: w.ru, es: w.es, src: 'Мои слова', exs: w.ex ? [w.ex] : [] }));
+    (A.S().myWords || []).filter(w => w.ru).forEach(w => VOC.set(norm(w.es.replace(/^(el|la|los|las)\s+/i, '')), { ru: w.ru, es: w.es, src: 'Мои слова', exs: w.ex ? [w.ex] : [] }));
     return VOC;
   }
   async function findRu(w0, res) {
@@ -172,6 +172,8 @@
     return parts.map(p => `<div style="margin:3px 0">${esc(p.trim())}</div>`).join('');
   }
   const shortDef = d => { const parts = d.split(/\s{1,2}(?=\d{1,2}\.\s)/).map(x => x.trim()).filter(Boolean); let out = parts.slice(0, 2).join(' '); return out.length > 260 ? out.slice(0, 260) + '…' : out; };
+  // толкование для «Моих слов»: первые 2 значения, без длинного хвоста
+  const defForMy = d => { const parts = d.split(/\s{1,2}(?=\d{1,2}\.\s)/).map(x => x.trim()).filter(Boolean); let out = parts.slice(0, 2).join(' '); return out.length > 300 ? out.slice(0, 300).replace(/\s\S*$/, '') + '…' : out; };
   async function renderLookup(box, word) {
     const has = await info();
     box.innerHTML = '<div class="small mute">Поиск…</div>';
@@ -182,6 +184,7 @@
     const ruHtml = ru ? `<div class="fb ok" style="color:var(--ink)"><b>${esc(ru.ru)}</b> <span class="small mute">· ${esc(ru.es)} · ${esc(ru.src)}</span>${(ru.exs || []).slice(0, 3).map(x => `<div class="small mute">${esc(x)}</div>`).join('')}</div>` : `<div class="small mute" style="margin:6px 0">Русского перевода в материалах курса нет — нажмите «Перевести».</div>`;
     let html = `<div><div class="big">${esc(head)} ${A.spk(head)}</div>${head !== w0 ? `<div class="small mute">форма: ${esc(w0)}</div>` : ''}</div>`;
     const raeFound = res.found.length > 0;
+    const raeDef = raeFound ? defForMy(res.found[0].entries[0].d) : '';
     if (raeFound) {
       // сначала толкование RAE, перевод — по нажатию
       html += `<button class="chip" id="showru" style="margin:8px 0">Показать перевод</button><div id="ruwrap" style="display:none">${ruHtml}</div>`;
@@ -192,16 +195,16 @@
       else html += `<div class="small mute">В словаре RAE не найдено.</div>`;
     }
     html += `<div class="row" style="margin-top:8px"><a class="chip" style="border:1px solid var(--line);text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://translate.google.com/?sl=es&tl=ru&text=${encodeURIComponent(head)}&op=translate">Перевести ↗</a><button class="chip" id="addmy">+ В мои слова</button></div>
-      <div id="addform" style="display:none;margin-top:8px"><input type="text" id="myes" value="${esc(ru ? ru.es : head)}" placeholder="слово (с артиклем)"><input type="text" id="myru" style="margin-top:6px" value="${esc(ru ? ru.ru : '')}" placeholder="перевод на русский"><input type="text" id="myex" style="margin-top:6px" value="${esc(ru && ru.exs && ru.exs[0] ? ru.exs[0] : '')}" placeholder="пример (необязательно)"><div class="small" id="myerr" style="color:var(--bad);min-height:18px"></div><button class="pri" id="mysave">Сохранить</button></div>`;
+      <div id="addform" style="display:none;margin-top:8px"><input type="text" id="myes" value="${esc(ru ? ru.es : head)}" placeholder="слово (с артиклем)"><input type="text" id="myru" style="margin-top:6px" value="${esc(ru ? ru.ru : '')}" placeholder="перевод на русский (необязательно, если есть толкование)"><input type="text" id="myex" style="margin-top:6px" value="${esc(ru && ru.exs && ru.exs[0] ? ru.exs[0] : '')}" placeholder="пример (необязательно)"><textarea id="mydef" rows="3" style="margin-top:6px;width:100%;box-sizing:border-box" placeholder="толкование RAE (необязательно)">${esc(raeDef)}</textarea><div class="small" id="myerr" style="color:var(--bad);min-height:18px"></div><button class="pri" id="mysave">Сохранить</button></div>`;
     box.innerHTML = html;
     const sr = box.querySelector('#showru'); if (sr) sr.onclick = () => { box.querySelector('#ruwrap').style.display = ''; sr.remove(); };
     box.querySelector('#addmy').onclick = () => { box.querySelector('#addform').style.display = ''; box.querySelector('#myru').focus(); };
     box.querySelector('#myru').oninput = () => box.querySelector('#myerr').textContent = '';
     box.querySelector('#mysave').onclick = () => {
-      const es = box.querySelector('#myes').value.trim(), r = box.querySelector('#myru').value.trim(), ex = box.querySelector('#myex').value.trim();
-      if (!es || !r) { box.querySelector('#myerr').textContent = 'Заполните слово и перевод'; return; }
-      A.addMyWord({ es, ru: r, ex });
-      VOC && VOC.set(norm(es.replace(/^(el|la|los|las)\s+/i, '')), { ru: r, es, src: 'Мои слова', exs: ex ? [ex] : [] });
+      const es = box.querySelector('#myes').value.trim(), r = box.querySelector('#myru').value.trim(), ex = box.querySelector('#myex').value.trim(), def = box.querySelector('#mydef').value.trim();
+      if (!es || (!r && !def)) { box.querySelector('#myerr').textContent = es ? 'Нужен перевод или толкование' : 'Заполните слово'; return; }
+      A.addMyWord({ es, ru: r, ex, def });
+      if (r) VOC && VOC.set(norm(es.replace(/^(el|la|los|las)\s+/i, '')), { ru: r, es, src: 'Мои слова', exs: ex ? [ex] : [] });
       toast('Добавлено в «Мои слова»'); box.querySelector('#addform').style.display = 'none';
     };
   }

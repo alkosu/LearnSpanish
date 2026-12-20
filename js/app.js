@@ -77,7 +77,7 @@
   const IMPERS = ['llover', 'nevar'];
   const verbPool = () => { const n = S.settings.verbPool || 0; return n ? VERBS.slice(0, n >= 9999 ? VERBS.length : n) : []; };
   async function unitData(id) {
-    if (id === 'my') return { id: 'my', kind: 'vocab', title: 'Мои слова', words: S.myWords || [] };
+    if (id === 'my') return { id: 'my', kind: 'vocab', title: 'Мои слова', words: (S.myWords || []).map(w => w.ru ? w : Object.assign({}, w, { ru: w.def || '' })) };
     if (cache[id]) return cache[id];
     const u = UNITS[id]; const r = await fetch('data/' + u.file);
     const d = await r.json(); d.id = id; d.kind = u.kind; cache[id] = d; return d;
@@ -1035,7 +1035,7 @@
     return r.status === 204 ? null : r.json();
   }
   const SH = 'https://sheets.googleapis.com/v4/spreadsheets/', DR = 'https://www.googleapis.com/drive/v3/files';
-  const HEAD = { Cards: ['id', 'due', 'interval_days', 'ease', 'reps', 'lapses', 'updated'], Lessons: ['unit', 'title', 'theory', 'test_best', 'done', 'updated'], Sessions: ['date', 'device', 'seconds', 'answers', 'correct', 'updated'], Log: ['time', 'card', 'kind', 'correct', 'ms', 'device'], MyWords: ['es', 'ru', 'example', 'updated'], Settings: ['key', 'value', 'updated'] };
+  const HEAD = { Cards: ['id', 'due', 'interval_days', 'ease', 'reps', 'lapses', 'updated'], Lessons: ['unit', 'title', 'theory', 'test_best', 'done', 'updated'], Sessions: ['date', 'device', 'seconds', 'answers', 'correct', 'updated'], Log: ['time', 'card', 'kind', 'correct', 'ms', 'device'], MyWords: ['es', 'ru', 'example', 'updated', 'definition_rae'], Settings: ['key', 'value', 'updated'] };
   let sheetsChecked = false;
   async function ensureTabs(id) {
     if (sheetsChecked) return; const m = await gapi(`${SH}${id}?fields=sheets.properties.title`);
@@ -1069,12 +1069,12 @@
     try {
       if (interactive) await getToken(true);
       const id = await ensureSheet(); await ensureTabs(id);
-      const g = await gapi(`${SH}${id}/values:batchGet?ranges=Cards!A2:G&ranges=Lessons!A2:F&ranges=Sessions!A2:F&ranges=MyWords!A2:D&ranges=Settings!A2:C`);
+      const g = await gapi(`${SH}${id}/values:batchGet?ranges=Cards!A2:G&ranges=Lessons!A2:F&ranges=Sessions!A2:F&ranges=MyWords!A2:E&ranges=Settings!A2:C`);
       const [cR, lR, sR, mR, stR] = g.valueRanges.map(v => v.values || []);
       const remSet = {}; stR.forEach(r => { if (r[0]) remSet[r[0]] = r; });
       if (remSet.myVerbs && fromIso(remSet.myVerbs[2]) > (S.settings.verbsUpd || 0)) { try { const v = JSON.parse(remSet.myVerbs[1]); S.settings.myVerbs = v.myVerbs || []; S.settings.myTenses = v.myTenses || ['pres']; S.settings.verbsDaily = !!v.verbsDaily; S.settings.verbsPerDay = v.verbsPerDay ?? 5; if (v.verbPool != null) S.settings.verbPool = v.verbPool; if (v.verbsNew) S.settings.verbsNew = v.verbsNew; S.settings.verbsUpd = fromIso(remSet.myVerbs[2]); } catch (e) { } }
       const del = new Set(S.myWordsDeleted || []);
-      mR.forEach(r => { if (!r[0] || del.has(r[0])) return; const ex = (S.myWords = S.myWords || []).find(w => w.es === r[0]); const upd = fromIso(r[3]); if (!ex) S.myWords.push({ es: r[0], ru: r[1] || '', ex: r[2] || '', upd }); else if (upd > (ex.upd || 0)) Object.assign(ex, { ru: r[1] || '', ex: r[2] || '', upd }); });
+      mR.forEach(r => { if (!r[0] || del.has(r[0])) return; const ex = (S.myWords = S.myWords || []).find(w => w.es === r[0]); const upd = fromIso(r[3]); if (!ex) S.myWords.push({ es: r[0], ru: r[1] || '', ex: r[2] || '', def: r[4] || '', upd }); else if (upd > (ex.upd || 0)) Object.assign(ex, { ru: r[1] || '', ex: r[2] || '', def: r[4] || '', upd }); });
       const rem = { cards: {}, lessons: {}, sessionsByDev: {} };
       cR.forEach(r => { if (r[0]) rem.cards[r[0]] = { id: r[0], due: fromIso(r[1]), iv: +r[2] || 0, ef: +r[3] || 2.5, reps: +r[4] || 0, lapses: +r[5] || 0, upd: fromIso(r[6]) }; });
       lR.forEach(r => { if (r[0]) rem.lessons[r[0]] = { theory: +r[2] || 0, test: +r[3] || 0, done: +r[4] || 0, upd: fromIso(r[5]) }; });
@@ -1085,9 +1085,9 @@
       const others = sR.filter(r => r[0] && r[1] !== S.device);
       const cards = Object.values(S.cards).map(c => [c.id, iso(c.due), c.iv, Math.round(c.ef * 100) / 100, c.reps, c.lapses, iso(c.upd)]);
       const lessons = Object.entries(S.lessons).filter(([k, v]) => v.upd).map(([k, v]) => [k, UNITS[k] ? UNITS[k].title : '', v.theory ? 1 : 0, v.test || 0, v.done ? 1 : 0, iso(v.upd)]);
-      const myRowsW = (S.myWords || []).map(w => [w.es, w.ru, w.ex || '', iso(w.upd)]);
-      await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:D', 'Settings!A2:C'] }) });
-      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay ?? 5, verbPool: S.settings.verbPool ?? 100, verbsNew: S.settings.verbsNew || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
+      const myRowsW = (S.myWords || []).map(w => [w.es, w.ru || '', w.ex || '', iso(w.upd), w.def || '']);
+      await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:E', 'Settings!A2:C'] }) });
+      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A1', values: [HEAD.MyWords] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay ?? 5, verbPool: S.settings.verbPool ?? 100, verbsNew: S.settings.verbsNew || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
       S.myWordsDeleted = [];
       const newLog = S.log.slice(S.logSynced);
       if (newLog.length) { await gapi(`${SH}${id}/values/Log!A1:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`, { method: 'POST', body: JSON.stringify({ values: newLog }) }); S.logSynced = S.log.length; }
@@ -1114,7 +1114,7 @@
     S.myWords = S.myWords || [];
     const k = wordKey(w).toLowerCase();
     const i = S.myWords.findIndex(x => wordKey(x).toLowerCase() === k);
-    const rec = { es: w.es.trim(), ru: w.ru.trim(), ex: (w.ex || '').trim(), upd: Date.now() };
+    const rec = { es: w.es.trim(), ru: (w.ru || '').trim(), ex: (w.ex || '').trim(), def: (w.def || '').trim(), upd: Date.now() };
     if (i >= 0) S.myWords[i] = rec; else S.myWords.push(rec);
     save(); syncSoon();
   }
@@ -1122,7 +1122,7 @@
     const my = S.myWords || [];
     view.innerHTML = `<div class="card"><span class="lvl">Личный словарь</span><h2 style="margin:4px 0 0">Мои слова</h2><div class="mute small">Слова, добавленные из словаря. Они идут в занятия первыми и повторяются как остальные.</div>
       <div class="row" style="margin-top:12px">${my.length ? '<button id="mypr">Упражнения</button>' : ''}${my.length >= 4 ? '<button data-test="my">Проверочная</button>' : ''}</div></div>
-      <div class="card">${my.length ? my.map((w, i) => { const c = card('w:my:' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}<div class="small mute">${esc(w.ru)}${w.ex ? ' · <i>' + esc(w.ex) + '</i>' : ''}</div></div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}<button class="ghost small" data-del="${i}" aria-label="Удалить">✕</button></div>`; }).join('') : '<div class="small mute">Пока пусто.</div>'}</div>`;
+      <div class="card">${my.length ? my.map((w, i) => { const c = card('w:my:' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}${w.ru ? `<div class="small">${esc(w.ru)}</div>` : ''}${w.def ? `<div class="small mute" style="margin-top:2px">📖 ${esc(w.def)}</div>` : ''}${w.ex ? `<div class="small mute"><i>${esc(w.ex)}</i></div>` : ''}</div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}<button class="ghost small" data-del="${i}" aria-label="Удалить">✕</button></div>`; }).join('') : '<div class="small mute">Пока пусто.</div>'}</div>`;
     view.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const w = my[+b.dataset.del]; if (!confirm('Удалить «' + w.es + '»?')) return; delete S.cards['w:my:' + wordKey(w)]; my.splice(+b.dataset.del, 1); S.myWordsDeleted = (S.myWordsDeleted || []).concat(w.es); save(); syncSoon(); myScreen(); });
     const pr = $('#mypr'); if (pr) pr.onclick = async () => { const D = await unitData('my'); runQueue(shuffle(D.words).slice(0, 12).map(w => wordItems(D, w, D.words.length >= 4 ? 'test' : undefined)).map(it => D.words.length < 4 && ['wchoice', 'wrev', 'waudio'].includes(it.t) ? Object.assign(it, { t: 'wtype' }) : it), { practice: 1 }); };
   }
