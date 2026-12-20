@@ -323,10 +323,18 @@
       r.onerror = () => rej(r.error);
     });
   }
-  async function findOwnSheet() {
+  async function listOwnSheets() {
     const q = encodeURIComponent(`appProperties has { key='app' and value='${DICT_TAG()}' } and trashed=false`);
-    const f = await A.google.gapi(`${DR}?q=${q}&fields=files(id,name,modifiedTime)&spaces=drive`);
-    return f.files && f.files[0] ? f.files[0] : null;
+    const f = await A.google.gapi(`${DR}?q=${q}&orderBy=modifiedTime%20desc&fields=files(id,name,modifiedTime,createdTime)&spaces=drive`);
+    return f.files || [];
+  }
+  // одна и та же таблица на всех устройствах: сначала та, что уже привязана, иначе самая свежая
+  async function findOwnSheet() {
+    const all = await listOwnSheets(); if (!all.length) return null;
+    const known = localStorage.getItem('espB1.dictSheet');
+    const f = all.find(x => x.id === known) || all[0];
+    f.others = all.filter(x => x.id !== f.id);
+    return f;
   }
   async function uploadToSheet(onProgress) {
     const rows = await allEntries();
@@ -354,9 +362,15 @@
       await A.google.gapi(`${SH}${id}/values/Dict!A${i + 2}:D${i + 1 + part.length}?valueInputOption=RAW`, { method: 'PUT', body: JSON.stringify({ values: part }) });
       onProgress && onProgress(`Выгрузка в Google-таблицу: ${(i + part.length).toLocaleString('ru')} из ${rows.length.toLocaleString('ru')} строк`, 0.05 + 0.95 * (i + part.length) / rows.length);
     }
+    // проверка: последняя строка действительно записана
+    onProgress && onProgress('Проверка таблицы…', 1);
+    const last = rows.length + 1;
+    const chk = await A.google.gapi(`${SH}${id}/values/Dict!A${last}:A${last + 1}`);
+    const got = (chk.values || []);
+    if (!got.length || String(got[0][0]) !== String(rows[rows.length - 1][0]) || got.length > 1) throw new Error(`Проверка не прошла: в таблице не та последняя строка (ожидалось ${rows.length.toLocaleString('ru')} строк). Попробуйте ещё раз.`);
     localStorage.setItem('espB1.dictSheet', id);
     await tx('meta', 'readwrite', s => s.get('info').onsuccess = function () { const v = this.result || {}; v.sheetId = id; s.put(v, 'info'); });
-    return { id, rows: rows.length };
+    return { id, rows: rows.length, others: (file && file.others) || [] };
   }
   function rowsToMap(rows, header) {
     // поддержка: key|headword|definition|ru (выгрузка приложения) и двуязычных таблиц es|ru|example
@@ -436,6 +450,9 @@
     return saveMap(map, n, { files: ['Google-таблица'], source: 'sheet', sheetId: id }, onProgress);
   }
 
+  const sheetLinks = (id, others) => `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(id)}" target="_blank" rel="noopener">открыть</a>` +
+    (others && others.length ? `<div style="color:var(--bad);margin-top:4px">На Google Диске есть ещё ${others.length} ${others.length === 1 ? 'таблица' : 'таблицы'} словаря (лишние копии) — их можно удалить: ${others.map((o, k) => `<a href="https://docs.google.com/spreadsheets/d/${esc(o.id)}" target="_blank" rel="noopener">копия ${k + 1}</a> (${new Date(o.createdTime || o.modifiedTime).toLocaleString('ru')})`).join(', ')}</div>` : '');
+
   // ---------- одна операция со словарём за раз ----------
   let JOB = null; // { label, text, frac }
   function paintJob() {
@@ -476,14 +493,15 @@
     const fail = x => { p.style.color = 'var(--bad)'; p.textContent = 'Ошибка: ' + x.message; };
     const okDone = (r, t) => { p.style.color = ''; p.textContent = `${t}: ${r.words.toLocaleString('ru')} слов.`; VOC = null; toast('Словарь загружен'); setTimeout(() => A.go('settings'), 1200); };
     const sid = (i && i.sheetId) || localStorage.getItem('espB1.dictSheet');
-    if (sid) card.querySelector('#dsheet').innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(sid)}" target="_blank" rel="noopener">открыть</a> · ссылку можно передать другому пользователю`;
+    if (sid) card.querySelector('#dsheet').innerHTML = sheetLinks(sid, []) + ' · ссылку можно передать другому пользователю';
+    if (G.on() && G.linked()) listOwnSheets().then(all => { if (all.length > 1) { const cur = all.find(x => x.id === sid) || all[0]; const el2 = document.querySelector('#dsheet'); if (el2) el2.innerHTML = sheetLinks(cur.id, all.filter(x => x.id !== cur.id)); } }).catch(() => { });
     card.querySelector('#dfiles').onchange = async e => {
       const files = [...e.target.files]; if (!files.length) return;
       e.target.value = '';
       try { const r = await runJob('Загрузка файлов словаря', onP => importFiles(files, onP)); if (r) okDone(r, 'Готово'); } catch (x) { fail(x); }
     };
     const d = card.querySelector('#ddel'); if (d) d.onclick = async () => { if (!confirm('Удалить словарь из браузера? Таблица на Google Диске останется.')) return; await tx(STORE, 'readwrite', s => s.clear()); await tx('meta', 'readwrite', s => s.delete('info')); A.go('settings'); };
-    const up = card.querySelector('#dup'); if (up) up.onclick = async () => { try { const r = await runJob('Выгрузка словаря в таблицу', onP => uploadToSheet(onP)); if (!r) return; toast('Словарь выгружен в Google-таблицу'); p.style.color = ''; p.textContent = `Выгружено строк: ${r.rows.toLocaleString('ru')}.`; (document.querySelector('#dsheet') || card.querySelector('#dsheet')).innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(r.id)}" target="_blank" rel="noopener">открыть</a>`; } catch (x) { fail(x); } };
+    const up = card.querySelector('#dup'); if (up) up.onclick = async () => { try { const r = await runJob('Выгрузка словаря в таблицу', onP => uploadToSheet(onP)); if (!r) return; toast('Словарь выгружен в Google-таблицу'); p.style.color = ''; p.textContent = `Выгружено и проверено строк: ${r.rows.toLocaleString('ru')}.`; (document.querySelector('#dsheet') || card.querySelector('#dsheet')).innerHTML = sheetLinks(r.id, r.others); } catch (x) { fail(x); } };
     const own = card.querySelector('#downown'); if (own) own.onclick = async () => {
       try { const r = await runJob('Загрузка словаря из таблицы', async onP => { onP('Вход в Google…', null); await G.getToken(!G.linked()); onP('Поиск таблицы на Диске…', null); const f = await findOwnSheet(); if (!f) throw new Error('В вашем Google Диске нет таблицы словаря — сначала выгрузите словарь с устройства, где он загружен.'); return loadFromSheet(f.id, onP, { apiOnly: true }); }); if (r) okDone(r, 'Загружено из таблицы'); } catch (x) { fail(x); }
     };
