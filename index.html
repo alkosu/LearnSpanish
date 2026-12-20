@@ -36,6 +36,7 @@ nav.tabs button.on{color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,
 .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--acc2);color:var(--acc)}
 .pill.ok{background:var(--okbg);color:var(--ok)}.pill.grey{background:var(--line);color:var(--mute)}
 .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--acc)}
+.bar.indet>i{width:30%!important;animation:barind 1.2s linear infinite}@keyframes barind{from{transform:translateX(-100%)}to{transform:translateX(340%)}}
 .unit{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .unit:last-child{border-bottom:0}.unit .t{flex:1;min-width:0}.unit .t b{font-weight:500}
 .theory h3{margin:18px 0 6px;font-size:17px}.theory table{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px}
@@ -85,9 +86,9 @@ label.chip,label.row{display:inline-flex}
   </nav>
 </header>
 <main class="wrap" id="view"></main>
-<script src="js/config.js?v=13"></script>
-<script src="js/conj.js?v=13"></script>
-<script src="js/app.js?v=13"></script>
-<script src="js/dict.js?v=13"></script>
+<script src="js/config.js?v=14"></script>
+<script src="js/conj.js?v=14"></script>
+<script src="js/app.js?v=14"></script>
+<script src="js/dict.js?v=14"></script>
 </body>
 </html>

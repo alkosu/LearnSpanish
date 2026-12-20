@@ -331,7 +331,9 @@
   async function uploadToSheet(onProgress) {
     const rows = await allEntries();
     if (!rows.length) throw new Error('Сначала загрузите словарь в приложение');
+    onProgress && onProgress('Вход в Google…', 0);
     await A.google.getToken(!A.google.linked());
+    onProgress && onProgress('Подготовка таблицы…', 0.02);
     let file = await findOwnSheet(); let id;
     const total = rows.length + 1;
     if (file) {
@@ -350,7 +352,7 @@
     for (let i = 0; i < rows.length; i += CH) {
       const part = rows.slice(i, i + CH);
       await A.google.gapi(`${SH}${id}/values/Dict!A${i + 2}:D${i + 1 + part.length}?valueInputOption=RAW`, { method: 'PUT', body: JSON.stringify({ values: part }) });
-      onProgress && onProgress(`Выгрузка в Google-таблицу: ${Math.round(100 * (i + part.length) / rows.length)}%`);
+      onProgress && onProgress(`Выгрузка в Google-таблицу: ${(i + part.length).toLocaleString('ru')} из ${rows.length.toLocaleString('ru')} строк`, 0.05 + 0.95 * (i + part.length) / rows.length);
     }
     localStorage.setItem('espB1.dictSheet', id);
     await tx('meta', 'readwrite', s => s.get('info').onsuccess = function () { const v = this.result || {}; v.sheetId = id; s.put(v, 'info'); });
@@ -434,6 +436,24 @@
     return saveMap(map, n, { files: ['Google-таблица'], source: 'sheet', sheetId: id }, onProgress);
   }
 
+  // ---------- одна операция со словарём за раз ----------
+  let JOB = null; // { label, text, frac }
+  function paintJob() {
+    const p = document.querySelector('#dprog'), bar = document.querySelector('#dbar');
+    document.querySelectorAll('[data-djob]').forEach(b => b.disabled = !!JOB);
+    if (!p || !JOB) { if (bar) bar.hidden = true; return; }
+    p.style.color = ''; p.textContent = JOB.text || JOB.label + '…';
+    if (bar) { bar.hidden = false; const f = JOB.frac; bar.firstChild.style.width = (f == null ? 5 : Math.max(2, Math.round(f * 100))) + '%'; bar.classList.toggle('indet', f == null); }
+  }
+  async function runJob(label, fn) {
+    if (JOB) { toast('Уже выполняется: ' + JOB.label.toLowerCase() + '. Дождитесь окончания.'); return; }
+    JOB = { label, text: label + '…', frac: 0 }; paintJob();
+    const onP = (t, f) => { if (!JOB) return; JOB.text = t; if (f == null) { const m = /(\d+)\s*%/.exec(t); f = m ? +m[1] / 100 : null; } JOB.frac = f; paintJob(); };
+    try { return await fn(onP); } finally { JOB = null; paintJob(); }
+  }
+  const beforeUnload = e => { if (JOB) { e.preventDefault(); e.returnValue = ''; } };
+  window.addEventListener('beforeunload', beforeUnload);
+
   // ---------- settings & drill integration ----------
   async function settingsCard(container) {
     const i = await info();
@@ -441,34 +461,39 @@
     const srcTxt = i ? (i.source === 'sheet' ? 'из Google-таблицы' : (i.files || []).join(', ')) : '';
     const card = el(`<div class="card"><h2 style="margin-top:0">Словарь</h2>
       <div class="small mute">${i ? `Загружен: ${i.words.toLocaleString('ru')} слов (${esc(srcTxt)}), ${new Date(i.date).toLocaleDateString('ru')}.` : 'Не загружен. Источники: файлы RAE (Dict_A.csv, Dict_B-Z.csv), ваша Google-таблица или ссылка на чужую таблицу.'}</div>
-      <div class="row" style="margin-top:10px"><label class="chip" style="border:1px solid var(--line);padding:10px 16px;border-radius:10px;margin:0;cursor:pointer">Файлы CSV<input type="file" id="dfiles" accept=".csv,.txt" multiple hidden></label>${i ? '<button class="ghost" id="ddel" style="color:var(--bad)">Удалить из браузера</button>' : ''}</div>
+      <div class="row" style="margin-top:10px"><label class="chip" style="border:1px solid var(--line);padding:10px 16px;border-radius:10px;margin:0;cursor:pointer">Файлы CSV<input type="file" id="dfiles" accept=".csv,.txt" multiple hidden data-djob></label>${i ? '<button class="ghost" id="ddel" style="color:var(--bad)">Удалить из браузера</button>' : ''}</div>
       <div style="margin-top:12px"><b class="small">Google-таблица</b></div>
-      <div class="row" style="margin-top:6px">${G.on() ? `${i ? '<button id="dup">Выгрузить словарь в мою таблицу</button>' : ''}<button id="downown">Загрузить из моей таблицы</button>` : '<span class="small mute">Вход через Google не настроен (js/config.js) — доступна загрузка по публичной ссылке.</span>'}</div>
+      <div class="row" style="margin-top:6px">${G.on() ? `${i ? '<button id="dup" data-djob>Выгрузить словарь в мою таблицу</button>' : ''}<button id="downown" data-djob>Загрузить из моей таблицы</button>` : '<span class="small mute">Вход через Google не настроен (js/config.js) — доступна загрузка по публичной ссылке.</span>'}</div>
       <div id="dsheet" class="small" style="margin-top:6px"></div>
-      <div class="row" style="margin-top:8px"><input type="text" id="durl" placeholder="ссылка на Google-таблицу со словарём" style="flex:1" autocapitalize="off"><button id="dlink">Подключить</button></div>
+      <div class="row" style="margin-top:8px"><input type="text" id="durl" placeholder="ссылка на Google-таблицу со словарём" style="flex:1" autocapitalize="off"><button id="dlink" data-djob>Подключить</button></div>
       <div class="small" id="dprog" style="margin-top:6px;min-height:18px"></div>
+      <div class="bar" id="dbar" hidden style="margin:4px 0 8px"><i style="width:0%"></i></div>
       <div class="small mute">Тап по слову в упражнении — толкование, удержание — русский перевод, второй тап — полная статья. Таблица по ссылке: столбцы <code>key | headword | definition | ru</code> (как в выгрузке) или <code>es | ru | example</code>. Чтобы другой человек подключил ваш словарь, откройте ему доступ к таблице «Все, у кого есть ссылка — читатель».</div></div>`);
     container.appendChild(card);
-    const p = card.querySelector('#dprog');
+    // результат пишем в актуальную карточку: пока шла операция, страницу могли перерисовать
+    const P = () => document.querySelector('#dprog') || card.querySelector('#dprog');
+    const p = { set textContent(t) { P().textContent = t; }, get textContent() { return P().textContent; }, style: { set color(c) { P().style.color = c; } } };
     const fail = x => { p.style.color = 'var(--bad)'; p.textContent = 'Ошибка: ' + x.message; };
     const okDone = (r, t) => { p.style.color = ''; p.textContent = `${t}: ${r.words.toLocaleString('ru')} слов.`; VOC = null; toast('Словарь загружен'); setTimeout(() => A.go('settings'), 1200); };
     const sid = (i && i.sheetId) || localStorage.getItem('espB1.dictSheet');
     if (sid) card.querySelector('#dsheet').innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(sid)}" target="_blank" rel="noopener">открыть</a> · ссылку можно передать другому пользователю`;
     card.querySelector('#dfiles').onchange = async e => {
       const files = [...e.target.files]; if (!files.length) return;
-      try { const r = await importFiles(files, t => p.textContent = t); okDone(r, 'Готово'); } catch (x) { fail(x); }
+      e.target.value = '';
+      try { const r = await runJob('Загрузка файлов словаря', onP => importFiles(files, onP)); if (r) okDone(r, 'Готово'); } catch (x) { fail(x); }
     };
     const d = card.querySelector('#ddel'); if (d) d.onclick = async () => { if (!confirm('Удалить словарь из браузера? Таблица на Google Диске останется.')) return; await tx(STORE, 'readwrite', s => s.clear()); await tx('meta', 'readwrite', s => s.delete('info')); A.go('settings'); };
-    const up = card.querySelector('#dup'); if (up) up.onclick = async () => { try { const r = await uploadToSheet(t => { p.style.color = ''; p.textContent = t; }); p.textContent = `Выгружено строк: ${r.rows.toLocaleString('ru')}.`; card.querySelector('#dsheet').innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(r.id)}" target="_blank" rel="noopener">открыть</a>`; } catch (x) { fail(x); } };
+    const up = card.querySelector('#dup'); if (up) up.onclick = async () => { try { const r = await runJob('Выгрузка словаря в таблицу', onP => uploadToSheet(onP)); if (!r) return; toast('Словарь выгружен в Google-таблицу'); p.style.color = ''; p.textContent = `Выгружено строк: ${r.rows.toLocaleString('ru')}.`; (document.querySelector('#dsheet') || card.querySelector('#dsheet')).innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(r.id)}" target="_blank" rel="noopener">открыть</a>`; } catch (x) { fail(x); } };
     const own = card.querySelector('#downown'); if (own) own.onclick = async () => {
-      try { await G.getToken(!G.linked()); const f = await findOwnSheet(); if (!f) throw new Error('В вашем Google Диске нет таблицы словаря — сначала выгрузите словарь с устройства, где он загружен.'); const r = await loadFromSheet(f.id, t => { p.style.color = ''; p.textContent = t; }, { apiOnly: true }); okDone(r, 'Загружено из таблицы'); } catch (x) { fail(x); }
+      try { const r = await runJob('Загрузка словаря из таблицы', async onP => { onP('Вход в Google…', null); await G.getToken(!G.linked()); onP('Поиск таблицы на Диске…', null); const f = await findOwnSheet(); if (!f) throw new Error('В вашем Google Диске нет таблицы словаря — сначала выгрузите словарь с устройства, где он загружен.'); return loadFromSheet(f.id, onP, { apiOnly: true }); }); if (r) okDone(r, 'Загружено из таблицы'); } catch (x) { fail(x); }
     };
     card.querySelector('#dlink').onclick = async () => {
       const u = card.querySelector('#durl').value.trim();
       if (!u) { p.style.color = 'var(--bad)'; p.textContent = 'Вставьте ссылку на таблицу'; return; }
-      try { const r = await loadFromSheet(u, t => { p.style.color = ''; p.textContent = t; }); okDone(r, 'Подключено'); } catch (x) { fail(x); }
+      try { const r = await runJob('Подключение словаря по ссылке', onP => loadFromSheet(u, onP)); if (r) okDone(r, 'Подключено'); } catch (x) { fail(x); }
     };
-    card.querySelector('#durl').oninput = () => p.textContent = '';
+    card.querySelector('#durl').oninput = () => { if (!JOB) p.textContent = ''; };
+    paintJob(); // если операция уже идёт (ушли со страницы и вернулись) — показываем её ход
     // авто-предложение на новом устройстве
     if (!i && G.on() && G.linked()) { try { const f = await findOwnSheet(); if (f) { p.style.color = ''; p.innerHTML = 'На вашем Google Диске найден словарь — нажмите «Загрузить из моей таблицы».'; } } catch (e) { } }
   }
