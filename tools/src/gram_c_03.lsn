@@ -1,0 +1,299 @@
+@id g-c-16
+@level B2
+@title Ser, estar y parecer
+@ru Ser, estar и parecer
+# Одно прилагательное — разный смысл
+| | ser | estar |
+| *listo* | умный | готов |
+| *despierto* | сообразительный | не спит |
+| *atento* | внимательный, любезный | сосредоточен |
+| *orgulloso* | высокомерный | гордится (чем-то) |
+| *rico* | богатый | вкусный |
+| *malo* | плохой | больной |
+| *verde* | зелёный | незрелый, неопытный |
+| *negro* | чёрный | злой, раздражённый (разг.) |
+| *católico* | католик | здоров (в отриц.: *no estoy muy católico*) |
+| *interesado* | корыстный | заинтересован |
+# Без смены значения
+*Ser* — свойство, норма: *Es muy simpático.* *Estar* — впечатление, изменение, сравнение с обычным: *¡Qué simpático estás hoy! El niño está muy alto* (вырос).
+# Другие различия
+- События — *ser*: *La boda es en la iglesia.* Местоположение предмета — *estar*.
+- *Estar de* + профессия — временно: *Está de camarero este verano.*
+- *Estar para* — быть готовым / в настроении: *No estoy para bromas.* *Estar por* — склоняться к: *Estoy por irme.*
+# Parecer
+- *Parecer* + прил./сущ. — выглядеть, казаться: *Parece cansado. Parece un actor.*
+- *Parece que* + индикатив; *No parece que* + субхунтив: *Parece que va a llover. No parece que vaya a llover.*
+- *Parecerse a* — быть похожим: *Se parece a su madre.*
+== EX
+c: Tu hijo ___ muy listo: siempre saca buenas notas. | está | *es || *Ser listo* — умный.
+c: ¿___ listos? Nos vamos. | Sois | *Estáis || *Estar listo* — готов.
+c: Este gazpacho ___ riquísimo. | es | *está || *Estar rico* — вкусный.
+c: Esa fruta ___ verde todavía, no la comas. | es | *está || Незрелая — *estar verde*.
+c: Mi jefe ___ muy orgulloso: no saluda a nadie. | está | *es || *Ser orgulloso* — высокомерный.
+c: ___ muy orgullosa de mi hija. | Soy | *Estoy || Гордиться чем-то — *estar*.
+c: ¡Qué guapa ___ hoy! ¿Vas a una fiesta? | eres | *estás || Впечатление сейчас — *estar*.
+c: Este verano ___ de camarero en un hotel. | es | *está || *Estar de* — временная работа.
+c: Hoy no ___ para bromas. | soy | *estoy || *Estar para* — быть в настроении.
+c: Parece que ___ a llover. | vaya | *va || *Parece que* — индикатив.
+c: No parece que ___ a llover. | va | *vaya || Отрицание — субхунтив.
+c: Pablo se parece mucho ___ su padre. | con | *a || *Parecerse a*.
+i: La reunión ___ en la sala 3. {ser/estar} = es || Событие — *ser*.
+i: El niño ___ despierto: no puede dormir. {ser/estar} = está
+g: El cliente [está] muy [interesado] en el piso.
+t: Он выглядит усталым. = Parece cansado. / Está cansado.
+== TEST
+c: El pescado ___ malo; no lo comas. | es | *está
+c: Es un chico muy ___ : lo entiende todo enseguida. | atento | *despierto
+c: No ___ que sea fácil. | es | *parece
+c: La fiesta ___ en mi casa. | está | *es
+c: Hoy ___ por no salir de casa. | soy | *estoy
+t: Ты похож на свою сестру. = Te pareces a tu hermana.
+
+@id g-c-17
+@level B2
+@title Verbos de cambio
+@ru Глаголы изменения («стать»)
+# Как сказать «стать»
+| *ponerse* + прил. | быстрое, временное изменение состояния/внешности | *Se puso rojo. Me pongo nervioso.* |
+| *volverse* + прил./*un* + сущ. | резкое, глубокое, обычно надолго (характер) | *Se ha vuelto muy egoísta. Se volvió loco.* |
+| *hacerse* + прил./сущ. | постепенно, часто по своей воле: профессия, религия, идеология, богатство | *Se hizo médico. Se hizo rico. Se hace tarde.* |
+| *llegar a ser* | в итоге, после усилий | *Llegó a ser director.* |
+| *convertirse en* + сущ. | превращение, полная перемена | *Se convirtió en un gran actor. El agua se convierte en hielo.* |
+| *quedarse* + прил. | итог после события, часто потеря | *Se quedó ciego. Me quedé sin palabras. Se quedó embarazada.* |
+| *acabar / terminar* + прил./герундий | в конце концов | *Acabó loco. Terminó trabajando en un bar.* |
+# Подсказки
+- Цвет лица, эмоции, здоровье «сейчас» — *ponerse*: *ponerse triste, enfermo, pálido*.
+- *Quedarse* — после события: *quedarse sordo, viudo, solo, calvo, sorprendido*.
+- *Hacerse* — профессия/взгляды по выбору; *volverse* — характер, часто негативно.
+== EX
+c: Cuando le preguntaron, ___ rojo. | se hizo | *se puso || Быстрое, временное — *ponerse*.
+c: Desde que es famoso, ___ muy arrogante. | se ha puesto | *se ha vuelto || Характер, надолго — *volverse*.
+c: Estudió mucho y ___ abogado. | se puso | *se hizo || Профессия — *hacerse*.
+c: Con los años ___ director de la empresa. | se volvió | *llegó a ser || После усилий — *llegar a ser*.
+c: El príncipe ___ en sapo. | se hizo | *se convirtió || Превращение — *convertirse en*.
+c: Tras el accidente ___ ciego. | se puso | *se quedó || Итог события — *quedarse*.
+c: Al ver el precio, ___ sin palabras. | me puse | *me quedé
+c: Me ___ nervioso antes de los exámenes. | vuelvo | *pongo
+c: Su abuelo ___ budista a los 50 años. | se puso | *se hizo || Религия — *hacerse*.
+c: Tanto trabajar, ___ enfermo. | se convirtió | *acabó || *Acabar* — в итоге.
+c: Vámonos, ___ tarde. | se pone | *se hace || *Hacerse tarde* — устойчиво.
+c: Su marido murió y ___ viuda muy joven. | se hizo | *se quedó
+i: Al oír la noticia, Ana ___ muy triste. {ponerse, indefinido} = se puso
+i: Madrid ___ en la capital en 1561. {convertirse, indefinido} = se convirtió
+g: Empezó vendiendo fruta y [se] [hizo] rico.
+t: Он сошёл с ума. = Se volvió loco.
+== TEST
+c: Mi hermana ___ pálida al ver la sangre. | se quedó | *se puso
+c: El pueblo ___ en una gran ciudad. | se hizo | *se convirtió
+c: ___ sordo después de la explosión. | Se puso | *Se quedó
+c: Se ___ muy desconfiado con los años. | ha puesto | *ha vuelto
+i: Mi primo ___ vegetariano el año pasado. {hacerse, indefinido} = se hizo
+t: В итоге он стал знаменитым писателем. = Llegó a ser un escritor famoso. / Se convirtió en un escritor famoso. / Acabó siendo un escritor famoso.
+
+@id g-c-18
+@level B2
+@title Voz pasiva y voz media
+@ru Пассивный и «средний» залог
+# Пассив с ser
+*ser* + причастие (согласуется) + *por* + исполнитель: *La catedral fue construida en el siglo XIII. Los ladrones fueron detenidos por la policía.* Книжный стиль, новости.
+# Пассивное se
+Чаще в речи: *Se construyó la catedral en el siglo XIII. Se venden pisos.* Исполнителя не называем.
+# Результат: estar + причастие
+*La puerta está cerrada* (состояние) vs *La puerta fue cerrada a las diez* (действие).
+# Средний залог (se без исполнителя)
+Действие происходит «само»: *La puerta se abrió. El vaso se rompió. La ropa se ha secado.* Сравните: *Juan abrió la puerta* (действие) — *La puerta se abrió* (событие).
+# Безличные
+- *Se* + 3 л. ед. ч. с людьми-дополнением: *Se detuvo a los ladrones.* (не *se detuvieron* — с *a*).
+- 3 л. мн. ч.: *Dicen que… Han robado en el banco.*
+== EX
+c: El puente ___ construido en 1990. | estuvo | *fue || Действие — *ser*.
+c: La tienda ___ cerrada los domingos. | es | *está || Состояние — *estar*.
+c: Los ladrones fueron ___ por la policía. | detenido | *detenidos || Причастие согласуется.
+c: Se ___ coches de segunda mano. | vende | *venden || Пассивное *se* — согласование.
+c: Se ___ a los responsables. | buscan | *busca || С *a* + люди — безличное, ед. ч.
+c: La puerta se ___ sola con el viento. | abrieron | *abrió || Средний залог.
+c: El cuadro fue pintado ___ Goya. | de | *por || Исполнитель — *por*.
+c: El vaso ___ al caer. | rompió | *se rompió || Средний залог — *romperse*.
+c: ___ que el museo cierra en agosto. | Dice | *Dicen || Неопределённо-личное.
+c: Esta novela ___ traducida a veinte idiomas. | ha estado | *ha sido || Пассив в перфекто — *ha sido*.
+i: Las cartas ___ enviadas ayer. {ser, indefinido} = fueron
+i: El documento ya ___ firmado; aquí lo tienes. {estar} = está
+g: Se [inauguraron] dos museos nuevos este año.
+t: Дом был продан в прошлом году. = La casa fue vendida el año pasado. / La casa se vendió el año pasado.
+== TEST
+c: La ley ___ aprobada ayer. | estuvo | *fue
+c: Se ___ profesores de inglés. | necesita | *necesitan
+c: Las ventanas ya ___ abiertas cuando llegué. | fueron | *estaban
+c: El hielo se ___ con el sol. | derritieron | *derritió
+i: El acuerdo fue ___ por los dos países. {firmar} = firmado
+t: Здесь говорят по-испански. = Aquí se habla español. / Se habla español.
+
+@id g-c-19
+@level B2
+@title Construcciones comparativas
+@ru Сравнительные конструкции
+# Основное
+*más / menos … que*; *tan … como*; *tanto(s) … como*; *igual de … que*; *el mismo … que*.
+# Más de / más que
+- С числом: *más de cien personas*. Но *No tengo más que cien euros* = только сто.
+- С придаточным: *más de lo que* (наречие/качество), *más … del que / de la que / de los que* (существительное): *Es más listo de lo que parece. Hay más gente de la que esperaba.*
+# Пропорция
+*Cuanto más…, más/menos…*: *Cuanto más estudias, más aprendes.* С существительным согласуется: *Cuantas más horas trabajo, menos duermo.*
+# Прочее
+- *Cada vez más / menos*: *Cada vez hace más calor.*
+- *El mismo … que / de*: *Lleva los mismos zapatos que yo.*
+- *Igual que / como*: *Habla igual que su padre.*
+- *Superior / inferior a*: *Un resultado superior al esperado.*
+- *Mayor / menor*: возраст и значимость: *un problema mayor*.
+- Устойчивые сравнения: *más feliz que unas castañuelas, más listo que el hambre, dormir como un tronco*.
+== EX
+c: Había ___ cien personas. | más que | *más de || С числом — *más de*.
+c: No tengo ___ diez euros. | más de | *más que || *No… más que* — только.
+c: Es más difícil ___ parece. | que | *de lo que || С глаголом — *de lo que*.
+c: Hay más gente ___ esperábamos. | de lo que | *de la que || Сущ. ж. р. *gente* — *de la que*.
+c: ___ más leo, más quiero leer. | Tanto | *Cuanto
+c: Cuantas más horas duermo, ___ cansado estoy. | menos | *más || Пропорция: *cuanto más…, más…*
+c: Cada ___ hay más turistas. | día más | *vez || *Cada vez más*.
+c: Tiene los ___ ojos que su madre. | igual | *mismos
+c: Habla ___ su padre. | igual de | *igual que || *Igual que* — так же, как.
+c: El precio es superior ___ del año pasado. | que el | *al
+c: Este hotel es ___ caro como el otro. | tanto | *tan
+c: No trabaja tanto ___ tú. | que | *como
+i: Gasto más dinero ___ gano. {сравнение} = del que
+i: Es más tarde ___ pensaba. {сравнение} = de lo que
+g: [Cuanto] más practicas, [mejor] hablas.
+t: Чем больше я работаю, тем меньше сплю. = Cuanto más trabajo, menos duermo.
+== TEST
+c: Tiene más ___ cincuenta años. | que | *de
+c: Es más simpático ___ creía. | que | *de lo que
+c: Compré más libros ___ necesitaba. | de lo que | *de los que
+c: Lleva el ___ vestido que yo. | igual | *mismo
+i: Cada ___ hace más calor. {слово} = vez
+t: Это дороже, чем я думал. = Es más caro de lo que pensaba. / Cuesta más de lo que pensaba.
+
+@id g-c-20
+@level B2
+@title Oraciones causales
+@ru Причина: porque, como, ya que, puesto que…
+# Союзы
+| *porque* | после главного: *No fui porque estaba enfermo.* |
+| *como* | в начале: *Como llovía, no salimos.* |
+| *ya que / puesto que / dado que* | известная причина, любое место: *Ya que estás aquí, ayúdame.* |
+| *en vista de que* | очевидная причина: *En vista de que no viene, empezamos.* |
+| *que* (разг.) | после приказа: *Date prisa, que llegamos tarde.* |
+| *por* + инф. / сущ. | *Lo multaron por aparcar mal. Por culpa del tráfico…* |
+| *gracias a / por culpa de / debido a / a causa de* | + сущ. |
+| *de tanto* + инф. | *De tanto gritar, se quedó afónico.* |
+| *a fuerza de* + инф. | *A fuerza de practicar, aprendió.* |
+# Отрицание причины
+*No porque* + **субхунтив**, *sino porque* + индикатив: *No lo hago porque me guste, sino porque tengo que hacerlo.*
+*No es que* + субхунтив: *No es que no quiera, es que no puedo.*
+== EX
+c: ___ no tenía dinero, no compró nada. | Porque | *Como || Причина в начале — *como*.
+c: No salimos ___ llovía mucho. | como | *porque
+c: ___ estás aquí, ayúdame con esto. | Porque | *Ya que || Известная причина — *ya que*.
+c: Date prisa, ___ perdemos el tren. | porque si | *que || Разг. *que* после приказа.
+c: Lo multaron ___ aparcar en doble fila. | para | *por
+c: ___ gritar, se quedó sin voz. | Por tanto | *De tanto || *De tanto* + инф.
+c: Llegamos tarde ___ tráfico. | gracias al | *por culpa del || Негативная причина.
+c: Aprobé ___ tu ayuda. | por culpa de | *gracias a
+c: No lo hago porque me ___ , sino porque es mi trabajo. | gusta | *guste || *No porque* + субхунтив.
+c: No es que no ___ , es que no tengo tiempo. | quiero | *quiera
+c: ___ no contesta, le dejaremos un mensaje. | Dado | *Dado que || *Dado que* — поскольку.
+c: A fuerza de ___ , habla perfectamente. | practicando | *practicar
+i: En ___ de que no viene nadie, cerramos. {слово} = vista
+i: No vino porque ___ (estar) enfermo. {estar, imperfecto} = estaba
+g: [Como] no sabía el camino, [pregunté] a un señor.
+t: Раз ты здесь, помоги мне. = Ya que estás aquí, ayúdame. / Como estás aquí, ayúdame.
+== TEST
+c: ___ era tarde, cogimos un taxi. | Porque | *Como
+c: No te llamé porque no ___ tu número. | tuviera | *tenía
+c: No es que ___ caro, es que no me gusta. | es | *sea
+c: ___ trabajar tanto, se puso enfermo. | Por tanto | *De tanto
+i: Cierra la ventana, ___ hace frío. {союз, разг.} = que
+t: Его оштрафовали за превышение скорости. = Lo multaron por exceso de velocidad. / Le pusieron una multa por exceso de velocidad.
+
+@id g-c-21
+@level B2
+@title Oraciones consecutivas
+@ru Следствие: así que, por eso, de ahí que…
+# Нейтральные (индикатив)
+*así que, por (lo) tanto, por eso, por consiguiente, de modo / manera que, entonces, conque* (разг.): *No había pan, así que compré. Llueve; por lo tanto, no iremos.*
+# С усилением (индикатив)
+- *tan* + прил./нар. + *que*: *Estaba tan cansado que me dormí.*
+- *tanto/a/os/as* + сущ. + *que*; глагол + *tanto que*: *Comió tanto que le dolía la tripa.*
+- *tal / tales* + сущ. + *que*: *Hacía tal calor que no podíamos dormir.*
+- *de un(a)* + сущ. + *que* (разг.): *Tengo un sueño que me caigo.*
+- *cada* + сущ. + *que*: *Dice cada tontería que…*
+# С субхунтивом
+*De ahí que* + субхунтив: *No ha estudiado, de ahí que no apruebe.*
+# Отрицание
+*No es tan… como para que* + субхунтив / *как для* + инф.: *No es tan grave como para que te preocupes.*
+== EX
+c: No tenía hambre, ___ no cené. | porque | *así que
+c: Estaba ___ cansada que me dormí en el sofá. | tanto | *tan
+c: Había ___ gente que no cabíamos. | tanto | *tanta
+c: Habló ___ que se quedó afónico. | tan | *tanto
+c: Hacía ___ calor que no podíamos dormir. | tan | *tal
+c: No ha estudiado; de ahí que ___ el examen. | suspende | *suspenda || *De ahí que* + субхунтив.
+c: No es tan grave como para que te ___ . | preocupas | *preocupes
+c: ¿Ya has terminado? ___ puedes irte. | Tan | *Entonces
+c: Llueve; por ___ , no iremos a la playa. | lo que | *lo tanto
+c: Dice ___ tontería que no sé qué contestar. | tal | *cada
+c: Tengo ___ sueño que me caigo. | una | *un || *De un sueño…* — разг. усиление.
+c: No tienes fiebre, ___ mañana vas al colegio. | aunque | *conque
+i: Había tanto ruido ___ no oíamos nada. {союз} = que
+i: Ha bajado el paro; de ahí que la gente ___ más. {gastar} = gaste
+g: Era [tan] tarde [que] ya no había metro.
+t: Я так устал, что заснул. = Estaba tan cansado que me dormí. / Estaba tan cansado que me quedé dormido.
+== TEST
+c: No me llamaste, ___ no fui. | porque | *así que
+c: Tiene ___ libros que no le caben en casa. | tantas | *tantos
+c: Está enfermo; de ahí que no ___ . | viene | *venga
+c: Hacía ___ frío que no salimos. | tan | *tanto
+i: El examen era ___ difícil que nadie aprobó. {усиление} = tan
+t: Было столько людей, что мы не поместились. = Había tanta gente que no cabíamos.
+
+@id g-c-22
+@level B2
+@title Oraciones temporales
+@ru Время: cuando, en cuanto, apenas, hasta que…
+# Правило
+О будущем — **субхунтив**, о прошлом/привычке — индикатив; *antes de que* — всегда субхунтив.
+# Союзы
+| *cuando* | когда |
+| *en cuanto, tan pronto como, nada más* + инф., *apenas, en el momento (en) que* | как только |
+| *hasta que* | пока не |
+| *mientras* | пока, в то время как (*mientras* + субхунтив = «до тех пор, пока»: *Mientras vivas aquí, cumplirás las normas*) |
+| *desde que* | с тех пор как |
+| *cada vez que, siempre que* | каждый раз, когда |
+| *antes de que / después de que* | до того / после того как |
+| *mientras tanto, entretanto, al mismo tiempo que* | одновременно |
+# Последовательность времён
+Главный в прошлом → в придаточном про «будущее того момента» имперфект субхунтива: *Dijo que llamaría cuando llegara.*
+- *Nada más* + инф. = сразу после: *Nada más llegar, me llamó.*
+- *Al* + инф.: *Al salir, vi a Juan.*
+== EX
+c: Te escribiré en cuanto ___ a casa. | llego | *llegue || Будущее — субхунтив.
+c: Apenas la ___ , supe que era ella. | vea | *vi || Прошлое — индикатив.
+c: No me iré hasta que no ___ . | terminas | *termines
+c: Mientras ___ en mi casa, harás lo que yo diga. | vives | *vivas || *Mientras* + субхунтив — «пока».
+c: Desde que ___ aquí, estoy más tranquilo. | viva | *vivo
+c: Nada más ___ , se puso a trabajar. | llegó | *llegar
+c: Dijo que me llamaría cuando ___ . | llegue | *llegara || Главный в прошлом.
+c: Antes de que ___ , apaga la luz. | sales | *salgas
+c: Después de que se ___ los invitados, limpiaremos. | van | *vayan || О будущем — субхунтив.
+c: Cada vez que ___ a Madrid, voy al Retiro. | vaya | *voy || Привычка — индикатив.
+c: Siempre que ___ , te ayudaré. | puedo | *pueda
+c: Me prometió que lo haría tan pronto como ___ . | puede | *pudiera
+i: Tan pronto como ___ (tú) la noticia, avísame. {saber} = sepas
+i: Esperamos hasta que ___ (dejar) de llover. {dejar, indefinido} = dejó
+g: [En] [cuanto] termine, te llamo.
+t: Как только приедешь, позвони мне. = En cuanto llegues, llámame. / Cuando llegues, llámame. / Tan pronto como llegues, llámame.
+== TEST
+c: Cuando ___ mayor, viviré en el campo. | soy | *sea
+c: Cuando ___ joven, vivía en el campo. | sea | *era
+c: Me dijo que vendría en cuanto ___ . | puede | *pudiera
+c: Nada más ___ la puerta, sonó el teléfono. | abrí | *abrir
+i: No saldrás hasta que ___ (tú) los deberes. {terminar} = termines
+t: Позвони мне до того, как уйдёшь. = Llámame antes de que te vayas. / Llámame antes de irte.

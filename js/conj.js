@@ -6,7 +6,9 @@
     pres: 'Presente', indef: 'Pretérito indefinido', imperf: 'Pretérito imperfecto',
     perf: 'Pretérito perfecto', plus: 'Pluscuamperfecto', fut: 'Futuro simple',
     cond: 'Condicional simple', subj: 'Presente de subjuntivo', imp: 'Imperativo afirmativo',
-    impneg: 'Imperativo negativo', ger: 'Gerundio', part: 'Participio'
+    impneg: 'Imperativo negativo', ger: 'Gerundio', part: 'Participio',
+    subjimp: 'Imperfecto de subjuntivo', subjperf: 'Perfecto de subjuntivo', subjplus: 'Pluscuamperfecto de subjuntivo',
+    futperf: 'Futuro compuesto', condperf: 'Condicional compuesto'
   };
   const END = {
     pres: { ar: ['o', 'as', 'a', 'amos', 'áis', 'an'], er: ['o', 'es', 'e', 'emos', 'éis', 'en'], ir: ['o', 'es', 'e', 'imos', 'ís', 'en'] },
@@ -235,6 +237,12 @@
   }
   function impNeg(v) { const s = subjunctive(v); return [null, 'no ' + s[1], 'no ' + s[2], 'no ' + s[3], 'no ' + s[4], 'no ' + s[5]]; }
 
+  // ударение на последний гласный основы: tuvie → tuvié (tuviéramos), fue → fué
+  function accLast(st) {
+    const acc = { a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú' };
+    for (let k = st.length - 1; k >= 0; k--) if (acc[st[k]]) return st.slice(0, k) + acc[st[k]] + st.slice(k + 1);
+    return st;
+  }
   function conj(v, tense) {
     v = v.trim().toLowerCase();
     const refl = /(ar|er|ir|ír)se$/.test(v);
@@ -252,6 +260,14 @@
       case 'plus': forms = HABER_IMPF.map(h => h + ' ' + participle(inf)); break;
       case 'imp': forms = imperative(inf); break;
       case 'impneg': forms = impNeg(inf); break;
+      case 'subjimp': { // от 3 л. мн. ч. индефинидо: tuvieron → tuviera
+        const st = preterite(inf)[5].replace(/ron$/, '');
+        forms = ['ra', 'ras', 'ra', 'ramos', 'rais', 'ran'].map((e, i) => i === 3 ? accLast(st) + e : st + e); break;
+      }
+      case 'subjperf': forms = ['haya', 'hayas', 'haya', 'hayamos', 'hayáis', 'hayan'].map(h => h + ' ' + participle(inf)); break;
+      case 'subjplus': forms = ['hubiera', 'hubieras', 'hubiera', 'hubiéramos', 'hubierais', 'hubieran'].map(h => h + ' ' + participle(inf)); break;
+      case 'futperf': forms = ['habré', 'habrás', 'habrá', 'habremos', 'habréis', 'habrán'].map(h => h + ' ' + participle(inf)); break;
+      case 'condperf': forms = ['habría', 'habrías', 'habría', 'habríamos', 'habríais', 'habrían'].map(h => h + ' ' + participle(inf)); break;
       case 'ger': return [gerund(inf)];
       case 'part': return [participle(inf)];
       default: throw new Error('tense ' + tense);

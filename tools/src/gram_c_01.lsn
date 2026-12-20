@@ -1,0 +1,325 @@
+@id g-c-01
+@level B2
+@title El sustantivo: género, número y casos especiales
+@ru Существительное: род, число, особые случаи
+# Род: что нужно знать на B2
+- Слова **одного рода для мужчин и женщин**: *la víctima, la persona, el personaje, el miembro, la criatura*. *Juan fue la víctima. Ana es un miembro del club.*
+- Женский род: *-dad, -tad, -tud, -ez, -ción, -sión, -triz*: *la sensatez, la actriz, la inquietud*.
+- Мужской род, хотя на *-a*: *el problema, el tema, el clima, el idioma, el mapa, el día, el planeta*.
+- Женские слова с ударным *a-*: в ед. ч. *el / un*, но прилагательное женское: *el agua fría, un aula pequeña, el hambre atroz*; во мн. ч. — *las aguas*.
+| род меняет смысл | *el cólera* (болезнь) — *la cólera* (гнев) |
+| | *el orden* (порядок) — *la orden* (приказ) |
+| | *el corte* (порез) — *la corte* (двор, суд) |
+| | *el frente* (фронт) — *la frente* (лоб) |
+| | *el editorial* (статья) — *la editorial* (издательство) |
+# Число
+- Слова на ударную гласную: *el sofá → los sofás*, *el esquí → los esquís / esquíes*.
+- Не меняются: *el lunes → los lunes, la crisis → las crisis, el virus → los virus*.
+- Только мн. ч.: *las gafas, las tijeras, los víveres, las afueras, los alrededores*.
+- Мн. ч. меняет смысл: *el celo* (рвение) — *los celos* (ревность); *la esposa* — *las esposas* (жёны / наручники).
+== EX
+c: Juan fue ___ víctima del robo. | el | *la || *Víctima* — всегда ж. р., даже о мужчине.
+c: Mi hermano es ___ miembro de la asociación. | *un | una || *Miembro* — всегда м. р.
+c: ___ agua está muy fría. | La | *El || Ж. р. с ударным *a-*: в ед. ч. артикль *el*.
+c: El agua está muy ___ . | frío | *fría || Артикль *el*, но слово женского рода: *fría*.
+c: El general dio ___ orden de atacar. | el | *la || *La orden* — приказ.
+c: Pon los libros en ___ orden alfabético. | la | *el || *El orden* — порядок.
+c: Se dio un golpe en ___ frente. | el | *la || *La frente* — лоб.
+c: Los soldados volvieron ___ frente. | de la | *del || *El frente* — фронт.
+c: Trabajo en ___ editorial que publica novelas. | un | *una || *La editorial* — издательство.
+c: El clima de esta zona es ___ . | seca | *seco || *Clima* — м. р.
+i: Tengo dos ___ en casa. {sofá} = sofás || Ударная *-á*: *+s*.
+i: Los países pasaron por varias ___ económicas. {crisis} = crisis || Слова на безударное *-is* не меняются.
+g: Tiene [celos] de su hermano porque todos le prestan atención.
+t: Мой сосед — очень приятный человек. = Mi vecino es una persona muy agradable.
+== TEST
+c: Ana es ___ personaje principal de la obra. | la | *el
+c: Tengo ___ hambre terrible. | una | *un
+i: Los ___ voy al gimnasio. {lunes} = lunes || *Lunes* во мн. ч. не меняется.
+i: Esa empresa sufrió tres ___ . {crisis} = crisis
+c: Me duele ___ frente. | el | *la
+t: Пропал ребёнок; бедняжке пять лет. = Ha desaparecido un niño; la pobre criatura tiene cinco años. / Ha desaparecido un niño, la pobre criatura tiene cinco años.
+
+@id g-c-02
+@level B2
+@title El adjetivo: posición y cambio de significado
+@ru Прилагательное: место и смена значения
+# Место прилагательного
+После существительного прилагательное **выделяет** признак (отличает от других): *un coche rojo* (не синий). Перед существительным — **оценивает** или подчёркивает известное: *un maravilloso viaje, la blanca nieve*.
+# Смена значения
+| | перед | после |
+| *gran(de)* | *un gran hombre* — великий | *un hombre grande* — крупный |
+| *pobre* | *un pobre hombre* — несчастный | *un hombre pobre* — бедный |
+| *viejo* | *un viejo amigo* — давний | *un amigo viejo* — пожилой |
+| *nuevo* | *mi nuevo coche* — другой, новый для меня | *un coche nuevo* — только что сделанный |
+| *antiguo* | *mi antiguo jefe* — бывший | *un mueble antiguo* — старинный |
+| *cierto* | *cierta noticia* — некая | *una noticia cierta* — правдивая |
+| *único* | *el único hijo* — единственный | *un hijo único* — единственный ребёнок; *una obra única* — уникальная |
+| *simple* | *un simple empleado* — всего лишь | *un empleado simple* — простоватый |
+| *medio* | *media hora* — половина | *el español medio* — средний |
+# Степени
+- Абсолютная: *-ísimo*, *súper-, archi-, re-* (разг.): *rebueno, archiconocido*.
+- Неправильные: *óptimo, pésimo, máximo, mínimo*; книжн.: *paupérrimo, celebérrimo, libérrimo*.
+== EX
+c: Cervantes fue un ___ . | escritor gran | *gran escritor || *Gran* перед — «великий».
+c: Vive en una ___ con jardín. | grande casa | *casa grande || Буквальный размер — после.
+c: El ___ perdió todo su dinero. | hombre pobre | *pobre hombre || «Несчастный» — перед.
+c: Es ___ : no tienen dinero para comer. | una pobre familia | *una familia pobre || Бедная (без денег) — после.
+c: Te presento a Luis, un ___ de la infancia. | *viejo amigo | amigo viejo || Давний друг — *viejo* перед.
+c: ___ ahora trabaja en Madrid. | Mi jefe antiguo | *Mi antiguo jefe || «Бывший» — *antiguo* перед.
+c: Compramos ___ en el rastro. | una antigua mesa | *una mesa antigua || Старинная — после.
+c: Me dijeron ___ que no puedo repetir. | cosas ciertas | *ciertas cosas || «Некие» — перед.
+c: Esa noticia no es ___ , es un bulo. | *cierta | una cierta || «Правдивая» — после.
+c: No soy jefe, soy un ___ empleado. | *simple | único || «Всего лишь» — *simple* перед.
+i: Esta película es mala, es ___ . {malo → превосходная степень} = pésima
+i: La temperatura ___ hoy es de 35 grados. {máximo} = máxima
+g: Es [hijo] [único]: no tiene hermanos.
+t: Мой бывший начальник — великий человек. = Mi antiguo jefe es un gran hombre.
+== TEST
+c: Es ___ que te lo pido. | la vez única | *la única vez
+c: Picasso fue un ___ . | pintor gran | *gran pintor
+c: Me ha costado ___ hora llegar. | hora media | *media
+i: Hoy hace un tiempo ___ . {malo → превосходная степень} = pésimo
+c: Viven en una casa ___ : tiene 300 metros. | gran | *grande
+t: Это всего лишь вопрос. = Es una simple pregunta. / Es solo una pregunta.
+
+@id g-c-03
+@level B2
+@title Los artículos: usos avanzados
+@ru Артикли: продвинутые случаи
+# Определённый артикль
+- Обобщение: *El perro es fiel. Los españoles cenan tarde.*
+- С днями, временем, процентами: *el 30 %, el lunes, a las tres*.
+- С инфинитивом: *El fumar perjudica.* С придаточным: *El que vengas me alegra.*
+- *Lo* + прилагательное/наречие (+ *que*): *lo bueno, lo difícil; ¡Lo bien que cocina!; No sabes lo cansado que estoy.*
+# Неопределённый артикль
+- «Настоящий», типичный: *Un poeta tiene que sufrir.* — Любой (настоящий) поэт.
+- Эмфаза: *¡Tiene una casa…! ¡Hace un frío!* («такой…»)
+- Приблизительность: *unos veinte euros*.
+# Без артикля
+- Профессия, национальность, религия после *ser*: *Es médico.* Но с определением — с артиклем: *Es un médico excelente.*
+- Неисчисляемое в неопределённом количестве: *Bebo agua. Hay gente.*
+- После *tener / buscar / llevar*, когда важна категория: *¿Tienes coche? Busco piso.*
+- Перед *otro, medio, cierto, tal*: *otro día, medio kilo*.
+== EX
+c: ___ perro es el mejor amigo del hombre. | Un | *El || Обобщение — определённый артикль.
+c: ¡Hace ___ frío! No salgo. | el | *un || Эмфатическое *un*: «такой холод!»
+c: No sabes ___ difícil que es este trabajo. | el | *lo || *Lo* + прилагательное + *que* — «насколько».
+c: ___ fumar está prohibido aquí. | Lo | *El || Инфинитив как существительное — *el*.
+c: Mi madre ___ . | es una enfermera | *es enfermera || Профессия после *ser* без определения — без артикля.
+c: Mi madre ___ muy buena. | es enfermera | *es una enfermera || С определением — артикль.
+c: Tengo que ir al centro. ¿Tienes ___ ? (вообще есть машина) | el coche | *coche || Наличие категории — без артикля.
+c: ¿Me pones ___ ? | un otro café | *otro café || Перед *otro* неопределённого артикля нет.
+c: ___ 30 % de los españoles vive en el campo. | Un | *El || Доля от целого — *el* … %.
+c: ___ que digas eso me molesta. | Lo | *El || *El que* + субхунтив — «то, что…» (факт).
+i: ¡___ bien que habla ruso! {артикль} = Lo
+i: Cuesta ___ treinta euros, más o menos. {примерно} = unos
+g: [Lo] [mejor] del viaje fue la comida.
+t: Ты не представляешь, как я устал. = No sabes lo cansado que estoy. / No te imaginas lo cansado que estoy.
+== TEST
+c: ___ difícil es empezar. | El | *Lo
+c: Estoy buscando ___ en el centro (любую квартиру). | el piso | *piso
+c: Juan ___ excelente. | es profesor | *es un profesor
+c: ¡Tienen ___ casa…! Enorme. | la | *una
+i: Me molesta ___ que llegues tarde. {артикль} = el
+t: Хуже всего — ожидание. = Lo peor es la espera. / Lo peor es esperar.
+
+@id g-c-04
+@level B2
+@title Los demostrativos: espacio, tiempo y actitud
+@ru Указательные: пространство, время и отношение
+# Три зоны
+| *este / esto* | *aquí* | рядом со мной; настоящее: *esta semana* |
+| *ese / eso* | *ahí* | рядом с собеседником; недавнее, только что сказанное |
+| *aquel / aquello* | *allí, allá* | далеко; далёкое прошлое: *en aquella época* |
+# Время
+- *Este* — текущее: *este año*. *Ese* — упомянутое: *Llegué el lunes; ese día llovía.* *Aquel* — далёкое: *Aquellos años fueron felices.*
+# В тексте
+- *Este* = последний упомянутый, *aquel* = первый: *Juan y Pedro son médicos; este trabaja en Madrid, aquel en Valencia.*
+- *Eso* — о только что сказанном: *Eso es lo que quería decir.*
+# Отношение
+- Постпозиция — пренебрежение или раздражение: *El chico ese no me cae bien. ¿Qué hace aquí el perro este?*
+- Средний род: *esto, eso, aquello* — о неизвестном предмете или ситуации. *¿Qué es esto? Aquello fue increíble.*
+- Устойчиво: *a eso de las ocho* (около), *por eso* (поэтому), *eso sí* (зато), *en esto* (в этот момент).
+== EX
+c: En ___ época no había móviles. | esa | *aquella || Далёкое прошлое — *aquel*.
+c: ___ año estoy aprendiendo mucho. | Aquel | *Este || Текущий год — *este*.
+c: Llegué a Madrid en 2010; ___ año conocí a mi mujer. | este | *ese || Упомянутое время — *ese*.
+c: Juan y Ana son abogados; ___ trabaja en un banco y aquel en un bufete. | *esta | aquella || *Esta* — последняя названная (Ана).
+c: — ¿Vienes? — ___ es lo que no sé. | Esto | *Eso || О только что сказанном — *eso*.
+c: El vecino ___ siempre hace ruido. | *ese | aquí || Постпозиция — раздражение.
+c: ¿Qué es ___ que tienes en la mano? | aquello | *eso || У собеседника — *eso*.
+c: Llegaré a ___ de las nueve. | esto | *eso || *A eso de* — около.
+c: ¿Ves ___ montañas de allá? | esas | *aquellas || *Allá* — далеко.
+c: Estábamos cenando y en ___ sonó el teléfono. | eso | *esto || *En esto* — в этот момент.
+i: Es caro; ___ sí, es de muy buena calidad. {указ.} = eso || *Eso sí* — зато.
+i: Llovía mucho; por ___ nos quedamos en casa. {указ.} = eso
+g: [Aquello] que pasó en el viaje no lo olvidaré nunca.
+t: Около восьми мы поужинали. = A eso de las ocho cenamos.
+== TEST
+c: ___ verano voy a Rusia. | Aquel | *Este
+c: El coche ___ no arranca nunca. | *este | esto
+c: En ___ tiempos la vida era más dura. | estos | *aquellos
+i: Llegó tarde; por ___ se enfadó el jefe. {указ.} = eso
+c: Ana y Luis vinieron; ___ trajo vino y aquella, postre. | *este | ese
+t: Что это такое? = ¿Qué es esto? / ¿Qué es eso?
+
+@id g-c-05
+@level B2
+@title Los posesivos: combinaciones y valores
+@ru Притяжательные: сочетания и значения
+# Порядок с числами и определителями
+- Притяжательное + числительное + существительное: *sus dos hermanos, mis primeros libros*.
+- Притяжательное + *dos primeros*: *Solo tengo sus dos primeros discos.*
+- Указательное/артикль + существительное + ударная форма: *este amigo mío, un primo tuyo, esos libros suyos*.
+# Значения
+- Ударная форма после существительного — «один из»: *un amigo mío* = один из моих друзей.
+- *Lo mío / lo tuyo* — «моё дело, мой конёк»: *Lo tuyo es la música.* *Lo suyo con Ana* — его отношения с Аной.
+- *Los míos / los tuyos* — родные, свои: *Pasaré la Navidad con los míos.*
+- *De las suyas* — его обычные выходки: *Ya está haciendo de las suyas.*
+- В обращениях: *¡Hijo mío! ¡Dios mío! ¡Amor mío!*
+- Двусмысленность *su*: уточняем *de él / de ella / de usted*: *el coche de ella*.
+- С частями тела, одеждой и вещами в возвратных конструкциях — артикль: *Me duele la cabeza. Se puso el abrigo.*
+== EX
+c: Solo he leído ___ novelas. | primeras sus dos | *sus dos primeras || Притяжательное + число + *primeras*.
+c: Ayer vi a ___ . | mi un primo | *un primo mío || Неопределённый артикль + существ. + ударная форма.
+c: ___ amigos tuyos son muy simpáticos. | Tus estos | *Estos || Указательное + существ. + ударная форма.
+c: ___ es la cocina: cocinas genial. | El tuyo | *Lo tuyo || *Lo tuyo* — «твоё призвание».
+c: En Navidad vuelvo a casa con ___ . | lo mío | *los míos || *Los míos* — родные.
+c: El niño ya está haciendo de ___ . | sus | *las suyas || *Hacer de las suyas* — проказничать.
+c: ¡Dios ___ , qué susto! | mi | *mío || Обращение — ударная форма.
+c: Me he cortado ___ dedo. | mi | *el || Часть тела — артикль.
+c: ¿Es el coche de Juan o de Ana? — Es el coche de ___ . | su | *ella || Уточнение *su* — *de ella*.
+c: ¿Qué pasó con ___ con Marta? ¿Seguís juntos? | el suyo | *lo tuyo || *Lo tuyo con…* — «твои отношения с…»
+i: Te presento a una compañera ___ . {мой} = mía
+i: Esos zapatos no son míos, son ___ (de ti). {твой} = tuyos
+g: Me encantan [sus] [dos] primeros discos.
+t: Один мой друг живёт в Валенсии. = Un amigo mío vive en Valencia.
+== TEST
+c: Llámame cuando quieras, ___ . | amor mi | *amor mío
+c: ___ es el deporte: juegas muy bien. | El tuyo | *Lo tuyo
+c: He visto a ___ . | tu un vecino | *un vecino tuyo
+c: Se quitó ___ abrigo. | su | *el
+i: Paso las fiestas con ___ (родные). {мои} = los míos
+t: Это ваше дело (а не моё). = Eso es asunto vuestro. / Eso es cosa vuestra. / Eso es asunto suyo.
+
+@id g-c-06
+@level B2
+@title Indefinidos y cuantificadores
+@ru Неопределённые местоимения и квантификаторы
+# Un / algún / cualquier
+- *Un* — один (число) или некий: *Tengo un coche.* *Ni un (solo) euro* — ни одного.
+- *Algún* — какой-нибудь (неизвестно какой): *¿Tienes alguna pregunta?* После существительного в отрицании усиливает: *No tengo duda alguna* = ninguna.
+- *Cualquier(a)* — любой, без разницы: *Llámame a cualquier hora. Un libro cualquiera* — какой-нибудь (неважный), пренебрежительно.
+# Отрицание
+- *Nada, nadie, ninguno, nunca, tampoco* после глагола требуют *no*: *No vino nadie.* Перед глаголом — без *no*: *Nadie vino.*
+- *Ni siquiera* — даже не: *Ni siquiera me saludó.*
+# Количество
+- *Bastante / demasiado / mucho / poco* согласуются перед существительным: *bastantes libros, demasiada gente*; перед прилагательным не меняются: *bastante caro*.
+- *Un poco de* + сущ. (положительно) vs *poco* (недостаточно): *Tengo un poco de tiempo* / *Tengo poco tiempo.*
+- *Cada* не меняется: *cada día, cada uno*. *Todos los días* = *cada día*. *Todo el mundo* — все.
+- *Varios, diversos, sendos* (по одному каждому): *Los niños llevaban sendos regalos.*
+- *Demás* — остальные: *los demás, lo demás*.
+== EX
+c: ¿Tienes ___ idea de dónde está? | alguno | *alguna || *Idea* — ж. р.
+c: No tengo duda ___ : es él. | ninguno | *alguna || После существительного в отрицании *alguna* = никакой.
+c: Puedes venir ___ día. | cualquiera | *cualquier || Перед существительным — *cualquier*.
+c: No es un libro ___ ; es una primera edición. | cualquier | *cualquiera || После существительного — *cualquiera*.
+c: ___ siquiera me dio las gracias. | No | *Ni || *Ni siquiera* — даже не.
+c: No ha llamado ___ . | alguien | *nadie || Отрицание — *nadie*.
+c: Había ___ gente en la plaza. | demasiado | *demasiada || Перед сущ. ж. р. — согласуется.
+c: Este piso es ___ caro. | bastantes | *bastante || Перед прилагательным — не меняется.
+c: Tengo ___ tiempo, ¿te ayudo? | poco | *un poco de || Положительно — *un poco de*.
+c: Ellos se fueron; ___ nos quedamos. | los otros | *los demás || Остальные — *los demás*.
+i: No me queda ni ___ euro. {один} = un
+i: ___ alumno tiene su libro. {каждый} = Cada
+g: No conozco a [nadie] en esta ciudad.
+t: Любой может это сделать. = Cualquiera puede hacerlo. / Cualquier persona puede hacerlo.
+== TEST
+c: ¿Has visto ___ película de Almodóvar? | algún | *alguna
+c: Ven a ___ hora. | cualquiera | *cualquier
+c: No me gusta ___ de estos. | alguno | *ninguno
+c: Tiene ___ problemas. | bastante | *bastantes
+i: Se fue sin decir ___ . {ничего} = nada
+t: Он даже не поздоровался. = Ni siquiera saludó. / Ni siquiera me saludó.
+
+@id g-c-07
+@level B2
+@title El pronombre se
+@ru Местоимение se: все значения
+# Значения se
+| возвратное | *Me lavo. Se peina.* |
+| взаимное | *Se quieren. Nos escribimos.* |
+| вместо *le/les* перед *lo/la* | *Se lo di.* |
+| безличное | *Se vive bien aquí. Se busca a los culpables.* |
+| пассивное | *Se venden pisos.* (глагол согласуется) |
+| непреднамеренное | *Se me cayó el vaso.* |
+| усилительное (полнота) | *Se comió toda la tarta. Se lo bebió todo.* |
+| изменение значения | *ir / irse, dormir / dormirse, quedar / quedarse, llevar / llevarse* |
+# Порядок местоимений
+*Se* — всегда первым; затем 2-е лицо, потом 1-е, потом 3-е: *Se me olvidó. Se te ha roto. No te me pongas nervioso.*
+# Непреднамеренность
+*Se* + косвенное (кому) + глагол в 3 л. (согласуется с предметом): *Se me han perdido las llaves. Se nos olvidó el pan.*
+== EX
+c: ___ me cayó el móvil al agua. | Me | *Se || Непреднамеренное — *se me*.
+c: Se me ___ las llaves. | ha olvidado | *han olvidado || Глагол согласуется с *las llaves*.
+c: Se ___ pisos en el centro. | vende | *venden || Пассивное *se* — согласование с *pisos*.
+c: En este país se ___ muy bien. | viven | *vive || Безличное — 3 л. ед. ч.
+c: El niño ___ toda la pizza. | comió | *se comió || Усилительное *se* — «целиком».
+c: Ana y Luis ___ conocieron en Madrid. | le | *se || Взаимное.
+c: ¿El libro? Ya ___ di a Pedro. | le lo | *se lo || *Le + lo* → *se lo*.
+c: Me voy, ¿___ quedas o vienes? | se | *te || *Quedarse* — остаться.
+c: Anoche ___ viendo la tele. | dormí | *me dormí || *Dormirse* — заснуть.
+c: No ___ pongas nervioso, por favor. | se me | *te me || Порядок: 2-е лицо, потом 1-е.
+i: A los niños se ___ olvidó la mochila. {кому} = les
+i: ¡Se ___ ha roto el vaso! (a nosotros) {кому} = nos
+g: Se [me] [rompieron] las gafas.
+t: У меня закончились деньги. = Se me ha acabado el dinero. / Se me acabó el dinero.
+== TEST
+c: Se ___ los coches de segunda mano. | alquila | *alquilan
+c: Se le ___ el café encima. | cayeron | *cayó
+c: Mis padres ___ llevan muy bien. | les | *se
+c: ¿Las fotos? Ya ___ mandé a tu madre. | le las | *se las
+i: Juan se ___ un pollo entero. {comer, indefinido} = comió
+t: Здесь едят очень поздно. = Aquí se come muy tarde. / Aquí se cena muy tarde.
+
+@id g-c-08
+@level B2
+@title Los adverbios: intensificar y matizar
+@ru Наречия: усиление и смягчение
+# Усилители
+*Sumamente, enormemente, increíblemente, excesivamente, extremadamente, tremendamente* + прилагательное: *sumamente importante.*
+# Смягчители
+*Ligeramente, levemente, algo, un poco, un tanto*: *Está algo cansado. El precio es ligeramente superior.* *Un poco* — чаще с негативными качествами: *un poco caro* (не *un poco barato*).
+# -mente
+- От женской формы: *rápida → rápidamente*. Ударение сохраняется: *fácilmente*.
+- Два наречия подряд — *-mente* только у последнего: *clara y sencillamente*.
+- Наречие оценки к целой фразе: *Afortunadamente, nadie resultó herido. Sinceramente, no me gusta.*
+# Другие
+- *Apenas* — едва; почти не: *Apenas come.* = *No come apenas.*
+- *Siquiera / ni siquiera*; *incluso* — даже: *Vino incluso el director.*
+- *Recién* + причастие (Исп.): *pan recién hecho*.
+- *Ya / todavía / aún*; *ya no* — больше не; *todavía no* — ещё не.
+- Наречные выражения: *a menudo, de repente, a propósito, sin querer, a ciegas, a la fuerza, de golpe, a escondidas*.
+== EX
+c: El tema es ___ importante. | sumamente mucho | *sumamente || Усилитель перед прилагательным.
+c: El precio es ___ superior al del año pasado. | *ligeramente | fuertemente || Смягчение — *ligeramente*.
+c: El hotel es un poco ___ . | barato | *caro || *Un poco* — с негативным качеством.
+c: Habla ___ y despacio. | claramente | *clara || Два наречия — *-mente* только у последнего.
+c: ___ , nadie se hizo daño. | Afortunado | *Afortunadamente || Оценка всей фразы.
+c: Está tan triste que ___ come. | ya | *apenas || *Apenas* — почти не.
+c: Vinieron todos, ___ el director. | siquiera | *incluso || *Incluso* — даже (утвердительно).
+c: Me encanta el pan ___ hecho. | justo | *recién || *Recién* + причастие.
+c: Lo hice ___ , perdona. | a propósito | *sin querer || Нечаянно — *sin querer*.
+c: ___ empezó a llover muy fuerte. | A menudo | *De repente || Вдруг — *de repente*.
+i: Lo resolvió muy ___ . {fácil} = fácilmente
+i: Salieron de casa a ___ para que nadie los viera. {тайком} = escondidas
+g: Ya [no] vivo en Moscú; [todavía] trabajo para una empresa rusa.
+t: Честно говоря, мне не нравится. = Sinceramente, no me gusta. / La verdad, no me gusta.
+== TEST
+c: Estoy ___ cansado, pero sigo. | mucho un | *algo
+c: Lo dijo ___ y amablemente. | educadamente | *educada
+c: Vinieron ___ mis suegros. | siquiera | *incluso
+c: ___ llegó, se puso a trabajar. | Ya | *Apenas
+i: Viene a ___ (часто) a vernos. {наречие} = menudo
+t: К счастью, мы приехали вовремя. = Afortunadamente, llegamos a tiempo. / Por suerte, llegamos a tiempo.

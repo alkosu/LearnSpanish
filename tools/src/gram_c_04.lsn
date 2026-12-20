@@ -1,0 +1,289 @@
+@id g-c-23
+@level B2
+@title Relativos: oraciones explicativas y especificativas
+@ru Относительные: ограничительные и пояснительные
+# Два типа
+- **Ограничительные** (без запятых) выделяют часть: *Los alumnos que estudian aprueban.* — только те, кто учится.
+- **Пояснительные** (в запятых) добавляют информацию обо всех: *Los alumnos, que estudian, aprueban.* — все учатся.
+# Наклонение
+- Известный антецедент — индикатив: *Busco al chico que vive aquí.*
+- Неизвестный, несуществующий, искомый — субхунтив: *Busco a alguien que hable ruso. No hay nada que me guste.*
+- В пояснительных — почти всегда индикатив.
+# Формы
+- *que* — основная. После предлога — *el/la/los/las que* или *quien(es)* (люди): *la chica con la que / con quien hablaste*.
+- *el cual / la cual / los cuales / lo cual* — книжные, после предлогов и в пояснительных: *Llegó tarde, lo cual me molestó.*
+- *lo que / lo cual* — о целой фразе: *No llamó, lo que me preocupa.*
+- *cuyo/a/os/as* — чей (согласуется с тем, чем владеют): *El escritor cuya novela leí.*
+- *donde, como, cuando, cuanto*: *la casa donde nací; la forma como lo dijo; todo cuanto tengo*.
+- Без антецедента: *Quien / El que quiera, que venga. Lo que dices es verdad.*
+== EX
+c: Busco a alguien que ___ alemán. | habla | *hable || Неизвестное лицо — субхунтив.
+c: Conozco a una chica que ___ alemán. | hable | *habla || Известное — индикатив.
+c: No hay nada que me ___ . | gusta | *guste || Отрицание существования.
+c: El escritor ___ novela leí vive en Madrid. | que su | *cuya || Принадлежность — *cuyo*.
+c: Es una ciudad ___ calles son estrechas. | cuyos | *cuyas || *Cuyo* согласуется с *calles*.
+c: Llegó tarde, ___ molestó a todos. | que | *lo cual || О целой фразе.
+c: La empresa para ___ trabajo es alemana. | que | *la que || После предлога — артикль + *que*.
+c: Los amigos con ___ viajé son de Sevilla. | que | *quienes
+c: ___ quiera venir, que venga. | Que | *Quien
+c: Haz ___ te digo. | que | *lo que
+c: Esta es la casa ___ nací. | que | *donde
+c: Mi hermano, ___ vive en Londres, viene mañana. | el que | *que || Пояснительное — в запятых, *que*.
+i: Necesito un piso que ___ (tener) terraza. {tener} = tenga
+i: Ese es el chico con ___ salía mi hermana. {отн. местоимение} = el que / quien / el cual
+g: El profesor, [cuyas] clases son muy buenas, se jubila.
+t: Ищу кого-нибудь, кто говорит по-русски. = Busco a alguien que hable ruso.
+== TEST
+c: ¿Hay alguien aquí que ___ cocinar? | sabe | *sepa
+c: Tengo un vecino que ___ el piano. | toque | *toca
+c: La señora ___ hijo es médico vive aquí. | que su | *cuyo
+c: No contestó, ___ me preocupó. | que | *lo que
+i: Esta es la razón por ___ me fui. {отн. местоимение} = la que / la cual
+t: Это человек, с которым я работаю. = Es la persona con la que trabajo. / Es la persona con quien trabajo.
+
+@id g-c-24
+@level B2
+@title Oraciones condicionales con si
+@ru Условные предложения с si
+# Три типа
+| реальное | *si* + настоящее → настоящее / будущее / императив | *Si llueve, no salgo. Si puedes, llámame.* |
+| маловероятное, нереальное сейчас | *si* + имперфект субхунтива → кондисьонал | *Si tuviera tiempo, viajaría.* |
+| нереальное в прошлом | *si* + плюсквамперфект субхунтива → *habría* + прич. / *hubiera* + прич. | *Si hubiera estudiado, habría aprobado.* |
+| смешанное | *si* + плюскв. субх. → кондисьонал (результат сейчас) | *Si hubiera aceptado, ahora viviría en Roma.* |
+# О прошлом в индикативе
+*Si* + перфекто/индефинидо → любое: *Si no has entendido, pregúntame. Si lo dijo, será verdad.*
+! После *si* «если» не бывает будущего, кондисьонала и презенте субхунтива: нельзя *si tendré*, *si tendría*.
+# Si — не только «если»
+- «ли» в косвенном вопросе: *No sé si vendrá.* (здесь будущее можно)
+- Возражение: *¡Si ya te lo dije!* — Да я же тебе говорил!
+== EX
+c: Si ___ tiempo, iré al gimnasio. | tendré | *tengo || После *si* — не будущее.
+c: Si ___ dinero, me compraría un barco. | tendría | *tuviera
+c: Si lo ___ , te lo habría dicho. | supiera | *hubiera sabido || Прошлое — плюсквамперфект.
+c: Si hubieras estudiado, ___ . | aprobarías | *habrías aprobado
+c: Si hubiera aceptado aquel trabajo, ahora ___ en Londres. | habría vivido | *viviría || Смешанное.
+c: Si no has entendido algo, ___ . | preguntaras | *pregunta
+c: No sé si ___ mañana. | venga | *vendrá || Косвенный вопрос — будущее можно.
+c: Si ___ tú, no lo haría. | soy | *fuera
+c: Si mañana ___ bueno, iremos a la playa. | haría | *hace
+c: ¡Si ya te lo ___ ayer! | diga | *dije || Возражение: «да ведь».
+c: Si me lo ___ , te ayudaría. | pides | *pidieras || Нереальное сейчас — имперфект субхунтива.
+c: Si no ___ tan tarde, te acompañaría. | es | *fuera
+i: Si ___ (yo) más alto, jugaría al baloncesto. {ser} = fuera / fuese
+i: Si me ___ (tú) avisado, habría venido. {haber} = hubieras / hubieses
+g: Si [hubiera] [sabido] que estabas enfermo, te habría visitado.
+t: Если бы ты пришёл, ты бы с ним познакомился. = Si hubieras venido, lo habrías conocido. / Si hubieras venido, lo hubieras conocido.
+== TEST
+c: Si ___ , no saldremos. | lloverá | *llueve
+c: Si ___ millonario, viajaría por el mundo. | sería | *fuera
+c: Si me hubieras llamado, ___ . | iría | *habría ido
+c: Si hubiéramos salido antes, ahora ya ___ allí. | habríamos estado | *estaríamos
+i: Si ___ (vosotros) cansados, descansad. {estar} = estáis
+t: Если бы у меня было время, я бы учил китайский. = Si tuviera tiempo, estudiaría chino. / Si tuviese tiempo, aprendería chino.
+
+@id g-c-25
+@level B2
+@title Otros nexos condicionales
+@ru Другие условные союзы
+# Все с субхунтивом
+| *siempre que / siempre y cuando* | при условии, что | *Te lo dejo siempre que me lo devuelvas.* |
+| *con tal de que* | лишь бы | *Haré lo que sea con tal de que estés bien.* |
+| *a condición de que* | при условии | |
+| *en caso de que* | в случае если | *En caso de que llueva, se suspende.* |
+| *a no ser que / a menos que / salvo que* | если не, разве что | *Iré, a no ser que llueva.* |
+| *como* (в начале, угроза/предупреждение) | если только | *Como no estudies, suspenderás.* |
+| *por si (acaso)* + индикатив/имп. субх. | на случай если | *Llévate el paraguas por si llueve.* |
+# Другие способы
+- *De* + инфинитив: *De haberlo sabido, no habría ido.*
+- Герундий: *Saliendo ahora, llegaremos a tiempo.*
+- *Con que* + субхунтив / *con* + инф. — достаточно: *Con que me llames, basta.*
+- *Si no… (no)*: *Si no fuera por ti…*
+- *Excepto si / salvo si* + индикатив.
+! *Siempre que* + индикатив = «каждый раз, когда»; + субхунтив = «при условии».
+== EX
+c: Te presto el coche siempre que me lo ___ mañana. | devuelves | *devuelvas || *Siempre que* = при условии — субхунтив.
+c: Iremos a la playa, a no ser que ___ . | llueve | *llueva
+c: En caso de que ___ problemas, llámame. | tienes | *tengas
+c: Como no ___ , suspenderás. | estudias | *estudies || *Como* в начале — угроза, субхунтив.
+c: Llévate el abrigo por si ___ frío. | haga | *hace || *Por si* — индикатив.
+c: Haría cualquier cosa con tal de que ___ feliz. | eres | *fueras
+c: ___ el tren ahora, llegaremos a tiempo. | Si cogiendo | *Cogiendo || Герундий с условием.
+c: ___ haberlo sabido, no habría venido. | Para | *De
+c: Siempre que ___ a Madrid, visito a mi tía. | vaya | *voy || «Каждый раз, когда» — индикатив.
+c: No saldremos, a menos que ___ el tiempo. | mejora | *mejore
+c: Con que me ___ , es suficiente. | avisas | *avises
+c: Lo compro, salvo que ___ demasiado caro. | es | *sea
+i: Firma aquí, a condición de que lo ___ (tú) antes. {leer} = leas
+i: Apunta mi número por si lo ___ (tú). {necesitar} = necesitas
+g: Te ayudo, [siempre] [que] me ayudes tú también.
+t: Возьми зонт на случай, если пойдёт дождь. = Llévate el paraguas por si llueve. / Coge el paraguas por si llueve.
+== TEST
+c: Salimos a las ocho, a no ser que ___ algo. | pasa | *pase
+c: Como no ___ ahora, perderás el tren. | sales | *salgas
+c: En caso de que ___ , avísame. | llegas tarde | *llegues tarde
+c: Llévate dinero por si ___ algo. | necesites | *necesitas
+i: Lo hago con tal de que me ___ (tú) tranquilo. {dejar} = dejes
+t: Я пойду, если только не будет дождя. = Iré, a no ser que llueva. / Iré, a menos que llueva. / Iré, salvo que llueva.
+
+@id g-c-26
+@level B2
+@title Oraciones concesivas
+@ru Уступка: aunque, a pesar de que, por mucho que…
+# Aunque
+- + индикатив — факт известен, и он не мешает: *Aunque llueve, salgo.* (сейчас идёт дождь)
+- + субхунтив — неизвестно/неважно, или факт признаётся, но отбрасывается: *Aunque llueva, saldré.* (даже если пойдёт; даже если идёт — всё равно)
+- + имперфект субхунтива — маловероятно/нереально: *Aunque tuviera dinero, no lo compraría.*
+# Другие
+| *a pesar de que / pese a que* | несмотря на то что (как *aunque*) |
+| *a pesar de* + инф./сущ. | *A pesar de estar cansado, siguió.* |
+| *por mucho/más que* + глагол | сколько ни: *Por mucho que insistas, no iré.* |
+| *por (muy)* + прил./нар. + *que* | каким бы ни: *Por muy rico que sea, no es feliz.* |
+| *aun* + герундий | даже: *Aun sabiéndolo, no dijo nada.* |
+| *si bien* + индикатив | хотя (книжн.) |
+| *y eso que* + индикатив | и это при том, что: *Suspendió, y eso que estudió mucho.* |
+| редупликация | *Digan lo que digan, lo haré. Pase lo que pase…* |
+== EX
+c: Aunque ___ muy cansado, terminé el trabajo. | estuviera | *estaba || Известный факт — индикатив.
+c: Aunque mañana ___ , iremos de excursión. | llueve | *llueva || Неизвестно — субхунтив.
+c: Aunque ___ millonario, no me compraría ese coche. | soy | *fuera || Нереально.
+c: Por mucho que ___ , no te lo voy a decir. | insistes | *insistas
+c: Por muy listo que ___ , no aprobará sin estudiar. | es | *sea
+c: A pesar de ___ cansado, siguió corriendo. | está | *estar
+c: ___ sabiendo la verdad, no dijo nada. | Aunque | *Aun
+c: Suspendió, y eso que ___ mucho. | estudiara | *estudió
+c: Digan lo que ___ , lo haré. | dicen | *digan || Редупликация — субхунтив.
+c: Pase lo que ___ , te quiero. | pasa | *pase
+c: ___ que hacía frío, nos bañamos. | A pesar | *A pesar de
+c: Si ___ el libro es interesante, es muy largo. | también | *bien
+i: Por más que lo ___ (yo), no lo entiendo. {intentar} = intento / intente
+i: Aunque me lo ___ (tú) mil veces, no te creo. {jurar} = jures
+g: [Por] mucho que [corras], no llegarás a tiempo.
+t: Что бы ни случилось, звони мне. = Pase lo que pase, llámame.
+== TEST
+c: Aunque ___ (это точно дорого — факт), lo compraré. | sea caro | *es caro
+c: Aunque ___ (puede que llueva), saldré. | llueve | *llueva
+c: Por mucho que ___ , no adelgaza. | come poco | *coma poco
+c: A pesar de que ___ , no estudia. | sea listo | *es listo
+i: Por muy tarde que ___ (ser), llámame. {ser} = sea
+t: Даже если бы у меня было время, я бы не пошёл. = Aunque tuviera tiempo, no iría. / Aunque tuviese tiempo, no iría.
+
+@id g-c-27
+@level B2
+@title Verbos de entendimiento y percepción
+@ru Глаголы мнения и восприятия: индикатив или субхунтив
+# Правило
+- Утверждение: *creer, pensar, opinar, parecer, suponer, imaginar, ver, oír, notar, recordar, saber, estar seguro de* + *que* + **индикатив**: *Creo que tienes razón. Veo que estás cansado.*
+- Отрицание: + **субхунтив**: *No creo que tengas razón. No veo que haya problema.*
+- Отрицательный вопрос — часто индикатив (ждём «да»): *¿No crees que es tarde?*
+- Императив отрицания — индикатив: *No pienses que es fácil.*
+# Смена значения
+- *Comprender / entender / explicar que* + субхунтив = «понимать, почему (принимать)»: *Entiendo que estés enfadado.* + индикатив = «понимать факт»: *Entiendo que no vienes.*
+- *Sentir* + индикатив = чувствовать: *Siento que alguien me mira.*; + субхунтив = сожалеть: *Siento que no puedas venir.*
+- *Decir* + индикатив = сообщить; + субхунтив = велеть.
+- *Ver bien / mal que* + субхунтив = одобрять/не одобрять.
+== EX
+c: Creo que ___ razón. | tengas | *tienes
+c: No creo que ___ razón. | tienes | *tengas
+c: ¿No crees que ___ demasiado tarde? | sea | *es || Отрицательный вопрос — индикатив.
+c: No pienses que ___ fácil. | sea | *es || Отрицательный императив — индикатив.
+c: Me parece que ___ a llover. | vaya | *va
+c: No me parece que ___ buena idea. | es | *sea
+c: Entiendo que ___ enfadado conmigo. | estás | *estés || «Понимаю, почему» — субхунтив.
+c: Siento que no ___ venir. | puedes | *puedas || *Sentir* = сожалеть.
+c: Siento que alguien me ___ . | mire | *mira || *Sentir* = чувствовать.
+c: No recuerdo que me lo ___ . | dijiste | *dijeras
+c: Supongo que ya ___ la noticia. | sepas | *sabes
+c: No está claro que ___ el acuerdo. | firmarán | *firmen
+i: No veo que ___ (haber) ningún problema. {haber} = haya
+i: Estoy seguro de que ___ (él) mañana. {venir} = vendrá
+g: No [pienso] que [sea] mala persona.
+t: Не думаю, что он придёт. = No creo que venga. / No pienso que venga.
+== TEST
+c: Pienso que ___ un error. | sea | *es
+c: No pienso que ___ un error. | es | *sea
+c: Comprendo que ___ nervioso. | estás | *estés
+c: ¿No te parece que ___ caro? | sea | *es
+i: No imaginaba que ___ (tú) tan alto. {ser} = fueras / fueses
+t: Мне кажется, что он прав. = Me parece que tiene razón. / Creo que tiene razón.
+
+@id g-c-28
+@level B2
+@title Estilo indirecto
+@ru Косвенная речь
+# Сдвиг времён (вводящий глагол в прошлом)
+| прямая речь | косвенная |
+| настоящее *vivo* | имперфект *vivía* |
+| перфекто / индефинидо *he/viví* | плюсквамперфект *había vivido* (индефинидо часто остаётся) |
+| будущее *viviré* | кондисьонал *viviría* |
+| презенте субхунтива *viva* | имперфект субхунтива *viviera* |
+| императив *ven* | имперфект субхунтива *que viniera* |
+Если сказанное всё ещё актуально, время можно не менять: *Me dijo que se llama Ana.*
+# Другие изменения
+- *hoy → aquel día, mañana → al día siguiente, ayer → el día anterior, aquí → allí, este → aquel, venir → ir, traer → llevar*.
+- Вопрос да/нет → *si*; со словом → то же слово: *Me preguntó si estaba bien / dónde vivía.*
+- Глаголы-«пересказчики»: *pedir, ordenar, aconsejar, recomendar, sugerir* + *que* + субхунтив; *comentar, explicar, contar, asegurar, prometer* + индикатив.
+== EX
+c: «Estoy cansado». → Dijo que ___ cansado. | está | *estaba
+c: «He terminado». → Dijo que ___ . | ha terminado | *había terminado
+c: «Vendré mañana». → Dijo que ___ al día siguiente. | vendrá | *vendría
+c: «Llámame». → Me pidió que lo ___ . | llamo | *llamara
+c: «¿Tienes hambre?» → Me preguntó ___ tenía hambre. | que | *si
+c: «¿Dónde vives?» → Me preguntó ___ vivía. | si | *dónde
+c: «Espero que vengas». → Dijo que esperaba que ___ . | vengas | *viniera
+c: «Mañana es fiesta». → Dijo que ___ era fiesta. | mañana | *al día siguiente
+c: «Ven aquí». → Me dijo que ___ allí. | viniera | *fuera
+c: «Te traeré el libro». → Dijo que me ___ el libro. | traería | *llevaría
+c: «No fumes». → El médico me aconsejó que no ___ . | fumo | *fumara
+c: «Me llamo Ana». → Me dijo que se ___ Ana. (актуально) | llamara | *llama
+i: «Lo haré». → Prometió que lo ___ . {hacer} = haría
+i: «¿Has visto a Luis?» → Me preguntó si ___ a Luis. {ver} = había visto
+g: Me aseguró que ya [había] [pagado] la factura.
+t: Он сказал, что придёт завтра. = Dijo que vendría mañana. / Dijo que vendría al día siguiente.
+== TEST
+c: «Vivo en Murcia». → Dijo que ___ en Murcia. | vivirá | *vivía
+c: «Cierra la puerta». → Me ordenó que ___ la puerta. | cerraba | *cerrara
+c: «¿Vienes?» → Me preguntó si ___ . | venga | *iba
+c: «Ayer llovió». → Dijo que ___ había llovido. | ayer | *el día anterior
+i: «Te llamaré». → Me dijo que me ___ . {llamar} = llamaría
+t: Она спросила меня, где я работаю. = Me preguntó dónde trabajaba. / Me preguntó dónde trabajo.
+
+@id g-c-29
+@level B2
+@title Las preposiciones
+@ru Предлоги: продвинутые случаи
+# Por / para
+| *para* | цель, получатель, срок, направление, мнение, сравнение | *para mí, para el lunes, para ser ruso…* |
+| *por* | причина, средство, путь, обмен, цена, приблизительное время/место, исполнитель в пассиве, «ради» | *por ti, por la mañana, por aquí, por 10 €, por correo* |
+- *Estar para* — вот-вот / в настроении; *estar por* — склоняться; *quedar por* + инф. — оставаться сделать.
+# Другие
+- *Ante* — перед (в присутствии / перед лицом): *ante el juez, ante esta situación*.
+- *Bajo* — под (в т. ч. перен.): *bajo cero, bajo control*. *Tras* — после, за: *tras la reunión, uno tras otro*.
+- *Mediante* — посредством; *según* — согласно; *durante* — в течение; *hacia* — к, около; *hasta* — до, даже; *sin, sobre, contra, desde*.
+# Глаголы с предлогом
+*pensar en, soñar con, depender de, tratarse de, consistir en, contar con, casarse con, enamorarse de, acordarse de, darse cuenta de, confiar en, insistir en, tardar en, negarse a, atreverse a, arrepentirse de, quejarse de, despedirse de*.
+== EX
+c: Estoy pensando ___ ti. | de | *en
+c: Anoche soñé ___ mi abuela. | de | *con
+c: Se casó ___ un italiano. | a | *con
+c: Todo depende ___ ti. | en | *de
+c: El trabajo consiste ___ atender a clientes. | de | *en
+c: No me di cuenta ___ la hora. | en | *de
+c: Tardé dos horas ___ llegar. | para | *en
+c: Se negó ___ firmar. | de | *a
+c: Gracias ___ todo. | para | *por
+c: Este regalo es ___ ti. | por | *para
+c: El informe es ___ el viernes. | por | *para
+c: Lo hice ___ ti, porque te quiero. | para | *por
+c: Aún quedan muchas cosas ___ hacer. | para | *por
+c: La temperatura bajó a cinco grados ___ cero. | sobre | *bajo
+i: Se arrepintió ___ lo que dijo. {предлог} = de
+i: El acusado declaró ___ el juez. {«перед»} = ante
+g: Puedes contar [con] nosotros; confía [en] mí.
+t: Это зависит от погоды. = Depende del tiempo.
+== TEST
+c: Me acuerdo mucho ___ ti. | en | *de
+c: Insistió ___ pagar él. | a | *en
+c: Lo enviaré ___ correo. | para | *por
+c: ___ ser extranjero, habla muy bien. | Por | *Para
+i: ¿De qué se ___ la película? {tratar} = trata
+t: Он влюбился в мою сестру. = Se enamoró de mi hermana.

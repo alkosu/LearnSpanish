@@ -1,4 +1,4 @@
-/* Español A1→B1 — движок приложения.
+/* Español A1→B2 — движок приложения.
    Данные курса: data/course.json + data/lessons/*.json + data/vocab/*.json
    Прогресс: localStorage + (опционально) Google-таблица на Диске пользователя. */
 (() => {
@@ -8,7 +8,7 @@
   const view = $('#view');
   const DAY = 864e5, MIN = 6e4;
   const LKEY = 'espB1.state.v1';
-  const LEVELS = ['A1', 'A2', 'B1'];
+  const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 
   // ---------- state ----------
   const defState = () => ({
@@ -445,7 +445,7 @@
   }
   function aiPrompt(it, res, given) {
     const T = taskInfo(it), verdict = res === 'ok' ? 'верно' : res === 'accent' ? 'почти верно (ошибка в ударении/ñ)' : 'неверно';
-    const L = ['Я учу испанский (уровень A1–B1), родной язык — русский. Отвечай по-русски, коротко и понятно.'];
+    const L = ['Я учу испанский (уровень A1–B2), родной язык — русский. Отвечай по-русски, коротко и понятно.'];
     if (T.kind === 'word') {
       L.push(`Объясни слово «${T.word.es}» (${T.word.ru}): значение и оттенки, как употребляется, частые сочетания, 3 коротких примера с переводом.` + (res !== 'ok' ? ' Я ошибся — объясни, чем моё слово отличается от правильного и как не путать.' : ''));
     } else {
@@ -604,7 +604,8 @@
     const p = S.pointer[kind];
     if (p && UNITS[p] && !lessonState(p).done) return UNITS[p];
     const st = startIdx();
-    return unitsOf(kind).find(u => u.idx >= st && !lessonState(u.id).done) || null;
+    // для B2 слов нет — тогда продолжаем лексику с первой непройденной темы
+    return unitsOf(kind).find(u => u.idx >= st && !lessonState(u.id).done) || (kind === 'vocab' ? unitsOf(kind).find(u => !lessonState(u.id).done) : null) || null;
   }
   async function buildSession(minutes) {
     const budget = minutes * 60; let used = 0; const q = [];
@@ -862,7 +863,7 @@
   };
   screens.drill = () => screens.verbs();
   screens.verbs = async () => {
-    const T = ['pres', 'indef', 'imperf', 'perf', 'fut', 'cond', 'subj', 'imp', 'impneg', 'plus', 'ger', 'part'];
+    const T = ['pres', 'indef', 'imperf', 'perf', 'fut', 'cond', 'subj', 'imp', 'impneg', 'plus', 'ger', 'part', 'subjimp', 'subjperf', 'subjplus', 'futperf', 'condperf'];
     const sets = COURSE.verbSets || {};
     const names = COURSE.verbSetNames || {};
     const st = S.settings;

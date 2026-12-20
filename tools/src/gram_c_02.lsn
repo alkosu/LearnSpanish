@@ -1,0 +1,276 @@
+@id g-c-09
+@level B2
+@title Pretérito imperfecto: valores avanzados
+@ru Имперфект: продвинутые значения
+@drill imperf: ser ir ver estar tener querer pensar decir
+# Кроме описания и привычки
+- **Вежливость**: *Quería pedirte un favor. Venía a preguntar por el piso.* — мягче, чем настоящее.
+- **Прерванное действие / намерение**: *Iba a llamarte, pero me quedé dormido. Justo salía cuando sonó el teléfono.*
+- **Несостоявшийся план** (*Pensaba / Iba a*): *Pensaba ir al cine, pero llueve.*
+- **Игровой и воображаемый мир** (дети): *Yo era el policía y tú eras el ladrón.*
+- **Удивление от уже известного**: *¿No eras tú vegetariano?* — «ты же был…?»
+- **Вместо кондисьонала** в разговорной речи: *Yo que tú, me compraba ese coche. Si tuviera dinero, me iba de viaje.*
+- **Повторение чужих слов** (косвенная речь): *Me dijo que estaba cansado.*
+# Имперфект vs индефинидо
+Имперфект — фон, процесс, рамка; индефинидо — событие, итог: *Estaba en la ducha cuando llamaste.*
+== EX
+c: Buenos días, ___ hablar con el director. | quiero | *quería || Вежливый имперфект.
+c: ___ a llamarte, pero se me olvidó. | Fui | *Iba || Несостоявшееся намерение.
+c: Justo ___ de casa cuando empezó a llover. | salí | *salía || Действие прервано событием.
+c: Vamos a jugar: yo ___ la princesa y tú el dragón. | fui | *era || Игровой мир — имперфект.
+c: ¿Pero tú no ___ en Madrid? ¿Qué haces aquí? | viviste | *vivías || Удивление: «ты же жил…?»
+c: Yo que tú, ___ ese piso ahora mismo. | compré | *compraba || Разг. вместо кондисьонала.
+c: Me dijo que ___ muy cansado. | estuvo | *estaba || Косвенная речь: состояние — имперфект.
+c: ___ ir a la playa, pero hace mal tiempo. | Pensé | *Pensaba || Несостоявшийся план.
+c: Cuando ___ en la ducha, llamaste. | estuve | *estaba || Фон — имперфект.
+c: Ayer ___ tres horas en el médico. | estaba | *estuve || Ограниченный период — индефинидо.
+i: ¿Qué ___ (usted)? ¿Pan? {desear} = deseaba || Вежливый вопрос продавца.
+i: ¡Hola! ___ (yo) a preguntar si hay habitaciones libres. {venir} = Venía
+g: [Iba] a decírtelo, pero llegó tu madre.
+t: Я хотел попросить тебя об одолжении. = Quería pedirte un favor.
+== TEST
+c: Perdone, ___ saber el precio. | quise | *quería
+c: ¿No ___ tú el que no bebía café? | fuiste | *eras
+c: Justo ___ a cenar cuando llegaron. | empezamos | *íbamos
+i: Yo que tú, se lo ___ . {decir} = decía
+c: El año pasado ___ en Roma una semana. | estaba | *estuve
+t: Я собирался тебе позвонить, но забыл. = Iba a llamarte, pero se me olvidó. / Iba a llamarte pero me olvidé.
+
+@id g-c-10
+@level B2
+@title Futuro simple y compuesto
+@ru Будущее простое и сложное
+@drill fut,futperf: hacer decir poner salir tener venir poder saber querer haber
+# Futuro compuesto: habré + причастие
+- Действие, завершённое к моменту в будущем: *A las diez ya habré terminado.*
+- **Предположение о недавнем прошлом** (= перфекто): *No contesta; habrá salido.* — наверное, вышел.
+# Предположение
+| настоящее | футуро простое | *¿Dónde está Juan? — Estará en casa.* |
+| недавнее прошлое (перфекто) | футуро сложное | *Habrá perdido el tren.* |
+| прошлое (индефинидо / имперфект) | кондисьонал | *Serían las ocho cuando llegó.* |
+# Другие значения
+- *Ya* + футуро — откладывание без обещания: *Ya te llamaré. Ya veremos.*
+- Уступка: *Será muy listo, pero no estudia.* — Может, он и умный, но…
+- Удивление, возмущение: *¿Será posible? ¡Será tonto!*
+- Приказ: *No matarás. Harás lo que te digo.*
+== EX
+c: No contesta. ___ el móvil apagado. | Tiene | *Tendrá || Предположение о настоящем.
+c: Ana no ha llegado. ___ el autobús. | Perderá | *Habrá perdido || Предположение о недавнем прошлом.
+c: Cuando llegues, ya ___ la cena. | prepararé | *habré preparado || Завершено к моменту в будущем.
+c: ___ muy guapo, pero es antipático. | Es | *Será || Уступка: «может, он и красивый…»
+c: — ¿Quedamos? — Ya te ___ . | llamo | *llamaré || *Ya* + футуро — «как-нибудь».
+c: ¿Qué hora es? — No sé, ___ las tres. | son | *serán
+c: ¡___ posible! Otra vez llueve. | Es | *Será || Возмущение.
+c: Para el lunes ya ___ (nosotros) la mudanza. | haremos | *habremos hecho
+c: ¿Quién ___ a estas horas? | llama | *llamará || Предположение-вопрос.
+c: No ___ (mandamiento). | robas | *robarás || Футуро как приказ.
+i: Mañana ___ (yo) a las seis. {salir} = saldré
+i: ¿Por qué no ha venido Luis? — ___ enfermo. {ponerse} = Se habrá puesto
+g: Ya [habrán] [llegado] a Madrid; salieron a las ocho.
+t: Наверное, он уже ушёл. = Ya se habrá ido. / Se habrá ido ya.
+== TEST
+c: — ¿Dónde está tu hermano? — No sé, ___ en el trabajo. | está seguro | *estará
+c: Han llamado; ___ el cartero. | será | *habrá sido
+c: A las ocho ya ___ el informe. | terminaré | *habré terminado
+i: ___ (él) rico, pero no es feliz. {ser} = Será
+c: — ¿Me lo arreglas? — Ya ___ . | veo | *veremos
+t: К понедельнику я закончу работу. = Para el lunes habré terminado el trabajo. / Para el lunes ya habré terminado el trabajo.
+
+@id g-c-11
+@level B2
+@title Condicional simple y compuesto
+@ru Кондисьонал простой и сложный
+@drill cond,condperf: hacer decir poner salir tener venir poder saber querer haber
+# Condicional simple
+- Гипотеза о настоящем/будущем: *Me comería una paella entera. ¿Qué harías con un millón?*
+- Вежливость: *¿Podría ayudarme? Me gustaría…*
+- Совет: *Deberías descansar. Yo que tú, iría al médico.*
+- Предположение о прошлом: *Serían las diez cuando llamó.* — было, наверное, десять.
+- Будущее в прошлом: *Dijo que vendría.*
+# Condicional compuesto: habría + причастие
+- Нереальное в прошлом: *Yo lo habría hecho de otra manera.* — я бы сделал (но не сделал).
+- Предположение о предпрошлом: *Cuando llegué, ya se habrían ido.*
+- Будущее совершённое в прошлом: *Dijo que a las ocho ya habría terminado.*
+- Упрёк, совет о прошлом: *Habrías debido decírmelo.*
+== EX
+c: ¡Qué hambre! Me ___ un bocadillo enorme. | como | *comería || Гипотеза о настоящем.
+c: ¿___ cerrar la ventana, por favor? | Puede | *Podría || Вежливая просьба.
+c: Yo en tu lugar, ___ con él. | hablo | *hablaría || Совет.
+c: Cuando llegó, ___ las once. | serán | *serían || Предположение о прошлом.
+c: Me prometió que ___ pronto. | volverá | *volvería || Будущее в прошлом.
+c: Yo no lo ___ así; fue un error. | hubiera hecho mal | *habría hecho || Нереальное прошлое.
+c: Dijo que a las ocho ya ___ . | terminaría | *habría terminado || Будущее совершённое в прошлом.
+c: ¿Qué ___ tú en mi situación? | harás | *harías
+c: Me ___ ayudarte, pero no puedo. | gusta | *gustaría
+c: No sabía dónde estaban las llaves; las ___ mi hijo. | cogió | *habría cogido || Предположение о предпрошлом.
+i: Con más tiempo, ___ (yo) a pie. {ir} = iría
+i: ___ (tú) que avisarme antes. {tener, сложный} = Habrías tenido
+g: En tu lugar, yo no le [habría] [dicho] nada.
+t: Что бы ты сделал с миллионом евро? = ¿Qué harías con un millón de euros?
+== TEST
+c: ¿Me ___ un favor, por favor? | hiciste | *harías
+c: ___ las nueve cuando empezó la tormenta. | Serán | *Serían
+c: Yo ___ otro color, pero me gusta. | habré elegido | *habría elegido
+i: ___ (tú) descansar más. {deber} = Deberías
+c: Dijo que ___ con nosotros. | vendrá | *vendría
+t: Я бы купил этот дом, но он был слишком дорогим. = Habría comprado esa casa, pero era demasiado cara. / Yo habría comprado esa casa, pero era demasiado cara.
+
+@id g-c-12
+@level B2
+@title Pretérito perfecto de subjuntivo
+@ru Перфект субхунтива (haya hecho)
+@drill subjperf: hacer decir llegar terminar ver volver poner escribir
+# Форма
+*haya, hayas, haya, hayamos, hayáis, hayan* + причастие: *haya hecho, hayas visto*.
+# Когда
+Там, где нужен субхунтив, а действие **уже завершено** (к настоящему или к моменту в будущем):
+- Чувства и оценки о недавнем: *Me alegro de que hayas venido. Es raro que no haya llamado.*
+- Сомнение: *No creo que lo haya terminado. Dudo que hayan llegado.*
+- Будущее совершённое во временных придаточных: *Cuando hayas terminado, avísame.*
+- Желание: *Ojalá haya aprobado.*
+- Относительные: *El que haya terminado puede salir.*
+! Сравните: *Me alegro de que vengas* (сейчас / в будущем) — *Me alegro de que hayas venido* (уже пришёл).
+== EX
+c: Me alegro de que ___ bien al examen. | te ha ido | *te haya ido || Чувство о завершённом.
+c: No creo que Luis ___ ya. | ha llegado | *haya llegado || Сомнение.
+c: Cuando ___ los deberes, podrás jugar. | has terminado | *hayas terminado || Будущее совершённое во временном придаточном.
+c: Ojalá ___ el tren. | han cogido | *hayan cogido
+c: Es extraño que no me ___ . | ha llamado | *haya llamado
+c: Creo que ya ___ . | haya salido | *ha salido || *Creo que* — индикатив.
+c: El que ___ el ejercicio, que lo entregue. | ha hecho | *haya hecho
+c: Siento mucho que ___ problemas. | habéis tenido | *hayáis tenido
+c: Me alegrará que ___ a mi fiesta el sábado. | hayas venido | *vengas || О будущем — презенте субхунтива.
+c: Dudo que ___ toda la verdad. | ha dicho | *haya dicho
+i: Espero que ___ (vosotros) bien el viaje. {pasar} = hayáis pasado
+i: No es posible que ___ (él) tan pronto. {volver} = haya vuelto
+g: Cuando [hayas] [leído] el libro, déjamelo.
+t: Я рад, что ты пришёл. = Me alegro de que hayas venido.
+== TEST
+c: No pienso que ___ mala intención. | ha tenido | *haya tenido
+c: Avísame cuando ___ . | has llegado | *hayas llegado
+c: Ojalá ___ bien. | ha salido | *haya salido
+i: Es una pena que no ___ (vosotros) venir. {poder} = hayáis podido
+c: Estoy seguro de que lo ___ . | haya entendido | *ha entendido
+t: Не думаю, что он это сделал. = No creo que lo haya hecho. / No pienso que lo haya hecho.
+
+@id g-c-13
+@level B2
+@title Pretérito imperfecto de subjuntivo
+@ru Имперфект субхунтива (hiciera)
+@drill subjimp: hablar comer vivir tener ser ir hacer decir poder estar saber venir querer dar
+# Форма
+От 3-го л. мн. ч. индефинидо: *tuvieron → tuvie- → tuviera, tuvieras, tuviera, tuviéramos, tuvierais, tuvieran*. Вариант на *-se*: *tuviese* (то же значение).
+= conj subjimp: hablar tener ser
+# Когда
+- Главный глагол в **прошедшем** или кондисьонале → в придаточном имперфект субхунтива: *Quería que vinieras. Me pidió que lo llamara. Sería mejor que te fueras.*
+- Нереальное условие в настоящем: *Si tuviera dinero, viajaría.*
+- *Ojalá* + имперфект — маловероятное желание: *Ojalá estuvieras aquí.*
+- *Como si* + имперфект субхунтива: *Habla como si fuera el jefe.*
+- Вежливость: *Quisiera una habitación.*
+== EX
+c: Mi madre quería que ___ médico. | sea | *fuera || Главный в прошлом → имперфект субхунтива.
+c: Te pedí que me ___ . | llames | *llamaras
+c: Si ___ más tiempo, aprendería a tocar el piano. | tengo | *tuviera || Нереальное условие.
+c: Ojalá ___ aquí conmigo. | estás | *estuvieras || Маловероятное желание.
+c: Habla como si lo ___ todo. | sabe | *supiera || *Como si* — имперфект субхунтива.
+c: ___ una mesa para dos, por favor. | Quiera | *Quisiera || Вежливость.
+c: Sería mejor que ___ (vosotros) en tren. | vais | *fuerais
+c: No creía que ___ tan difícil. | es | *fuera
+c: Me sorprendió que no ___ nadie. | viene | *viniera
+c: El médico me aconsejó que ___ menos. | fume | *fumara
+i: Les dije que ___ (ellos) silencio. {hacer} = hicieran
+i: Si ___ (yo) tú, no lo haría. {ser} = fuera
+g: Me gustaría que [vinieras] a mi cumpleaños.
+t: Если бы у меня были деньги, я бы купил дом у моря. = Si tuviera dinero, compraría una casa junto al mar. / Si tuviera dinero, me compraría una casa cerca del mar.
+== TEST
+c: Quería que me ___ la verdad. | dices | *dijeras
+c: Si ___ mejor, saldríamos. | hace | *hiciera
+c: Ojalá ___ hablar ruso. | sé | *supiera
+i: Nos pidieron que ___ (nosotros) pronto. {llegar} = llegáramos
+c: Actúa como si no ___ nada. | pasa | *pasara
+t: Я хотел, чтобы ты мне помог. = Quería que me ayudaras. / Quería que me ayudases.
+
+@id g-c-14
+@level B2
+@title Pluscuamperfecto de subjuntivo
+@ru Плюсквамперфект субхунтива (hubiera hecho)
+@drill subjplus: hacer decir saber ver estar ir poder venir
+# Форма
+*hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran* + причастие (или *hubiese…*).
+# Когда
+- **Нереальное условие в прошлом**: *Si hubiera estudiado, habría aprobado.* — Если бы я учился (но не учился)…
+- Смешанное: *Si hubiera estudiado medicina, ahora sería médico.*
+- Сожаление: *Ojalá hubiera ido.* — Жаль, что не пошёл. *¡Quién lo hubiera dicho!*
+- Субхунтив о предпрошлом при главном в прошлом: *Me molestó que no me hubieras avisado.*
+- *Como si* + плюсквамперфект: *Me miró como si hubiera visto un fantasma.*
+- В разговорной речи вместо *habría*: *Si lo hubiera sabido, no hubiera venido.*
+== EX
+c: Si ___ antes, habrías cogido el tren. | salías | *hubieras salido || Нереальное условие в прошлом.
+c: Si lo hubiera sabido, ___ . | vendría | *habría venido
+c: Si hubiera estudiado más, ahora ___ un buen trabajo. | habría tenido | *tendría || Смешанное: результат в настоящем.
+c: Ojalá ___ a la fiesta; dicen que fue genial. | fui | *hubiera ido || Сожаление о прошлом.
+c: Me molestó que no me ___ . | avisabas | *hubieras avisado
+c: Estaba pálido, como si ___ un fantasma. | veía | *hubiera visto
+c: ¡Quién lo ___ dicho! | habría | *hubiera
+c: No creía que ___ tan pronto. | habían terminado | *hubieran terminado
+c: Si me ___ , te habría ayudado. | llamabas | *hubieras llamado
+c: Me sorprendió que ya ___ . | se habían ido | *se hubieran ido
+i: Si ___ (yo) el billete antes, habría pagado menos. {comprar} = hubiera comprado / hubiese comprado
+i: Ojalá no le ___ (tú) nada. {decir} = hubieras dicho / hubieses dicho
+g: Si [hubieras] [venido], lo habrías pasado bien.
+t: Если бы я знал, я бы тебе позвонил. = Si lo hubiera sabido, te habría llamado. / Si lo hubiese sabido, te habría llamado. / Si lo hubiera sabido, te hubiera llamado.
+== TEST
+c: Si ___ el despertador, no habría llegado tarde. | oía | *hubiera oído
+c: Ojalá ___ más tiempo con mis abuelos. | pasé | *hubiera pasado
+c: Si hubieras aceptado aquel trabajo, ahora ___ en Londres. | habrías vivido | *vivirías
+i: Me dolió que no me lo ___ (tú). {contar} = hubieras contado / hubieses contado
+c: Habla como si ___ allí. | estaba | *hubiera estado
+t: Жаль, что я не учил испанский раньше. = Ojalá hubiera estudiado español antes. / Ojalá hubiese estudiado español antes.
+
+@id g-c-15
+@level B2
+@title Formas no personales y perífrasis verbales
+@ru Неличные формы и глагольные перифразы
+# Инфинитив
+- *De* + инфинитив = условие: *De haberlo sabido, no habría venido.*
+- *Al* + инфинитив = когда: *Al salir, cierra.*
+- *Con* + инфинитив = уступка/достаточность: *Con estudiar un poco, apruebas.*
+- Приказ: *¡A dormir! ¡No tocar!*
+# Герундий
+- Способ: *Aprendió jugando.* Условие: *Hablando se entiende la gente.* Одновременность: *Salió corriendo.*
+- ! Герундий не выражает последствие или признак предмета: *Una caja conteniendo libros* — ошибка → *que contiene*.
+# Причастие
+- Абсолютная конструкция: *Terminada la reunión, nos fuimos.* = Когда закончилось собрание…
+# Перифразы
+| начало | *ponerse a, echarse a (llorar/reír), romper a (llorar)* |
+| конец | *dejar de, acabar de* (только что), *terminar por* + инф. / *acabar* + герундий (в итоге) |
+| повтор | *volver a* + инф. |
+| длительность | *llevar* + герундий, *seguir / continuar* + герундий, *andar* + герундий (постоянно) |
+| постепенность | *ir* + герундий; *venir* + герундий (с прошлого до сейчас) |
+| вероятность | *deber de* + инф.; *venir a* + инф. (примерно) |
+| результат | *llevar / tener / dejar* + причастие: *Llevo leídas cien páginas.* |
+| вот-вот | *estar a punto de* + инф. |
+== EX
+c: ___ haberlo sabido, no habría venido. | Por | *De || *De* + инфинитив = если бы.
+c: ___ llegar a casa, vi el regalo. | En | *Al || *Al* + инфинитив = когда.
+c: Con ___ un poco, apruebas. | estudiando | *estudiar || *Con* + инфинитив.
+c: ___ la reunión, nos fuimos a comer. | Terminando | *Terminada || Абсолютная конструкция с причастием.
+c: Al oír la noticia, se echó a ___ . | llorando | *llorar || *Echarse a* + инфинитив.
+c: Llevo dos horas ___ el autobús. | esperar | *esperando
+c: Mi hijo anda ___ a todo el mundo que se casa. | decir | *diciendo || *Andar* + герундий — постоянно (разг.).
+c: Vengo ___ este problema desde hace años. | sufrir | *sufriendo || *Venir* + герундий — с прошлого до сейчас.
+c: Eso viene a ___ unos cien euros. | costando | *costar || *Venir a* — примерно.
+c: Llevo ___ cien páginas del libro. | leyendo | *leídas || *Llevar* + причастие — результат.
+c: Tanto insistir, terminó ___ que sí. | dicho | *diciendo || *Terminar* + герундий — в итоге.
+c: Se ha vendido una caja ___ libros antiguos. | conteniendo | *que contiene || Герундий не определяет предмет.
+i: Cuando nos vio, ___ a reír. {romper, indefinido} = rompió / se echó
+i: Me lo ___ dicho mil veces: no fumes. {tener, presente} = tiene
+g: El tren está [a] [punto] de salir.
+t: Он постепенно привыкает к новой жизни. = Se va acostumbrando a su nueva vida. / Poco a poco se va acostumbrando a su nueva vida.
+== TEST
+c: ___ verla, supe que algo pasaba. | En | *Al
+c: Sigue ___ en la misma empresa. | trabajar | *trabajando
+c: ___ la cena, salimos a pasear. | Acabando | *Acabada
+c: ___ tener unos cuarenta años (наверное). | Debe a | *Debe de
+i: Llevo ___ (escribir) tres capítulos. {причастие} = escritos
+t: Если бы я знал это, я бы не пришёл. = De haberlo sabido, no habría venido. / Si lo hubiera sabido, no habría venido.

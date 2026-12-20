@@ -1086,6 +1086,238 @@
 "title": "Los relativos quien, como y donde",
 "titleRu": "Относительные quien, como, donde",
 "file": "lessons/g-b-34.json"
+},
+{
+"id": "g-c-01",
+"kind": "grammar",
+"level": "B2",
+"title": "El sustantivo: género, número y casos especiales",
+"titleRu": "Существительное: род, число, особые случаи",
+"file": "lessons/g-c-01.json"
+},
+{
+"id": "g-c-02",
+"kind": "grammar",
+"level": "B2",
+"title": "El adjetivo: posición y cambio de significado",
+"titleRu": "Прилагательное: место и смена значения",
+"file": "lessons/g-c-02.json"
+},
+{
+"id": "g-c-03",
+"kind": "grammar",
+"level": "B2",
+"title": "Los artículos: usos avanzados",
+"titleRu": "Артикли: продвинутые случаи",
+"file": "lessons/g-c-03.json"
+},
+{
+"id": "g-c-04",
+"kind": "grammar",
+"level": "B2",
+"title": "Los demostrativos: espacio, tiempo y actitud",
+"titleRu": "Указательные: пространство, время и отношение",
+"file": "lessons/g-c-04.json"
+},
+{
+"id": "g-c-05",
+"kind": "grammar",
+"level": "B2",
+"title": "Los posesivos: combinaciones y valores",
+"titleRu": "Притяжательные: сочетания и значения",
+"file": "lessons/g-c-05.json"
+},
+{
+"id": "g-c-06",
+"kind": "grammar",
+"level": "B2",
+"title": "Indefinidos y cuantificadores",
+"titleRu": "Неопределённые местоимения и квантификаторы",
+"file": "lessons/g-c-06.json"
+},
+{
+"id": "g-c-07",
+"kind": "grammar",
+"level": "B2",
+"title": "El pronombre se",
+"titleRu": "Местоимение se: все значения",
+"file": "lessons/g-c-07.json"
+},
+{
+"id": "g-c-08",
+"kind": "grammar",
+"level": "B2",
+"title": "Los adverbios: intensificar y matizar",
+"titleRu": "Наречия: усиление и смягчение",
+"file": "lessons/g-c-08.json"
+},
+{
+"id": "g-c-09",
+"kind": "grammar",
+"level": "B2",
+"title": "Pretérito imperfecto: valores avanzados",
+"titleRu": "Имперфект: продвинутые значения",
+"file": "lessons/g-c-09.json"
+},
+{
+"id": "g-c-10",
+"kind": "grammar",
+"level": "B2",
+"title": "Futuro simple y compuesto",
+"titleRu": "Будущее простое и сложное",
+"file": "lessons/g-c-10.json"
+},
+{
+"id": "g-c-11",
+"kind": "grammar",
+"level": "B2",
+"title": "Condicional simple y compuesto",
+"titleRu": "Кондисьонал простой и сложный",
+"file": "lessons/g-c-11.json"
+},
+{
+"id": "g-c-12",
+"kind": "grammar",
+"level": "B2",
+"title": "Pretérito perfecto de subjuntivo",
+"titleRu": "Перфект субхунтива (haya hecho)",
+"file": "lessons/g-c-12.json"
+},
+{
+"id": "g-c-13",
+"kind": "grammar",
+"level": "B2",
+"title": "Pretérito imperfecto de subjuntivo",
+"titleRu": "Имперфект субхунтива (hiciera)",
+"file": "lessons/g-c-13.json"
+},
+{
+"id": "g-c-14",
+"kind": "grammar",
+"level": "B2",
+"title": "Pluscuamperfecto de subjuntivo",
+"titleRu": "Плюсквамперфект субхунтива (hubiera hecho)",
+"file": "lessons/g-c-14.json"
+},
+{
+"id": "g-c-15",
+"kind": "grammar",
+"level": "B2",
+"title": "Formas no personales y perífrasis verbales",
+"titleRu": "Неличные формы и глагольные перифразы",
+"file": "lessons/g-c-15.json"
+},
+{
+"id": "g-c-16",
+"kind": "grammar",
+"level": "B2",
+"title": "Ser, estar y parecer",
+"titleRu": "Ser, estar и parecer",
+"file": "lessons/g-c-16.json"
+},
+{
+"id": "g-c-17",
+"kind": "grammar",
+"level": "B2",
+"title": "Verbos de cambio",
+"titleRu": "Глаголы изменения («стать»)",
+"file": "lessons/g-c-17.json"
+},
+{
+"id": "g-c-18",
+"kind": "grammar",
+"level": "B2",
+"title": "Voz pasiva y voz media",
+"titleRu": "Пассивный и «средний» залог",
+"file": "lessons/g-c-18.json"
+},
+{
+"id": "g-c-19",
+"kind": "grammar",
+"level": "B2",
+"title": "Construcciones comparativas",
+"titleRu": "Сравнительные конструкции",
+"file": "lessons/g-c-19.json"
+},
+{
+"id": "g-c-20",
+"kind": "grammar",
+"level": "B2",
+"title": "Oraciones causales",
+"titleRu": "Причина: porque, como, ya que, puesto que…",
+"file": "lessons/g-c-20.json"
+},
+{
+"id": "g-c-21",
+"kind": "grammar",
+"level": "B2",
+"title": "Oraciones consecutivas",
+"titleRu": "Следствие: así que, por eso, de ahí que…",
+"file": "lessons/g-c-21.json"
+},
+{
+"id": "g-c-22",
+"kind": "grammar",
+"level": "B2",
+"title": "Oraciones temporales",
+"titleRu": "Время: cuando, en cuanto, apenas, hasta que…",
+"file": "lessons/g-c-22.json"
+},
+{
+"id": "g-c-23",
+"kind": "grammar",
+"level": "B2",
+"title": "Relativos: oraciones explicativas y especificativas",
+"titleRu": "Относительные: ограничительные и пояснительные",
+"file": "lessons/g-c-23.json"
+},
+{
+"id": "g-c-24",
+"kind": "grammar",
+"level": "B2",
+"title": "Oraciones condicionales con si",
+"titleRu": "Условные предложения с si",
+"file": "lessons/g-c-24.json"
+},
+{
+"id": "g-c-25",
+"kind": "grammar",
+"level": "B2",
+"title": "Otros nexos condicionales",
+"titleRu": "Другие условные союзы",
+"file": "lessons/g-c-25.json"
+},
+{
+"id": "g-c-26",
+"kind": "grammar",
+"level": "B2",
+"title": "Oraciones concesivas",
+"titleRu": "Уступка: aunque, a pesar de que, por mucho que…",
+"file": "lessons/g-c-26.json"
+},
+{
+"id": "g-c-27",
+"kind": "grammar",
+"level": "B2",
+"title": "Verbos de entendimiento y percepción",
+"titleRu": "Глаголы мнения и восприятия: индикатив или субхунтив",
+"file": "lessons/g-c-27.json"
+},
+{
+"id": "g-c-28",
+"kind": "grammar",
+"level": "B2",
+"title": "Estilo indirecto",
+"titleRu": "Косвенная речь",
+"file": "lessons/g-c-28.json"
+},
+{
+"id": "g-c-29",
+"kind": "grammar",
+"level": "B2",
+"title": "Las preposiciones",
+"titleRu": "Предлоги: продвинутые случаи",
+"file": "lessons/g-c-29.json"
 }
 ],
 "verbSets": {
