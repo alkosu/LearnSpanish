@@ -1,6 +1,6 @@
 // Офлайн-кэш. Приложение и course.json: сначала сеть, при отсутствии — кэш.
 // Файлы тем (data/vocab, data/lessons) меняются только с новой версией: отдаём из кэша сразу и тихо обновляем.
-const C = 'esp-v11';
+const C = 'esp-v12';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('esp-') && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())
@@ -11,11 +11,11 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
   if (/\/data\/(vocab|lessons)\//.test(u.pathname)) {
     e.respondWith(caches.open(C).then(c => c.match(e.request)).then(hit => {
-      const net = fetch(e.request).then(r => put(e.request, r));
+      const net = fetch(e.request, { cache: 'no-cache' }).then(r => put(e.request, r));
       if (hit) { e.waitUntil(net.catch(() => { })); return hit; }
       return net;
     }));
     return;
   }
-  e.respondWith(fetch(e.request).then(r => put(e.request, r)).catch(() => caches.open(C).then(c => c.match(e.request))));
+  e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => put(e.request, r)).catch(() => caches.open(C).then(c => c.match(e.request))));
 });

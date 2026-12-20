@@ -688,6 +688,11 @@
     if (RUN && !confirm('Прервать занятие?')) return;
     if (RUN) finish(true);
     document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.go === (name === 'drill' ? 'verbs' : name)));
+    if (typeof screens[name] !== 'function') { // старая версия кода в кэше — один раз перезагружаемся
+      if (!sessionStorage.getItem('espReload')) { sessionStorage.setItem('espReload', '1'); location.reload(); return; }
+      name = 'home';
+    }
+    sessionStorage.removeItem('espReload');
     view.innerHTML = '<p class="mute">Загрузка…</p>';
     try { await screens[name](arg); } catch (e) { console.error(e); view.innerHTML = `<div class="fb bad">Ошибка: ${esc(e.message)}</div>`; }
     window.scrollTo(0, 0);
