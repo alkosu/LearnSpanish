@@ -1,5 +1,5 @@
 // Офлайн-кэш: сначала сеть, при отсутствии — кэш.
-const C = 'esp-v3';
+const C = 'esp-v4';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

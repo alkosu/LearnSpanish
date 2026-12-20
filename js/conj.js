@@ -22,8 +22,8 @@
 
   // stem changes: which persons of present (0,1,2,5) change
   const STEM = {
-    ie: 'cerrar comenzar empezar pensar despertar entender perder querer preferir sentir mentir divertir encender fregar nevar recomendar sentar merendar calentar atravesar defender convertir sugerir herir hervir',
-    ue: 'contar costar encontrar mostrar probar recordar soñar volar acostar almorzar aprobar colgar sonar poder volver mover llover doler devolver resolver morder oler dormir morir',
+    ie: 'cerrar comenzar empezar pensar despertar entender perder querer preferir sentir mentir divertir encender fregar nevar recomendar sentar merendar calentar atravesar defender convertir sugerir herir hervir referir negar arrepentir invertir advertir regar sembrar confesar apretar temblar atender acertar manifestar gobernar extender tender ascender descender consentir requerir digerir pervertir divertir',
+    ue: 'contar costar encontrar mostrar probar recordar soñar volar acostar almorzar aprobar colgar sonar poder volver mover llover doler devolver resolver morder oler dormir morir soler demostrar acordar soltar comprobar renovar esforzar rogar absolver envolver promover conmover forzar torcer cocer recostar descolgar',
     i: 'pedir servir repetir vestir seguir conseguir elegir corregir medir reír sonreír freír despedir impedir competir',
     jugar: 'jugar'
   };
@@ -46,8 +46,9 @@
     dar: { pres: ['doy', 'das', 'da', 'damos', 'dais', 'dan'], indef: ['di', 'diste', 'dio', 'dimos', 'disteis', 'dieron'], subj: ['dé', 'des', 'dé', 'demos', 'deis', 'den'] },
     haber: { pres: ['he', 'has', 'ha', 'hemos', 'habéis', 'han'], subj: ['haya', 'hayas', 'haya', 'hayamos', 'hayáis', 'hayan'] },
     saber: { subj: ['sepa', 'sepas', 'sepa', 'sepamos', 'sepáis', 'sepan'] },
-    ver: { imperf: ['veía', 'veías', 'veía', 'veíamos', 'veíais', 'veían'], indef: ['vi', 'viste', 'vio', 'vimos', 'visteis', 'vieron'] },
+    ver: { pres: ['veo', 'ves', 've', 'vemos', 'veis', 'ven'], imperf: ['veía', 'veías', 'veía', 'veíamos', 'veíais', 'veían'], indef: ['vi', 'viste', 'vio', 'vimos', 'visteis', 'vieron'] },
     oír: { pres: ['oigo', 'oyes', 'oye', 'oímos', 'oís', 'oyen'] },
+    adquirir: { pres: ['adquiero', 'adquieres', 'adquiere', 'adquirimos', 'adquirís', 'adquieren'], subj: ['adquiera', 'adquieras', 'adquiera', 'adquiramos', 'adquiráis', 'adquieran'] },
     reír: { pres: ['río', 'ríes', 'ríe', 'reímos', 'reís', 'ríen'], indef: ['reí', 'reíste', 'rio', 'reímos', 'reísteis', 'rieron'], subj: ['ría', 'rías', 'ría', 'riamos', 'riais', 'rían'] },
     sonreír: { pres: ['sonrío', 'sonríes', 'sonríe', 'sonreímos', 'sonreís', 'sonríen'], indef: ['sonreí', 'sonreíste', 'sonrio', 'sonreímos', 'sonreísteis', 'sonrieron'], subj: ['sonría', 'sonrías', 'sonría', 'sonriamos', 'sonriais', 'sonrían'] },
     freír: { pres: ['frío', 'fríes', 'fríe', 'freímos', 'freís', 'fríen'], indef: ['freí', 'freíste', 'frio', 'freímos', 'freísteis', 'frieron'], subj: ['fría', 'frías', 'fría', 'friamos', 'friais', 'frían'] }
@@ -104,14 +105,15 @@
     else if (/ger$|gir$/.test(v)) forms[0] = st.slice(0, -1) + 'jo';
     else if (/guir$/.test(v)) forms[0] = (t ? stemChange(st, t) : st).slice(0, -1) + 'o';
     else if (/[aeiou]cer$|[aeiou]cir$/.test(v) && !['hacer', 'decir', 'cocer', 'mecer'].includes(v)) forms[0] = st.slice(0, -1) + 'zco';
+    else if (/[^aeiou]cer$|[^aeiou]cir$|^cocer$/.test(v)) forms[0] = (t ? stemChange(st, t) : st).slice(0, -1) + 'zo';
     if (['tener', 'venir', 'decir'].includes(v)) {
       const m = { tener: ['tienes', 'tiene', 'tienen'], venir: ['vienes', 'viene', 'vienen'], decir: ['dices', 'dice', 'dicen'] }[v];
       forms[1] = m[0]; forms[2] = m[1]; forms[5] = m[2];
     }
-    if (/iar$|uar$/.test(v) && ACC_I.includes(v)) [0, 1, 2, 5].forEach(i => forms[i] = accentStemVowel(st) + e[i]);
+    if (ACC_I.includes(v)) [0, 1, 2, 5].forEach(i => forms[i] = accentStemVowel(st) + e[i]);
     return forms;
   }
-  const ACC_I = ['enviar', 'confiar', 'esquiar', 'fotografiar', 'guiar', 'variar', 'continuar', 'actuar', 'graduar', 'evaluar', 'situar', 'reunir', 'prohibir'];
+  const ACC_I = ['enviar', 'confiar', 'esquiar', 'fotografiar', 'guiar', 'variar', 'continuar', 'actuar', 'graduar', 'evaluar', 'situar', 'reunir', 'prohibir', 'vaciar', 'enfriar', 'criar', 'desviar', 'ampliar', 'espiar', 'fiar', 'acentuar', 'efectuar', 'rehusar', 'aislar'];
   function accentStemVowel(st) { const i = Math.max(st.lastIndexOf('i'), st.lastIndexOf('u')); return st.slice(0, i) + (st[i] === 'i' ? 'í' : 'ú') + st.slice(i + 1); }
   function fixAccentPrefix(b) {
     return f => {
@@ -123,6 +125,7 @@
   function preterite(v) {
     if (FULL[v] && FULL[v].indef) return FULL[v].indef.slice();
     const b = base(v); if (b) return preterite(b.b).map(f => b.pre + f).map(f => b.b === 'ver' ? f : f);
+    if (!STRONG_STEM[v] && /ducir$/.test(v)) STRONG_STEM[v] = v.slice(0, -4) + 'uj';
     if (STRONG_STEM[v]) {
       const s = STRONG_STEM[v];
       return STRONG.map((x, i) => {
@@ -177,6 +180,7 @@
   }
   function gerund(v) {
     if (GER[v]) return GER[v];
+    const bb = base(v); if (bb && GER[bb.b]) return bb.pre + GER[bb.b];
     const c = cls(v), st = stemOf(v);
     if (c === 'ar') return st + 'ando';
     if (/[aeo]$/.test(st) || /uir$/.test(v) && !/guir$/.test(v)) return st + 'yendo';
@@ -197,6 +201,7 @@
     let forms = e.map(x => fixOrth(st) + x);
     const t = stemType[v];
     const ns = fixOrth(stemOf(v));
+    if (ACC_I.includes(v)) { forms[3] = ns + e[3]; forms[4] = ns + e[4]; }
     if (t) {
       // nosotros / vosotros: -ar/-er regular stem; -ir: e->i, o->u
       let nv = ns;
@@ -204,6 +209,7 @@
         if (t === 'ue') { const i = ns.lastIndexOf('o'); nv = ns.slice(0, i) + 'u' + ns.slice(i + 1); }
         else nv = stemChange(ns, 'i');
         if (/guir$/.test(v)) nv = nv.replace(/gu$/, 'g');
+        if (/[gc]ir$/.test(v) && /[eo]?g$/.test(nv) && /gir$/.test(v)) nv = nv.replace(/g$/, 'j');
       }
       forms[3] = nv + e[3]; forms[4] = nv + e[4];
       if (c !== 'ir' && /guir$/.test(v)) { }

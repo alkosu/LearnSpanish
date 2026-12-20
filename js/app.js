@@ -14,7 +14,7 @@
   const defState = () => ({
     device: 'd' + Math.random().toString(36).slice(2, 8),
     cards: {}, lessons: {}, sessions: {}, log: [], logSynced: 0,
-    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0 },
+    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5 },
     sheetId: '', lastSync: 0, pointer: { grammar: '', vocab: '' }, myWords: []
   });
   let S = load();
@@ -71,7 +71,11 @@
     const r = await fetch('data/course.json', { cache: 'no-cache' });
     COURSE = await r.json();
     COURSE.units.forEach((u, i) => { u.idx = i; UNITS[u.id] = u; });
+    try { VERBS = await (await fetch('data/verbs.json')).json(); VERBS.forEach(x => VMAP[x.v] = x); } catch (e) { VERBS = []; }
   }
+  let VERBS = []; const VMAP = {};
+  const IMPERS = ['llover', 'nevar'];
+  const verbPool = () => { const n = S.settings.verbPool || 0; return n ? VERBS.slice(0, n >= 9999 ? VERBS.length : n) : []; };
   async function unitData(id) {
     if (id === 'my') return { id: 'my', kind: 'vocab', title: 'Мои слова', words: S.myWords || [] };
     if (cache[id]) return cache[id];
@@ -116,6 +120,8 @@
       const v = pick(d.verbs), t = pick(d.tenses);
       let persons = d.persons || [0, 1, 2, 3, 4, 5];
       if (t === 'imp' || t === 'impneg') persons = persons.filter(p => p > 0);
+      if (IMPERS.includes(v.replace(/se$/, ''))) persons = [2];
+      if ((v === 'haber' || IMPERS.includes(v)) && (t === 'imp' || t === 'impneg')) continue;
       if (t === 'ger' || t === 'part') persons = [0];
       const p = pick(persons);
       const forms = Conj.conj(v, t);
@@ -298,9 +304,26 @@
     lb.forEach(b => b.onclick = () => click(b, 'l')); rb.forEach(b => b.onclick = () => click(b, 'r'));
     box.auto = true; return box;
   };
+  function verbCardItems(v, n) {
+    const ts = (S.settings.myTenses || []).length ? S.settings.myTenses : ['pres'];
+    const seen = new Set(), out = [];
+    for (const x of drillItems({ id: 'vb', drills: [{ tenses: ts, verbs: [v] }] }, n * 4)) {
+      const id = x.tense + x.person; if (seen.has(id)) continue; seen.add(id);
+      out.push(Object.assign(x, { cid: 'vb:' + v, noSrs: 0 })); if (out.length >= n) break;
+    }
+    return out;
+  }
+  R.vintro = (it, done) => {
+    const x = it.vb; const ts = (S.settings.myTenses || []).length ? S.settings.myTenses : ['pres'];
+    const t = ts.includes('pres') ? 'pres' : ts[0];
+    const box = el(`<div><div class="small mute">Новый глагол · №${x.r} по частотности</div><div class="big" style="font-size:28px;margin:6px 0">${esc(x.v)} ${spk(x.v)}</div><div style="font-size:18px;margin-bottom:8px">${esc(x.ru)}</div><div class="theory">${conjTable([x.v], t)}</div><div class="small mute">${Conj.TENSES[t]}. Дальше — два вопроса на спряжение.</div></div>`);
+    setTimeout(() => speak(x.v), 150);
+    box.submit = () => { done('intro'); return true; }; box.isIntro = true; return box;
+  };
   R.conj = (it, done) => {
     const pers = it.tense === 'ger' || it.tense === 'part' ? '' : Conj.PERS[it.person];
-    const sub = Object.assign({}, it, { t: 'input', q: `**${Conj.TENSES[it.tense]}**${pers ? ' · ' + pers : ''}\n*${it.verb}* → ___` });
+    const vi = VMAP[it.verb] || VMAP[it.verb.replace(/se$/, '')];
+    const sub = Object.assign({}, it, { t: 'input', q: `**${Conj.TENSES[it.tense]}**${pers ? ' · ' + pers : ''}\n*${it.verb}* → ___`, hint: vi ? vi.ru : it.hint });
     return R.input(sub, done);
   };
   // vocabulary
@@ -419,10 +442,10 @@
     };
     const ren = R[it.t]; if (!ren) { r.i++; return step(); }
     const node = ren(it, onDone); c.appendChild(node);
-    if (node.isIntro) next.textContent = it.t === 'theory' ? 'Понятно, к упражнениям' : 'Запомнил(а)';
+    if (node.isIntro) next.textContent = it.t === 'theory' ? 'Понятно, к упражнениям' : it.t === 'vintro' ? 'К вопросам' : 'Запомнил(а)';
     else if (!node.submit) { next.textContent = 'Дальше'; next.disabled = true; }
     next.onclick = () => {
-      if (!answered) { if (node.submit) node.submit(); if (it.t === 'theory' || it.t === 'wintro') { r.i++; step(); } return; }
+      if (!answered) { if (node.submit) node.submit(); if (it.t === 'theory' || it.t === 'wintro' || it.t === 'vintro') { r.i++; step(); } return; }
       r.i++; step();
     };
     actions.appendChild(next); view.appendChild(actions);
@@ -530,9 +553,14 @@
       intro.forEach(w => { newV.push({ t: 'wintro', w, cid: 'intro:' + V.id + ':' + wordKey(w), unit: V.id }); used += cost.wintro; });
       intro.forEach(w => { const it = wordItems(V, w); it.t = 'wchoice'; newV.push(it); used += c(it); });
     }
-    // 4. мои глаголы
-    if (S.settings.verbsDaily && (S.settings.myVerbs || []).length && (S.settings.myTenses || []).length) {
-      myVerbItems(S.settings.verbsPerDay || 5).forEach(it => { newG.push(it); used += c(it); });
+    // 4. частотные глаголы: новые по порядку частотности
+    if (S.settings.verbsDaily && verbPool().length && (S.settings.myTenses || []).length) {
+      const fresh = verbPool().filter(x => !card('vb:' + x.v)).slice(0, S.settings.verbsNew || 5);
+      fresh.forEach((x, i) => { if (i > 0 && used > budget * 1.15) return; newG.push({ t: 'vintro', vb: x, cid: 'vintro:' + x.v }); used += 20; verbCardItems(x.v, 2).forEach(it => { newG.push(it); used += c(it); }); });
+    }
+    // 5. мои глаголы
+    if (S.settings.verbsDaily && (S.settings.verbsPerDay ?? 5) > 0 && (S.settings.myVerbs || []).length && (S.settings.myTenses || []).length) {
+      myVerbItems(S.settings.verbsPerDay ?? 5).forEach(it => { newG.push(it); used += c(it); });
     }
     // order: theory first, then interleave
     const out = [];
@@ -550,6 +578,7 @@
   }
   async function itemsForCard(id) {
     const [t, uid, ...k] = id.split(':'); const key = k.join(':');
+    if (t === 'vb') return verbCardItems(uid, 2);
     if (!UNITS[uid] && uid !== 'my') return [];
     const D = await unitData(uid);
     if (t === 'w') { const w = D.words.find(w => wordKey(w) === key); return w ? [wordItems(D, w)] : []; }
@@ -684,19 +713,48 @@
     const touch = () => { st.verbsUpd = Date.now(); save(); syncSoon(); };
     const render = () => {
       const mv = st.myVerbs || [];
-      view.innerHTML = `<div class="card"><h2 style="margin-top:0">Мои глаголы</h2>
-        <div class="small mute">Задайте, какие глаголы и времена учить. Их можно гонять здесь и добавлять в ежедневное занятие.</div>
+      const pool = verbPool(); const PN = st.verbPool || 0;
+      const learned = pool.filter(x => { const c = card('vb:' + x.v); return c && c.reps >= 3; }).length;
+      const started = pool.filter(x => card('vb:' + x.v)).length;
+      const PRESETS = { base: ['pres', 'indef', 'perf'], main: ['pres', 'indef', 'imperf', 'perf', 'fut', 'imp'], all: T.slice() };
+      view.innerHTML = `<div class="card"><h2 style="margin-top:0">Частотные глаголы</h2>
+        <div class="small mute">${VERBS.length} самых употребительных глаголов испанского с переводом. Выберите объём — новые глаголы будут добавляться в ежедневное занятие по порядку частотности, изученные повторяются по интервальной системе.</div>
+        <label>Учить <select id="vpool" style="width:auto">${[[0, 'выкл'], [100, 'топ-100'], [300, 'топ-300'], [500, 'топ-500'], [9999, 'все ' + VERBS.length]].map(([n, l]) => `<option value="${n}" ${n === PN ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+        ${pool.length ? `<div class="small mute">Начато: ${started} · выучено: ${learned} из ${pool.length}</div><div class="bar" style="margin:6px 0 4px"><i style="width:${Math.round(100 * learned / pool.length)}%"></i></div>` : ''}
+        <label>Новых глаголов в занятие <select id="vnew" style="width:auto">${[3, 5, 8, 10, 15].map(n => `<option ${n === (st.verbsNew || 5) ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <div class="mute small" style="margin-top:12px">Времена (для частотных и «моих» глаголов)</div>
+        <div class="row" style="margin:6px 0"><button class="chip" data-pre="base">Базовые: 3</button><button class="chip" data-pre="main">Самые нужные: 6</button><button class="chip" data-pre="all">Все</button></div>
+        <div id="tt" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px;margin-top:6px">${T.map(t => `<label class="chip" style="border:1px solid var(--line);display:flex;gap:6px;align-items:center;margin:0;font-size:14px"><input type="checkbox" value="${t}" ${(st.myTenses || []).includes(t) ? 'checked' : ''} style="width:auto"> ${Conj.TENSES[t]}</label>`).join('')}</div>
+        <label class="row" style="margin-top:12px;gap:8px"><input type="checkbox" id="daily" ${st.verbsDaily ? 'checked' : ''} style="width:auto"> Включать глаголы в ежедневное занятие</label>
+        <div class="row" style="margin-top:12px"><button class="pri" id="gofreq">Тренировка: 20 вопросов</button><button id="vlist">Список глаголов</button></div>
+        <div id="ferr" class="small" style="color:var(--bad);min-height:18px"></div><div id="vtable"></div></div>
+        <div class="card"><h2 style="margin-top:0">Мои глаголы</h2>
+        <div class="small mute">Свой список — дополнительно к частотным. Времена — те же, что выбраны выше.</div>
         <div id="chips" style="margin:10px 0">${mv.length ? mv.map((v, i) => `<span class="chip" style="display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card)">${esc(v)}<button class="ghost" data-rm="${i}" aria-label="Убрать ${esc(v)}" style="padding:0 4px">✕</button></span>`).join('') : '<span class="small mute">Список пуст — добавьте глаголы ниже.</span>'}</div>
         <div class="row"><input type="text" id="addv" placeholder="напр. volver, pedir, salir" autocapitalize="off" spellcheck="false" style="flex:1"><button id="addbtn">Добавить</button></div>
         <div id="verr" class="small" style="color:var(--bad);min-height:18px"></div>
         <div class="mute small">или готовый набор</div><select id="vs">${Object.keys(sets).map(k => `<option value="${k}">${esc(names[k] || k)} (${sets[k].length})</option>`).join('')}</select><div class="row" style="margin-top:8px"><button id="addset">Добавить набор</button>${mv.length ? '<button id="clr" class="ghost" style="color:var(--bad)">Очистить список</button>' : ''}</div>
-        <div class="mute small" style="margin-top:14px">Времена</div>
-        <div id="tt" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px;margin-top:6px">${T.map(t => `<label class="chip" style="border:1px solid var(--line);display:flex;gap:6px;align-items:center;margin:0;font-size:14px"><input type="checkbox" value="${t}" ${(st.myTenses || []).includes(t) ? 'checked' : ''} style="width:auto"> ${Conj.TENSES[t]}</label>`).join('')}</div>
-        <label class="row" style="margin-top:12px;gap:8px"><input type="checkbox" id="daily" ${st.verbsDaily ? 'checked' : ''} style="width:auto"> Включать в ежедневное занятие</label>
-        <label style="margin-left:0">Вопросов за занятие <select id="vpd" style="width:auto">${[3, 5, 8, 10].map(n => `<option ${n === (st.verbsPerDay || 5) ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <label style="margin-top:10px">Вопросов по моим глаголам за занятие <select id="vpd" style="width:auto">${[0, 3, 5, 8, 10].map(n => `<option ${n === (st.verbsPerDay ?? 5) ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
         <div class="row" style="margin-top:12px"><button class="pri" id="go">Тренировка: 20 вопросов</button></div>
         <div id="err" class="small" style="color:var(--bad);min-height:18px"></div></div>
         <div class="card"><div class="mute small">Таблица спряжения</div><div class="row"><input type="text" id="cv" placeholder="глагол, напр. volver" autocapitalize="off" style="flex:1"><select id="ct" style="width:auto">${T.map(t => `<option value="${t}">${Conj.TENSES[t]}</option>`).join('')}</select></div><div id="ctab"></div></div>`;
+      $('#vpool').onchange = e => { st.verbPool = +e.target.value; touch(); render(); };
+      $('#vnew').onchange = e => { st.verbsNew = +e.target.value; touch(); };
+      view.querySelectorAll('[data-pre]').forEach(b => b.onclick = () => { st.myTenses = PRESETS[b.dataset.pre].slice(); touch(); render(); });
+      $('#gofreq').onclick = () => {
+        if (!pool.length) { $('#ferr').textContent = 'Выберите объём: топ-100, 300 или 500'; return; }
+        if (!(st.myTenses || []).length) { $('#ferr').textContent = 'Выберите хотя бы одно время'; return; }
+        let src = pool.filter(x => card('vb:' + x.v)); if (src.length < 10) src = pool.slice(0, Math.max(20, src.length));
+        const seen = new Set(), items = [];
+        for (const x of drillItems({ id: 'f', drills: [{ tenses: st.myTenses, verbs: src.map(y => y.v) }] }, 80)) { const id = x.verb + x.tense + x.person; if (seen.has(id)) continue; seen.add(id); items.push(Object.assign(x, { cid: 'fp:' + id, noGrade: 1 })); if (items.length >= 20) break; }
+        runQueue(items, { practice: 1 });
+      };
+      $('#vlist').onclick = () => {
+        const tb = $('#vtable'); if (tb.innerHTML) { tb.innerHTML = ''; return; }
+        const list = pool.length ? pool : VERBS;
+        tb.innerHTML = `<div style="margin-top:10px">${list.map(x => { const c = card('vb:' + x.v); return `<div class="unit" data-cv="${esc(x.v)}"><span class="small mute" style="width:34px">${x.r}</span><div class="t"><b>${esc(x.v)}</b><div class="small mute">${esc(x.ru)}</div></div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}</div>`; }).join('')}</div>`;
+        tb.querySelectorAll('[data-cv]').forEach(r => r.onclick = () => { $('#cv').value = r.dataset.cv; show(); $('#cv').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+      };
       view.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { st.myVerbs.splice(+b.dataset.rm, 1); touch(); render(); });
       const add = () => {
         const raw = $('#addv').value.toLowerCase().split(/[\s,;]+/).map(x => x.trim()).filter(Boolean);
@@ -722,7 +780,7 @@
         if (!(st.myTenses || []).length) { $('#err').textContent = 'Выберите хотя бы одно время'; return; }
         runQueue(myVerbItems(20), { practice: 1 });
       };
-      const show = () => { const v = $('#cv').value.trim().toLowerCase(); if (!VERB_RE.test(v)) { $('#ctab').innerHTML = v ? '<div class="small mute">Введите инфинитив (-ar, -er, -ir)</div>' : ''; return; } const t = $('#ct').value; $('#ctab').innerHTML = `<div class="theory">${conjTable([v], t)}</div><div class="small mute">Генератор знает основные неправильные глаголы; редкие могут спрягаться неточно.</div>${(st.myVerbs || []).includes(v) ? '' : `<button id="addone" style="margin-top:8px">+ В мои глаголы</button>`}`; const a1 = $('#addone'); if (a1) a1.onclick = () => { st.myVerbs = (st.myVerbs || []).concat(v); touch(); render(); $('#cv').value = v; }; };
+      function show() { const v = $('#cv').value.trim().toLowerCase(); if (!VERB_RE.test(v)) { $('#ctab').innerHTML = v ? '<div class="small mute">Введите инфинитив (-ar, -er, -ir)</div>' : ''; return; } const t = $('#ct').value; $('#ctab').innerHTML = `<div class="theory">${conjTable([v], t)}</div><div class="small mute">Генератор знает основные неправильные глаголы; редкие могут спрягаться неточно.</div>${(st.myVerbs || []).includes(v) ? '' : `<button id="addone" style="margin-top:8px">+ В мои глаголы</button>`}`; const a1 = $('#addone'); if (a1) a1.onclick = () => { st.myVerbs = (st.myVerbs || []).concat(v); touch(); render(); $('#cv').value = v; }; }
       $('#cv').oninput = show; $('#ct').onchange = show;
     };
     render();
@@ -744,7 +802,7 @@
     const hard = cards.filter(c => c.lapses >= 2).sort((a, b) => b.lapses - a.lapses).slice(0, 12);
     const hardRows = [];
     for (const c of hard) { const its = await itemsForCard(c.id); if (its[0]) hardRows.push(`<div class="small" style="padding:4px 0;border-bottom:1px solid var(--line)">${describe(its[0])} <span class="mute">· ошибок ${c.lapses}</span></div>`); }
-    view.innerHTML = `<div class="stat"><div>Слов выучено<b>${known}</b><span class="small mute">в работе ${words.length}</span></div><div>Грамматика<b>${gDone} / ${gAll}</b></div><div>Темы слов<b>${vDone} / ${vAll}</b></div><div>За 7 дней<b>${fmtMin(sec7)}</b><span class="small mute">точность ${n7 ? Math.round(100 * ok7 / n7) : 0}%</span></div></div>
+    view.innerHTML = `<div class="stat"><div>Слов выучено<b>${known}</b><span class="small mute">в работе ${words.length}</span></div><div>Грамматика<b>${gDone} / ${gAll}</b></div><div>Темы слов<b>${vDone} / ${vAll}</b></div><div>Глаголы<b>${cards.filter(c => c.id.startsWith('vb:') && c.reps >= 3).length}</b><span class="small mute">в работе ${cards.filter(c => c.id.startsWith('vb:')).length}</span></div><div>За 7 дней<b>${fmtMin(sec7)}</b><span class="small mute">точность ${n7 ? Math.round(100 * ok7 / n7) : 0}%</span></div></div>
       <div class="card"><div class="mute small" style="margin-bottom:6px">Последние 12 недель</div><div class="heat" style="max-width:${15 * 12 * 7 / 7 * 1.0}px">${heat.join('')}</div></div>
       <div class="card"><b>Трудные места</b>${hardRows.join('') || '<div class="small mute">Пока нет</div>'}</div>`;
   };
@@ -850,7 +908,7 @@
       const g = await gapi(`${SH}${id}/values:batchGet?ranges=Cards!A2:G&ranges=Lessons!A2:F&ranges=Sessions!A2:F&ranges=MyWords!A2:D&ranges=Settings!A2:C`);
       const [cR, lR, sR, mR, stR] = g.valueRanges.map(v => v.values || []);
       const remSet = {}; stR.forEach(r => { if (r[0]) remSet[r[0]] = r; });
-      if (remSet.myVerbs && fromIso(remSet.myVerbs[2]) > (S.settings.verbsUpd || 0)) { try { const v = JSON.parse(remSet.myVerbs[1]); S.settings.myVerbs = v.myVerbs || []; S.settings.myTenses = v.myTenses || ['pres']; S.settings.verbsDaily = !!v.verbsDaily; S.settings.verbsPerDay = v.verbsPerDay || 5; S.settings.verbsUpd = fromIso(remSet.myVerbs[2]); } catch (e) { } }
+      if (remSet.myVerbs && fromIso(remSet.myVerbs[2]) > (S.settings.verbsUpd || 0)) { try { const v = JSON.parse(remSet.myVerbs[1]); S.settings.myVerbs = v.myVerbs || []; S.settings.myTenses = v.myTenses || ['pres']; S.settings.verbsDaily = !!v.verbsDaily; S.settings.verbsPerDay = v.verbsPerDay ?? 5; if (v.verbPool != null) S.settings.verbPool = v.verbPool; if (v.verbsNew) S.settings.verbsNew = v.verbsNew; S.settings.verbsUpd = fromIso(remSet.myVerbs[2]); } catch (e) { } }
       const del = new Set(S.myWordsDeleted || []);
       mR.forEach(r => { if (!r[0] || del.has(r[0])) return; const ex = (S.myWords = S.myWords || []).find(w => w.es === r[0]); const upd = fromIso(r[3]); if (!ex) S.myWords.push({ es: r[0], ru: r[1] || '', ex: r[2] || '', upd }); else if (upd > (ex.upd || 0)) Object.assign(ex, { ru: r[1] || '', ex: r[2] || '', upd }); });
       const rem = { cards: {}, lessons: {}, sessionsByDev: {} };
@@ -865,7 +923,7 @@
       const lessons = Object.entries(S.lessons).filter(([k, v]) => v.upd).map(([k, v]) => [k, UNITS[k] ? UNITS[k].title : '', v.theory ? 1 : 0, v.test || 0, v.done ? 1 : 0, iso(v.upd)]);
       const myRowsW = (S.myWords || []).map(w => [w.es, w.ru, w.ex || '', iso(w.upd)]);
       await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:D', 'Settings!A2:C'] }) });
-      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
+      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay ?? 5, verbPool: S.settings.verbPool ?? 100, verbsNew: S.settings.verbsNew || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
       S.myWordsDeleted = [];
       const newLog = S.log.slice(S.logSynced);
       if (newLog.length) { await gapi(`${SH}${id}/values/Log!A1:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`, { method: 'POST', body: JSON.stringify({ values: newLog }) }); S.logSynced = S.log.length; }
