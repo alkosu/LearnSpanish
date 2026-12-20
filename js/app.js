@@ -14,7 +14,7 @@
   const defState = () => ({
     device: 'd' + Math.random().toString(36).slice(2, 8),
     cards: {}, lessons: {}, sessions: {}, log: [], logSynced: 0,
-    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5, ai: 'claude', font: 100 },
+    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5, ai: 'claude', font: 100, cpEvery: 6 },
     sheetId: '', lastSync: 0, pointer: { grammar: '', vocab: '' }, myWords: []
   });
   let S = load();
@@ -587,17 +587,22 @@
     const mistakes = r.results.filter(x => x.first && x.res === 'bad');
     view.innerHTML = '';
     view.appendChild(el(`<div class="card" style="text-align:center">
-      <div class="big">${r.opts.test ? (pct >= 80 && !early ? 'Проверочная пройдена' : 'Проверочная: ' + pct + '%') : early ? 'Занятие прервано' : '¡Muy bien! Занятие окончено'}</div>
+      <div class="big">${r.opts.cp ? (pct >= 80 && !early ? esc(r.opts.cp) + ' пройдена' : esc(r.opts.cp) + ': ' + pct + '%') : r.opts.test ? (pct >= 80 && !early ? 'Проверочная пройдена' : 'Проверочная: ' + pct + '%') : early ? 'Занятие прервано' : '¡Muy bien! Занятие окончено'}</div>
       <p class="mute">Ответов: ${firsts.length} · верно с первой попытки: ${pct}%</p>
-      ${r.opts.test && pct < 80 && !early ? '<p>Нужно 80%. Повторите теорию и попробуйте ещё раз.</p>' : ''}
+      ${r.opts.test && pct < 80 && !early ? (r.opts.cp ? '<p>Нужно 80%. Повторите темы с ошибками и попробуйте ещё раз.</p>' : '<p>Нужно 80%. Повторите теорию и попробуйте ещё раз.</p>') : ''}
     </div>`));
     if (mistakes.length) {
       const m = el(`<div class="card"><b>Ошибки</b></div>`);
       mistakes.slice(0, 20).forEach(x => m.appendChild(el(`<div class="small" style="padding:6px 0;border-bottom:1px solid var(--line)">${describe(x.it)}</div>`)));
       view.appendChild(m);
     }
+    if (r.opts.cp && mistakes.length) {
+      const ids = [...new Set(mistakes.map(x => x.it.unit).filter(id => UNITS[id]))];
+      view.appendChild(el(`<div class="card"><b>Повторить темы</b><div class="row" style="margin-top:8px;flex-wrap:wrap">${ids.map(id => `<button class="small" data-go="unit" data-arg="${id}">${esc(UNITS[id].title)}</button>`).join('')}</div></div>`));
+    }
     const ready = [currentUnit('grammar'), currentUnit('vocab')].filter(u => u && !r.opts.test && cache[u.id] && unitProgress(u) >= 88);
-    view.appendChild(el(`<div class="row">${ready.map(u => `<button data-test="${u.id}">Проверочная: ${esc(u.title)}</button>`).join('')}<button class="pri" data-go="home">На главную</button></div>`));
+    const pcp = !r.opts.cp ? pendingCheckpoint() : null;
+    view.appendChild(el(`<div class="row">${pcp ? `<button data-cp="${pcp.id}">${esc(pcp.title)}</button>` : ''}${ready.map(u => `<button data-test="${u.id}">Проверочная: ${esc(u.title)}</button>`).join('')}<button class="pri" data-go="home">На главную</button></div>`));
     syncSoon();
   }
   function describe(it) {
@@ -741,7 +746,8 @@
     const gU = currentUnit('grammar'), vU = currentUnit('vocab');
     if (gU) await unitData(gU.id); if (vU) await unitData(vU.id);
     const due = dueCards().length;
-    view.innerHTML = `
+    const pcp = pendingCheckpoint();
+    view.innerHTML = `${pcp ? cpCard(pcp) : ''}
       <div class="card">
         <div class="row" style="justify-content:space-between"><div><div class="mute small">Сегодня</div><div class="big">${fmtMin(d.sec)} из ${S.settings.minutes}</div></div>
         <div style="text-align:right"><div class="mute small">Серия</div><div class="big">${streak()} дн.</div></div></div>
@@ -778,6 +784,50 @@
     runQueue(items, { test: id });
   }
 
+  // ---------- контрольные: каждые N разделов курса внутри уровня ----------
+  const cpN = () => S.settings.cpEvery ?? 6;
+  function checkpoints() {
+    const N = cpN(); if (!N) return [];
+    const out = [];
+    LEVELS.forEach(lv => {
+      const us = COURSE.units.filter(u => u.level === lv); let num = 0;
+      for (let i = 0; i < us.length; i += N) {
+        const blk = us.slice(i, i + N); const last = out[out.length - 1];
+        if (blk.length < Math.max(2, Math.ceil(N / 2)) && last && last.level === lv) { last.units.push(...blk); continue; }
+        out.push({ level: lv, num: ++num, units: blk });
+      }
+    });
+    out.forEach(c => {
+      c.id = 'cp:' + c.units[0].id + ':' + c.units[c.units.length - 1].id;
+      c.title = 'Контрольная ' + c.level + '-' + c.num;
+      c.passed = c.units.filter(u => (S.lessons[u.id] || {}).done).length;
+      c.ready = c.passed === c.units.length;
+      c.st = S.lessons[c.id] || {};
+    });
+    return out;
+  }
+  function pendingCheckpoint() {
+    const st = LEVELS.indexOf(S.settings.startLevel);
+    return checkpoints().find(c => LEVELS.indexOf(c.level) >= st && c.ready && !c.st.done) || null;
+  }
+  const cpTopics = c => c.units.map(u => esc(u.title)).join(' · ');
+  function cpCard(c) {
+    return `<div class="card" style="border-color:var(--acc,#e66)"><div class="row" style="justify-content:space-between"><span class="lvl">Контрольная</span>${c.st.test ? `<span class="small mute">лучший результат ${c.st.test}%</span>` : ''}</div>
+      <div style="font-weight:600;margin-top:4px">${esc(c.title)}: ${c.units.length} тем</div><div class="small mute" style="margin-top:4px">${cpTopics(c)}</div>
+      <div class="row" style="margin-top:10px"><button class="pri" data-cp="${c.id}">Пройти контрольную</button></div></div>`;
+  }
+  async function startCheckpoint(id) {
+    const c = checkpoints().find(x => x.id === id); if (!c) return;
+    if (!c.ready && !confirm(`Пройдено ${c.passed} из ${c.units.length} тем этого блока. Начать контрольную всё равно?`)) return;
+    const g = c.units.filter(u => u.kind === 'grammar'), v = c.units.filter(u => u.kind === 'vocab'); const items = [];
+    const perG = g.length ? Math.max(2, Math.ceil(14 / g.length)) : 0, perV = v.length ? Math.max(2, Math.ceil(10 / v.length)) : 0;
+    for (const u of g) { const D = await unitData(u.id); items.push(...shuffle(testItems(D)).slice(0, perG)); if (D.drills) items.push(...drillItems(D, 1).map(x => Object.assign(x, { noSrs: 1 }))); }
+    for (const u of v) { const D = await unitData(u.id); items.push(...shuffle(D.words).slice(0, perV).map(w => wordItems(D, w, 'test'))); }
+    if (!items.length) { toast('Нет заданий для контрольной'); return; }
+    runQueue(shuffle(items), { test: id, cp: c.title });
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-cp]'); if (b) { e.preventDefault(); startCheckpoint(b.dataset.cp); } });
+
   screens.course = async () => {
     const my = S.myWords || [];
     const myCard = `<div class="card"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Мои слова</h2><span class="small mute">${my.length}</span></div>${my.length ? `<div class="row" style="margin-top:8px"><button data-go="unit" data-arg="my">Открыть</button>${my.length >= 4 ? '<button data-test="my">Проверочная</button>' : ''}</div>` : '<div class="small mute" style="margin-top:6px">Выделите любое испанское слово в приложении и нажмите «📖», чтобы найти его в словаре и добавить сюда.</div>'}</div>`;
@@ -786,6 +836,7 @@
       const done = us.filter(u => lessonState(u.id).done).length;
       return `<div class="card"><div class="row" style="justify-content:space-between"><h2 style="margin:0">${lv}</h2><span class="small mute">${done} / ${us.length}</span></div>
         ${['grammar', 'vocab'].map(k => { const list = us.filter(u => u.kind === k); if (!list.length) return ''; return `<details ${lv === S.settings.startLevel ? 'open' : ''}><summary style="margin:10px 0" class="mute">${k === 'grammar' ? 'Грамматика' : 'Лексика'} (${list.length})</summary>${list.map(u => { const ls = lessonState(u.id); const cur = currentUnit(k) === u; return `<div class="unit" data-go="unit" data-arg="${u.id}"><div class="t"><b>${esc(u.title)}</b><div class="small mute">${esc(u.titleRu || '')}</div></div>${ls.done ? `<span class="pill ok">${ls.test || 100}%</span>` : cur ? '<span class="pill">сейчас</span>' : ls.theory || ls.test ? '<span class="pill grey">начат</span>' : ''}</div>`; }).join('')}</details>`; }).join('')}
+        ${(() => { const cps = checkpoints().filter(c => c.level === lv); if (!cps.length) return ''; return `<details><summary style="margin:10px 0" class="mute">Контрольные (${cps.length}) · каждые ${cpN()} разделов</summary>${cps.map(c => `<div class="unit" style="cursor:default"><div class="t"><b>${esc(c.title)}</b><div class="small mute">тем пройдено ${c.passed} из ${c.units.length}: ${cpTopics(c)}</div></div>${c.st.done ? `<span class="pill ok">${c.st.test}%</span>` : c.st.test ? `<span class="pill grey">${c.st.test}%</span>` : ''}<button class="small" data-cp="${c.id}">${c.st.done ? 'Ещё раз' : 'Пройти'}</button></div>`).join('')}</details>`; })()}
       </div>`;
     });
     view.innerHTML = myCard + parts.join('');
@@ -983,6 +1034,8 @@
       <label>Минут в день <select id="min">${[10, 15, 20, 25, 30, 45].map(m => `<option ${m === st.minutes ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
       <label>Новых слов за занятие <select id="nw">${[5, 8, 10, 12, 15, 20].map(m => `<option ${m === st.newWords ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
       <label>Новых упражнений по грамматике <select id="ni">${[4, 6, 8, 10, 12].map(m => `<option ${m === st.newItems ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
+      <label>Контрольная каждые <select id="cpn">${[[0, 'выключены'], [4, '4 раздела'], [6, '6 разделов'], [8, '8 разделов'], [10, '10 разделов'], [12, '12 разделов']].map(([v, l]) => `<option value="${v}" ${v === cpN() ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <div class="small mute">Раздел — урок грамматики или тема лексики. Контрольная собирает задания по всем разделам блока; засчитывается от 80%.</div>
       <label>Начать с уровня <select id="lv">${LEVELS.map(l => `<option ${l === st.startLevel ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       </div>
       <div class="card"><h2 style="margin-top:0">Вид</h2>
@@ -1007,6 +1060,7 @@
     $('#min').onchange = e => set('minutes', +e.target.value);
     $('#nw').onchange = e => set('newWords', +e.target.value);
     $('#ni').onchange = e => set('newItems', +e.target.value);
+    $('#cpn').onchange = e => set('cpEvery', +e.target.value);
     $('#lv').onchange = e => { set('startLevel', e.target.value); S.pointer = { grammar: '', vocab: '' }; save(); };
     $('#vo').onchange = e => set('voice', e.target.value);
     $('#rt').onchange = e => set('rate', +e.target.value);
@@ -1098,7 +1152,7 @@
       const myRows = Object.entries(S.sessions).map(([d, s]) => [d, S.device, s.sec || 0, s.n || 0, s.ok || 0, iso(s.upd)]);
       const others = sR.filter(r => r[0] && r[1] !== S.device);
       const cards = Object.values(S.cards).map(c => [c.id, iso(c.due), c.iv, Math.round(c.ef * 100) / 100, c.reps, c.lapses, iso(c.upd)]);
-      const lessons = Object.entries(S.lessons).filter(([k, v]) => v.upd).map(([k, v]) => [k, UNITS[k] ? UNITS[k].title : '', v.theory ? 1 : 0, v.test || 0, v.done ? 1 : 0, iso(v.upd)]);
+      const lessons = Object.entries(S.lessons).filter(([k, v]) => v.upd).map(([k, v]) => [k, UNITS[k] ? UNITS[k].title : k.startsWith('cp:') ? 'Контрольная' : '', v.theory ? 1 : 0, v.test || 0, v.done ? 1 : 0, iso(v.upd)]);
       const myRowsW = (S.myWords || []).map(w => [w.es, w.ru || '', w.ex || '', iso(w.upd), w.def || '']);
       await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:E', 'Settings!A2:C'] }) });
       await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A1', values: [HEAD.MyWords] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay ?? 5, verbPool: S.settings.verbPool ?? 100, verbsNew: S.settings.verbsNew || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
