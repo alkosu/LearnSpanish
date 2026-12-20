@@ -558,9 +558,20 @@
     if (node.focusEl && !matchMedia('(pointer:coarse)').matches) setTimeout(() => node.focusEl.focus(), 50);
     window.scrollTo(0, 0);
   }
+  // ---------- трудные слова: ошибка где угодно → в список; 3 верных ответа подряд → из списка ----------
+  const HARD_STREAK = 3;
+  function pruneHard() { const H = S.hard = S.hard || {}, old = Date.now() - 60 * DAY; for (const k in H) if (H[k].n < 0 && H[k].upd < old) delete H[k]; return H; }
+  const hardList = () => Object.entries(S.hard || {}).filter(([k, v]) => v.n >= 0).map(([cid, v]) => Object.assign({ cid }, v));
+  function hardMark(it, res) {
+    if (!it.w || !/^w:/.test(it.cid) || res === 'intro') return;
+    const H = S.hard = S.hard || {}, now = Date.now(), cur = H[it.cid];
+    if (res === 'bad') H[it.cid] = { n: 0, es: it.w.es, ru: it.w.ru || '', upd: now };
+    else if (cur && cur.n >= 0) { cur.n++; cur.upd = now; if (cur.n >= HARD_STREAK) { H[it.cid] = { n: -1, upd: now }; toast('«' + it.w.es + '» убрано из трудных слов', 1500); } }
+  }
   function record(it, res) {
     const r = RUN; const first = !(it.cid in r.firstTry);
     if (first) r.firstTry[it.cid] = res;
+    if (first) { try { hardMark(it, res); } catch (e) { } }
     r.results.push({ it, res, first });
     if (r.opts.test || r.opts.practice) return; // test/practice: no SRS changes, just score
     if (it.noGrade) { if (res === 'bad') { const n = r.retries[it.cid] = (r.retries[it.cid] || 0) + 1; if (n <= 1) r.queue.splice(Math.min(r.queue.length, r.i + 3), 0, it); } return; }
@@ -752,7 +763,7 @@
         <div class="row" style="justify-content:space-between"><div><div class="mute small">Сегодня</div><div class="big">${fmtMin(d.sec)} из ${S.settings.minutes}</div></div>
         <div style="text-align:right"><div class="mute small">Серия</div><div class="big">${streak()} дн.</div></div></div>
         <div class="bar" style="margin:10px 0"><i style="width:${Math.min(100, Math.round(100 * d.sec / goal))}%"></i></div>
-        <div class="small mute">К повторению: ${due} · ответов сегодня: ${d.n || 0}</div>
+        <div class="small mute">К повторению: ${due} · ответов сегодня: ${d.n || 0}${hardList().length ? ` · <a href="#" data-go="words" style="color:inherit">трудных слов: ${hardList().length}</a>` : ''}</div>
         <div class="row" style="margin-top:14px"><button class="pri" id="start" style="flex:1">${d.sec >= goal ? 'Ещё занятие' : 'Начать занятие'} (~${S.settings.minutes} мин)</button></div>
         <div class="row" style="margin-top:8px"><button id="quick" style="flex:1">Быстрое: 5 мин</button>${due ? '<button id="rev" style="flex:1">Только повторение</button>' : ''}</div>
       </div>
@@ -875,7 +886,7 @@
   function wordTrainerHtml() {
     const wt = JSON.parse(localStorage.getItem('espB1.wt') || '{"src":"studied","mode":"mix","n":20}');
     const vocab = COURSE.units.filter(u => u.kind === 'vocab');
-    const srcOpts = [['studied', 'Слова, которые я учу'], ['my', 'Мои слова (' + (S.myWords || []).length + ')'], ['A1', 'Уровень A1'], ['A2', 'Уровень A2'], ['B1', 'Уровень B1'], ['all', 'Все слова курса']].concat(vocab.map(u => ['u:' + u.id, u.level + ' · ' + u.title]));
+    const srcOpts = [['studied', 'Слова, которые я учу'], ['hard', 'Трудные слова (' + hardList().length + ')'], ['my', 'Мои слова (' + (S.myWords || []).length + ')'], ['A1', 'Уровень A1'], ['A2', 'Уровень A2'], ['B1', 'Уровень B1'], ['B2', 'Уровень B2'], ['all', 'Все слова курса']].concat(vocab.map(u => ['u:' + u.id, u.level + ' · ' + u.title]));
     const modes = [['mix', 'Смешанный'], ['wchoice', 'Испанский → русский'], ['wrev', 'Русский → испанский'], ['wtype', 'Написание'], ['wcloze', 'Примеры: слово в предложении']].concat(S.settings.sound ? [['waudio', 'На слух']] : []);
     return `<div class="card"><h2 style="margin-top:0">Тренажёр слов</h2>
       <label>Слова <select id="wtsrc">${srcOpts.map(([v, l]) => `<option value="${esc(v)}" ${wt.src === v ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
@@ -883,19 +894,22 @@
       <label>Вопросов <select id="wtn" style="width:auto">${[10, 20, 40].map(n => `<option ${n === wt.n ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
       <div class="row" style="margin-top:10px"><button class="pri" id="wtgo">Начать</button></div>
       <div id="wterr" class="small" style="color:var(--bad);min-height:18px"></div>
-      <div class="small mute">Тренировка не сдвигает расписание повторений — это дополнительная практика.</div></div>`;
+      <div class="small mute">Тренировка не сдвигает расписание повторений — это дополнительная практика. Слова, в которых вы ошиблись (здесь или в занятиях), попадают в «Трудные слова» и уходят оттуда после ${HARD_STREAK} верных ответов подряд.</div></div>
+      ${(() => { const H = hardList().sort((a, b) => b.upd - a.upd); if (!H.length) return ''; return `<div class="card"><details><summary><b>Трудные слова</b> <span class="small mute">${H.length}</span></summary>${H.map(h => `<div class="unit" style="cursor:default"><div class="t"><b>${esc(h.es)}</b> ${spk(h.es)}<div class="small mute">${esc(h.ru)}</div></div><span class="pill grey" title="верных ответов подряд">${h.n}/${HARD_STREAK}</span><button class="ghost small" data-hdel="${esc(h.cid)}" aria-label="Убрать">✕</button></div>`).join('')}</details></div>`; })()}`;
   }
   function bindWordTrainer() {
     const save2 = () => localStorage.setItem('espB1.wt', JSON.stringify({ src: $('#wtsrc').value, mode: $('#wtmode').value, n: +$('#wtn').value }));
     ['#wtsrc', '#wtmode', '#wtn'].forEach(q => $(q).onchange = () => { save2(); $('#wterr').textContent = ''; });
+    view.querySelectorAll('[data-hdel]').forEach(b => b.onclick = () => { S.hard[b.dataset.hdel] = { n: -1, upd: Date.now() }; save(); syncSoon(); b.closest('.unit').remove(); });
     $('#wtgo').onclick = async () => {
       save2();
       const src = $('#wtsrc').value, mode = $('#wtmode').value, n = +$('#wtn').value;
       $('#wterr').style.color = 'var(--mute)'; $('#wterr').textContent = 'Подбираю слова…';
       let units = [];
-      if (src === 'my') units = ['my'];
+      if (src === 'hard') units = [...new Set(hardList().map(h => h.cid.split(':')[1]))].filter(id => id === 'my' || UNITS[id]);
+      else if (src === 'my') units = ['my'];
       else if (src.startsWith('u:')) units = [src.slice(2)];
-      else if (['A1', 'A2', 'B1'].includes(src)) units = COURSE.units.filter(u => u.kind === 'vocab' && u.level === src).map(u => u.id);
+      else if (['A1', 'A2', 'B1', 'B2'].includes(src)) units = COURSE.units.filter(u => u.kind === 'vocab' && u.level === src).map(u => u.id);
       else units = COURSE.units.filter(u => u.kind === 'vocab').map(u => u.id).concat(['my']);
       if (src === 'studied') { // только темы, где есть карточки слов — не грузим остальные
         const has = new Set(Object.keys(S.cards).filter(k => k.startsWith('w:')).map(k => k.split(':')[1]));
@@ -907,6 +921,7 @@
         if (!D) continue;
         for (const w of D.words) {
           if (src === 'studied' && !card('w:' + D.id + ':' + wordKey(w))) continue;
+          if (src === 'hard' && !((S.hard || {})['w:' + D.id + ':' + wordKey(w)] || {}).es) continue;
           pairs.push([D, w]);
         }
       }
@@ -917,7 +932,7 @@
         if (items.length >= n) break;
       }
       $('#wterr').style.color = 'var(--bad)';
-      if (!items.length) { $('#wterr').textContent = src === 'studied' ? 'Пока нет изучаемых слов — выберите тему или уровень.' : mode === 'wcloze' ? 'Для этих слов нет примеров.' : 'Нет слов для тренировки.'; return; }
+      if (!items.length) { $('#wterr').textContent = src === 'hard' ? 'Трудных слов пока нет — сюда попадают слова, в которых вы ошиблись.' : src === 'studied' ? 'Пока нет изучаемых слов — выберите тему или уровень.' : mode === 'wcloze' ? 'Для этих слов нет примеров.' : 'Нет слов для тренировки.'; return; }
       runQueue(items.map(it => Object.assign(it, { noGrade: 1 })), { practice: 1 });
     };
   }
@@ -1141,6 +1156,7 @@
       const [cR, lR, sR, mR, stR] = g.valueRanges.map(v => v.values || []);
       const remSet = {}; stR.forEach(r => { if (r[0]) remSet[r[0]] = r; });
       if (remSet.myVerbs && fromIso(remSet.myVerbs[2]) > (S.settings.verbsUpd || 0)) { try { const v = JSON.parse(remSet.myVerbs[1]); S.settings.myVerbs = v.myVerbs || []; S.settings.myTenses = v.myTenses || ['pres']; S.settings.verbsDaily = !!v.verbsDaily; S.settings.verbsPerDay = v.verbsPerDay ?? 5; if (v.verbPool != null) S.settings.verbPool = v.verbPool; if (v.verbsNew) S.settings.verbsNew = v.verbsNew; S.settings.verbsUpd = fromIso(remSet.myVerbs[2]); } catch (e) { } }
+      if (remSet.hardWords) { try { const R = JSON.parse(remSet.hardWords[1]); const H = S.hard = S.hard || {}; for (const k in R) if (!H[k] || (R[k].upd || 0) > (H[k].upd || 0)) H[k] = R[k]; } catch (e) { } }
       const del = new Set(S.myWordsDeleted || []);
       mR.forEach(r => { if (!r[0] || del.has(r[0])) return; const ex = (S.myWords = S.myWords || []).find(w => w.es === r[0]); const upd = fromIso(r[3]); if (!ex) S.myWords.push({ es: r[0], ru: r[1] || '', ex: r[2] || '', def: r[4] || '', upd }); else if (upd > (ex.upd || 0)) Object.assign(ex, { ru: r[1] || '', ex: r[2] || '', def: r[4] || '', upd }); });
       const rem = { cards: {}, lessons: {}, sessionsByDev: {} };
@@ -1155,7 +1171,7 @@
       const lessons = Object.entries(S.lessons).filter(([k, v]) => v.upd).map(([k, v]) => [k, UNITS[k] ? UNITS[k].title : k.startsWith('cp:') ? 'Контрольная' : '', v.theory ? 1 : 0, v.test || 0, v.done ? 1 : 0, iso(v.upd)]);
       const myRowsW = (S.myWords || []).map(w => [w.es, w.ru || '', w.ex || '', iso(w.upd), w.def || '']);
       await gapi(`${SH}${id}/values:batchClear`, { method: 'POST', body: JSON.stringify({ ranges: ['Cards!A2:G', 'Lessons!A2:F', 'Sessions!A2:F', 'MyWords!A2:E', 'Settings!A2:C'] }) });
-      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A1', values: [HEAD.MyWords] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay ?? 5, verbPool: S.settings.verbPool ?? 100, verbsNew: S.settings.verbsNew || 5 }), iso(S.settings.verbsUpd || Date.now())]] }] }) });
+      await gapi(`${SH}${id}/values:batchUpdate`, { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data: [{ range: 'Cards!A2', values: cards.length ? cards : [['']] }, { range: 'Lessons!A2', values: lessons.length ? lessons : [['']] }, { range: 'Sessions!A2', values: others.concat(myRows).length ? others.concat(myRows) : [['']] }, { range: 'MyWords!A1', values: [HEAD.MyWords] }, { range: 'MyWords!A2', values: myRowsW.length ? myRowsW : [['']] }, { range: 'Settings!A2', values: [['myVerbs', JSON.stringify({ myVerbs: S.settings.myVerbs || [], myTenses: S.settings.myTenses || [], verbsDaily: !!S.settings.verbsDaily, verbsPerDay: S.settings.verbsPerDay ?? 5, verbPool: S.settings.verbPool ?? 100, verbsNew: S.settings.verbsNew || 5 }), iso(S.settings.verbsUpd || Date.now())], ['hardWords', JSON.stringify(pruneHard()), iso(Date.now())]] }] }) });
       S.myWordsDeleted = [];
       const newLog = S.log.slice(S.logSynced);
       if (newLog.length) { await gapi(`${SH}${id}/values/Log!A1:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`, { method: 'POST', body: JSON.stringify({ values: newLog }) }); S.logSynced = S.log.length; }
