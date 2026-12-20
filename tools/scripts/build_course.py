@@ -19,7 +19,7 @@ def parse_voc(text, src):
             cur = {'id': line[4:].strip(), 'words': []}; units.append(cur); continue
         if line.startswith('@'):
             k, v = line[1:].split(' ', 1); cur['titleRu' if k == 'ru' else k] = v.strip(); continue
-        parts = [p.strip() for p in line.split(' | ')]
+        parts = [p.strip() for p in re.split(r'\s*\|\s*', line.rstrip('| ').strip())]
         if len(parts) < 2 or not parts[0] or not parts[1]:
             raise ValueError(f'{src}:{ln}: bad word line: {line}')
         w = {'es': parts[0], 'ru': parts[1]}
@@ -49,6 +49,13 @@ for f in sorted(SRC.glob('ex_*.txt')):
         parts = [x.strip() for x in raw.split(' || ')]
         if len(parts) < 2: raise ValueError(f'{f}:{ln}: bad example line: {raw}')
         EXTRA.setdefault(parts[0], []).extend([x for x in parts[1:] if x])
+TR = {}
+trf = SRC / 'tr_ex.txt'
+if trf.exists():
+    for raw in trf.read_text(encoding='utf-8').split('\n'):
+        if not raw.strip() or raw.startswith('//'): continue
+        es, ru = raw.split(' || ', 1); TR[es.strip()] = ru.strip()
+no_tr = []
 used_extra = set()
 course_units = []
 vocab_units = {}
@@ -61,12 +68,16 @@ for f in sorted(SRC.glob('*.voc')):
             for x in exs:
                 if x not in seen: seen.append(x)
             if seen: w['ex'] = seen[0]; w['exs'] = seen
+            if seen:
+                w['exr'] = [TR.get(x, '') for x in seen]
+                no_tr += [x for x in seen if x not in TR]
         ids = [w['es'] for w in u['words']]
         dup = {x for x in ids if ids.count(x) > 1}
         if dup: print('WARN duplicate words in', u['id'], dup)
         (APP / 'data/vocab' / (u['id'] + '.json')).write_text(json.dumps(u, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         vocab_units[u['id']] = u
 
+if no_tr: print('WARN examples without translation:', len(no_tr), no_tr[:5])
 unk = set(EXTRA) - used_extra
 if unk: print('WARN examples for unknown words:', sorted(unk)[:40], len(unk))
 lessons = json.load(open(APP / 'data/lessons/_index.json'))

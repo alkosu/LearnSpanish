@@ -132,6 +132,8 @@
     return out;
   }
   const exsOf = w => w.exs && w.exs.length ? w.exs : (w.ex ? [w.ex] : []);
+  const exRu = (w, x) => { const L = exsOf(w), i = L.indexOf(x); return (w.exr && i >= 0 && w.exr[i]) || ''; };
+  const exLine = (w, x, sp) => { const r = exRu(w, x); return `${esc(x)}${sp ? ' ' + spk(x) : ''}${r ? `<div class="exru">${esc(r)}</div>` : ''}`; };
   function wordItems(V, w, mode, force) {
     const key = wordKey(w), cid = 'w:' + V.id + ':' + key;
     const c = card(cid);
@@ -333,7 +335,7 @@
   // vocabulary
   R.wintro = (it, done) => {
     const w = it.w;
-    const box = el(`<div style="text-align:center;padding:12px 0"><div class="small mute">Новое слово</div><div class="big" style="font-size:30px;margin:8px 0">${esc(w.es)} ${spk(w.es)}</div><div style="font-size:20px">${esc(w.ru)}</div>${exsOf(w).slice(0, 3).map(x => `<div class="mute tapwords" style="margin-top:10px">${esc(x)} ${spk(x)}</div>`).join('')}</div>`);
+    const box = el(`<div style="text-align:center;padding:12px 0"><div class="small mute">Новое слово</div><div class="big" style="font-size:30px;margin:8px 0">${esc(w.es)} ${spk(w.es)}</div><div style="font-size:20px">${esc(w.ru)}</div>${exsOf(w).slice(0, 3).map(x => `<div class="mute tapwords" style="margin-top:10px">${exLine(w, x, 1)}</div>`).join('')}</div>`);
     setTimeout(() => speak(w.es), 150);
     box.submit = () => { done('intro'); return true; }; box.isIntro = true; return box;
   };
@@ -455,6 +457,7 @@
     if (given != null && given !== '') L.push('Мой ответ: ' + given + ' — ' + verdict);
     L.push('Правильный ответ: ' + T.correct);
     if (it.tl) L.push('Перевод фразы: ' + plain(it.tl));
+    else if (T.kind === 'word' && T.phrase && exRu(T.word, T.phrase)) L.push('Пример: ' + T.phrase + ' — ' + exRu(T.word, T.phrase));
     if (it.ex && T.kind === 'grammar') L.push('Пояснение в приложении: ' + plain(it.ex));
     return L.join('\n');
   }
@@ -471,14 +474,18 @@
   function afterTools(it, res, given) {
     const T = taskInfo(it), a = aiOf();
     const row = el(`<div class="aitools"></div>`);
-    if (!it.tl && T.phrase && T.kind === 'word') {
+    const tr = T.kind === 'word' && T.phrase ? exRu(T.word, T.phrase) : '';
+    let tlBox = null;
+    if (tr) {
       const b = el(`<button type="button" class="ghost linkbtn">🌐 Перевод фразы</button>`);
-      b.onclick = () => window.open('https://translate.google.com/?sl=es&tl=ru&op=translate&text=' + encodeURIComponent(T.phrase), '_blank', 'noopener');
+      tlBox = el(`<div class="tlrow" style="width:100%"><div class="tl" hidden>${esc(tr)}</div></div>`);
+      b.onclick = () => { const d = tlBox.firstChild; d.hidden = !d.hidden; };
       row.appendChild(b);
     }
     const ask = el(`<button type="button" class="ghost linkbtn">🤖 Спросить ${esc(a.name)}</button>`);
     ask.onclick = () => askAI(it, res, given);
     row.appendChild(ask);
+    if (tlBox) row.appendChild(tlBox);
     return row;
   }
 
@@ -766,7 +773,7 @@
     const u = UNITS[id]; const D = await unitData(id); const ls = lessonState(id);
     let body = '';
     if (u.kind === 'grammar') body = `<div class="theory">${theoryHtml(D)}</div>`;
-    else body = `<div>${D.words.map(w => { const c = card('w:' + id + ':' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}<div class="small mute">${esc(w.ru)}</div>${exsOf(w).map(x => `<div class="small tapwords" style="margin-top:2px"><i>${esc(x)}</i></div>`).join('')}</div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}</div>`; }).join('')}</div>`;
+    else body = `<div>${D.words.map(w => { const c = card('w:' + id + ':' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}<div class="small mute">${esc(w.ru)}</div>${exsOf(w).map(x => `<div class="small tapwords" style="margin-top:2px"><i>${exLine(w, x)}</i></div>`).join('')}</div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}</div>`; }).join('')}</div>`;
     view.innerHTML = `<div class="card"><span class="lvl">${u.level} · ${u.kind === 'grammar' ? 'грамматика' : 'лексика'}</span><h2 style="margin:4px 0 0">${esc(u.title)}</h2><div class="mute">${esc(u.titleRu || '')}</div>
       <div class="row" style="margin-top:12px">
         <button class="pri" id="learn">${currentUnit(u.kind) === u ? 'Это текущий урок' : 'Учить этот урок'}</button>

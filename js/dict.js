@@ -272,7 +272,7 @@
     if (e.button && e.button !== 0) return;
     if (pop && pop.contains(e.target)) return;
     const host = e.target.closest(TAP_SEL);
-    if (!host || !host.closest('#view') || e.target.closest('button,input,textarea,select,a,.opt,.chip')) { closePop(); return; }
+    if (!host || !host.closest('#view') || e.target.closest('button,input,textarea,select,a,.opt,.chip,.exru,.tl')) { closePop(); return; }
     const peek = wordAt(e.clientX, e.clientY);
     if (!peek) { closePop(); return; }
     // повторный тап по тому же слову — полная статья
