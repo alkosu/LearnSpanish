@@ -1169,6 +1169,33 @@
 "n": 61
 },
 {
+"id": "v-pc-b1-6",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: personas, comida y tiempo libre",
+"titleRu": "Сервантес B1: люди, еда, досуг",
+"file": "vocab/v-pc-b1-6.json",
+"n": 52
+},
+{
+"id": "v-pc-b1-7",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: viajes, economía y ciencia",
+"titleRu": "Сервантес B1: поездки, экономика, наука",
+"file": "vocab/v-pc-b1-7.json",
+"n": 74
+},
+{
+"id": "v-pc-b1-8",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: nociones generales 2",
+"titleRu": "Сервантес B1: общие понятия 2",
+"file": "vocab/v-pc-b1-8.json",
+"n": 28
+},
+{
 "id": "g-c-01",
 "kind": "grammar",
 "level": "B2",
@@ -1183,6 +1210,15 @@
 "title": "El adjetivo: posición y cambio de significado",
 "titleRu": "Прилагательное: место и смена значения",
 "file": "lessons/g-c-02.json"
+},
+{
+"id": "v-pc-b2-11",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: cuerpo, salud y belleza",
+"titleRu": "B2: тело, здоровье, красота",
+"file": "vocab/v-pc-b2-11.json",
+"n": 56
 },
 {
 "id": "g-c-03",
@@ -1210,6 +1246,15 @@
 "file": "lessons/g-c-04.json"
 },
 {
+"id": "v-pc-b2-12",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: carácter, emociones y relaciones 2",
+"titleRu": "B2: характер, эмоции, отношения 2",
+"file": "vocab/v-pc-b2-12.json",
+"n": 55
+},
+{
 "id": "g-c-05",
 "kind": "grammar",
 "level": "B2",
@@ -1235,6 +1280,15 @@
 "n": 56
 },
 {
+"id": "v-pc-b2-13",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: cocina y alimentación 2",
+"titleRu": "B2: кухня и питание 2",
+"file": "vocab/v-pc-b2-13.json",
+"n": 41
+},
+{
 "id": "g-c-07",
 "kind": "grammar",
 "level": "B2",
@@ -1249,6 +1303,15 @@
 "title": "Los adverbios: intensificar y matizar",
 "titleRu": "Наречия: усиление и смягчение",
 "file": "lessons/g-c-08.json"
+},
+{
+"id": "v-pc-b2-14",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: educación 2",
+"titleRu": "B2: образование 2",
+"file": "vocab/v-pc-b2-14.json",
+"n": 36
 },
 {
 "id": "g-c-09",
@@ -1276,6 +1339,15 @@
 "file": "lessons/g-c-10.json"
 },
 {
+"id": "v-pc-b2-15",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: trabajo 2",
+"titleRu": "B2: работа 2",
+"file": "vocab/v-pc-b2-15.json",
+"n": 52
+},
+{
 "id": "g-c-11",
 "kind": "grammar",
 "level": "B2",
@@ -1301,6 +1373,15 @@
 "n": 45
 },
 {
+"id": "v-pc-b2-16",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: ocio, medios y comunicación 2",
+"titleRu": "B2: досуг, СМИ, общение 2",
+"file": "vocab/v-pc-b2-16.json",
+"n": 43
+},
+{
 "id": "g-c-13",
 "kind": "grammar",
 "level": "B2",
@@ -1315,6 +1396,15 @@
 "title": "Pluscuamperfecto de subjuntivo",
 "titleRu": "Плюсквамперфект субхунтива (hubiera hecho)",
 "file": "lessons/g-c-14.json"
+},
+{
+"id": "v-pc-b2-17",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: casa, ciudad y servicios 2",
+"titleRu": "B2: дом, город, услуги 2",
+"file": "vocab/v-pc-b2-17.json",
+"n": 53
 },
 {
 "id": "g-c-15",
@@ -1342,6 +1432,15 @@
 "file": "lessons/g-c-16.json"
 },
 {
+"id": "v-pc-b2-18",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: viajes y transporte 2",
+"titleRu": "B2: поездки и транспорт 2",
+"file": "vocab/v-pc-b2-18.json",
+"n": 37
+},
+{
 "id": "g-c-17",
 "kind": "grammar",
 "level": "B2",
@@ -1367,6 +1466,15 @@
 "n": 46
 },
 {
+"id": "v-pc-b2-19",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: ciencia y tecnología",
+"titleRu": "B2: наука и технологии",
+"file": "vocab/v-pc-b2-19.json",
+"n": 43
+},
+{
 "id": "g-c-19",
 "kind": "grammar",
 "level": "B2",
@@ -1381,6 +1489,15 @@
 "title": "Oraciones causales",
 "titleRu": "Причина: porque, como, ya que, puesto que…",
 "file": "lessons/g-c-20.json"
+},
+{
+"id": "v-pc-b2-20",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: sociedad, política y justicia 2",
+"titleRu": "B2: общество, политика, правосудие 2",
+"file": "vocab/v-pc-b2-20.json",
+"n": 39
 },
 {
 "id": "g-c-21",
@@ -1408,6 +1525,15 @@
 "file": "lessons/g-c-22.json"
 },
 {
+"id": "v-pc-b2-21",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: arte, literatura y religión",
+"titleRu": "B2: искусство, литература, религия",
+"file": "vocab/v-pc-b2-21.json",
+"n": 48
+},
+{
 "id": "g-c-23",
 "kind": "grammar",
 "level": "B2",
@@ -1433,6 +1559,15 @@
 "n": 62
 },
 {
+"id": "v-pc-b2-22",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: geografía y naturaleza 2",
+"titleRu": "B2: география и природа 2",
+"file": "vocab/v-pc-b2-22.json",
+"n": 48
+},
+{
 "id": "g-c-25",
 "kind": "grammar",
 "level": "B2",
@@ -1447,6 +1582,15 @@
 "title": "Oraciones concesivas",
 "titleRu": "Уступка: aunque, a pesar de que, por mucho que…",
 "file": "lessons/g-c-26.json"
+},
+{
+"id": "v-pc-b2-23",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: nociones generales 2",
+"titleRu": "B2: общие понятия 2",
+"file": "vocab/v-pc-b2-23.json",
+"n": 116
 },
 {
 "id": "g-c-27",
@@ -1472,6 +1616,15 @@
 "title": "Estilo indirecto",
 "titleRu": "Косвенная речь",
 "file": "lessons/g-c-28.json"
+},
+{
+"id": "v-pc-b2-24",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: nociones generales 3",
+"titleRu": "B2: общие понятия 3",
+"file": "vocab/v-pc-b2-24.json",
+"n": 81
 },
 {
 "id": "g-c-29",
