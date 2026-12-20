@@ -137,12 +137,42 @@ def parse(text, src):
             if k not in L: raise ValueError(f"{L['id']}: missing @{k}")
     return lessons
 
+def load_gx(files):
+    """gx_*.txt: '<lesson>.<e|t><n> | перевод фразы | пояснение' (поля можно оставлять пустыми)."""
+    gx = {}
+    for f in files:
+        for n, line in enumerate(pathlib.Path(f).read_text(encoding='utf-8').splitlines(), 1):
+            if not line.strip() or line.startswith('#'): continue
+            parts = [p.strip() for p in line.split('|', 2)]
+            if len(parts) < 3: raise ValueError(f'{f}:{n}: need 3 fields')
+            if parts[0] in gx: raise ValueError(f'{f}:{n}: duplicate {parts[0]}')
+            gx[parts[0]] = (parts[1], parts[2])
+    return gx
+
+def apply_gx(L, gx, used):
+    for sec, key in (('e', 'exercises'), ('t', 'test')):
+        for i, it in enumerate(L[key]):
+            k = f"{L['id']}.{sec}{i}"
+            if k not in gx: continue
+            used.add(k)
+            tl, ex = gx[k]
+            if tl: it['tl'] = tl
+            if ex and not it.get('ex'): it['ex'] = ex
+
 if __name__ == '__main__':
     out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
     allL = []
-    for f in sys.argv[2:]:
+    srcs = [f for f in sys.argv[2:] if f.endswith('.lsn')]
+    gx = load_gx([f for f in sys.argv[2:] if pathlib.Path(f).name.startswith('gx_')])
+    used = set()
+    for f in srcs:
         for L in parse(pathlib.Path(f).read_text(encoding='utf-8'), f):
+            apply_gx(L, gx, used)
             (out / (L['id'] + '.json')).write_text(json.dumps(L, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
             allL.append(L)
             print(f"{L['id']:10} {L['level']} ex={len(L['exercises']):2} test={len(L['test']):2} drills={len(L.get('drills', []))}  {L['title']}")
     json.dump([{k: L[k] for k in ('id', 'level', 'title', 'titleRu')} for L in allL], open(out / '_index.json', 'w'), ensure_ascii=False)
+    unused = sorted(set(gx) - used)
+    if unused: raise SystemExit(f'gx ids not matched: {unused[:10]}')
+    miss = [(L['id'], k, i) for L in allL for k in ('exercises', 'test') for i, it in enumerate(L[k]) if not it.get('ex')]
+    print(f'items without explanation: {len(miss)}', miss[:20])

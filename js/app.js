@@ -14,7 +14,7 @@
   const defState = () => ({
     device: 'd' + Math.random().toString(36).slice(2, 8),
     cards: {}, lessons: {}, sessions: {}, log: [], logSynced: 0,
-    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5 },
+    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5, ai: 'claude' },
     sheetId: '', lastSync: 0, pointer: { grammar: '', vocab: '' }, myWords: []
   });
   let S = load();
@@ -191,7 +191,7 @@
         const g = $('.gap', box); if (g) g.textContent = it.o[it.a];
         feedback(box, ok ? 'ok' : 'bad', null, it.ex);
         speak(fullSentence(it.q, it.o[it.a]));
-        done(ok ? 'ok' : 'bad');
+        done(ok ? 'ok' : 'bad', it.o[i]);
       };
       box.appendChild(b);
     });
@@ -210,7 +210,7 @@
       const r = check(inp.value, it.a);
       if (r === 'empty') { err.textContent = 'Введите ответ'; return false; }
       box.dataset.ans = 1; inp.disabled = true; err.textContent = '';
-      feedback(box, r, it.a[0], it.ex); speak(fullSentence(it.q, it.a[0]) || it.a[0]); done(r); return true;
+      feedback(box, r, it.a[0], it.ex); speak(fullSentence(it.q, it.a[0]) || it.a[0]); done(r, inp.value.trim()); return true;
     };
     inp.addEventListener('input', () => err.textContent = '');
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
@@ -225,7 +225,7 @@
       const r = check(inp.value, it.a);
       if (r === 'empty') { err.textContent = 'Введите перевод'; return false; }
       box.dataset.ans = 1; inp.disabled = true; err.textContent = '';
-      feedback(box, r, it.a[0], (r === 'bad' && it.a.length > 1 ? 'Также можно: ' + it.a.slice(1).join(' / ') + '\n' : '') + (it.ex || '')); speak(it.a[0]); done(r); return true;
+      feedback(box, r, it.a[0], (r === 'bad' && it.a.length > 1 ? 'Также можно: ' + it.a.slice(1).join(' / ') + '\n' : '') + (it.ex || '')); speak(it.a[0]); done(r, inp.value.trim()); return true;
     };
     inp.addEventListener('input', () => err.textContent = '');
     inp.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); submit(); } });
@@ -249,7 +249,7 @@
       const alts = [it.a].concat(it.alt || []);
       const r = check(given, alts) === 'bad' ? 'bad' : 'ok';
       box.dataset.ans = 1; err.textContent = '';
-      feedback(box, r, it.a, it.ex); speak(it.a); done(r); return true;
+      feedback(box, r, it.a, it.ex); speak(it.a); done(r, given); return true;
     };
     return box;
   };
@@ -276,6 +276,7 @@
       if (ins.some(i => !i.value.trim())) { err.textContent = 'Заполните все пропуски'; return false; }
       box.dataset.ans = 1; err.textContent = '';
       let worst = 'ok';
+      const given = ins.map(i => i.value.trim());
       ins.forEach((i, n) => {
         const r = check(i.value, answers[n]); i.disabled = true;
         i.style.color = r === 'ok' ? 'var(--ok)' : r === 'accent' ? 'var(--warn)' : 'var(--bad)';
@@ -284,7 +285,7 @@
       });
       feedback(box, worst, null, it.ex);
       speak(it.q.replace(/\[(.+?)\]/g, (m, a) => a.split('|')[0]).replace(/\*/g, ''));
-      done(worst); return true;
+      done(worst, given.join(' | ')); return true;
     };
     box.focusEl = box.querySelector('input.gapin'); return box;
   };
@@ -301,7 +302,7 @@
       if (sel.b.dataset.i === b.dataset.i) {
         [sel.b, b].forEach(x => { x.classList.remove('sel'); x.classList.add('done', 'ok'); });
         sel = null; left--;
-        if (!left) { const r = errors === 0 ? 'ok' : errors <= 1 ? 'accent' : 'bad'; feedback(box, r === 'accent' ? 'ok' : r, null, (errors ? 'Ошибок: ' + errors + '. ' : '') + (it.ex || '')); done(r === 'accent' ? 'ok' : r); }
+        if (!left) { const r = errors === 0 ? 'ok' : errors <= 1 ? 'accent' : 'bad'; feedback(box, r === 'accent' ? 'ok' : r, null, (errors ? 'Ошибок: ' + errors + '. ' : '') + (it.ex || '')); done(r === 'accent' ? 'ok' : r, 'ошибок при сопоставлении: ' + errors); }
       } else { errors++; b.classList.add('bad'); setTimeout(() => b.classList.remove('bad'), 500); }
     };
     lb.forEach(b => b.onclick = () => click(b, 'l')); rb.forEach(b => b.onclick = () => click(b, 'r'));
@@ -339,7 +340,7 @@
   function optList(box, opts, correctIdx, onPick) {
     opts.forEach((o, i) => {
       const b = el(`<button class="opt">${esc(o)}</button>`);
-      b.onclick = () => { if (box.dataset.ans) return; box.dataset.ans = 1; const ok = i === correctIdx; b.classList.add(ok ? 'ok' : 'bad'); box.querySelectorAll('.opt')[correctIdx].classList.add('ok'); onPick(ok); };
+      b.onclick = () => { if (box.dataset.ans) return; box.dataset.ans = 1; const ok = i === correctIdx; b.classList.add(ok ? 'ok' : 'bad'); box.querySelectorAll('.opt')[correctIdx].classList.add('ok'); onPick(ok, o); };
       box.appendChild(b);
     });
   }
@@ -347,26 +348,26 @@
     const w = it.w, opts = shuffle([w].concat(it.distract));
     const box = el(`<div><div class="small mute">Что значит?</div><div class="q big">${esc(w.es)} ${spk(w.es)}</div></div>`);
     setTimeout(() => speak(w.es), 150);
-    optList(box, opts.map(o => o.ru), opts.indexOf(w), ok => { feedback(box, ok ? 'ok' : 'bad', null, w.ex ? w.ex : ''); done(ok ? 'ok' : 'bad'); });
+    optList(box, opts.map(o => o.ru), opts.indexOf(w), (ok, g) => { feedback(box, ok ? 'ok' : 'bad', null, w.ex ? w.ex : ''); done(ok ? 'ok' : 'bad', g); });
     return box;
   };
   R.wrev = (it, done) => {
     const w = it.w, opts = shuffle([w].concat(it.distract));
     const box = el(`<div><div class="small mute">Как сказать по-испански?</div><div class="q big">${esc(w.ru)}</div></div>`);
-    optList(box, opts.map(o => o.es), opts.indexOf(w), ok => { speak(w.es); feedback(box, ok ? 'ok' : 'bad', null, ''); done(ok ? 'ok' : 'bad'); });
+    optList(box, opts.map(o => o.es), opts.indexOf(w), (ok, g) => { speak(w.es); feedback(box, ok ? 'ok' : 'bad', null, ''); done(ok ? 'ok' : 'bad', g); });
     return box;
   };
   R.waudio = (it, done) => {
     const w = it.w, opts = shuffle([w].concat(it.distract));
     const box = el(`<div style=""><div class="small mute">Послушайте и выберите перевод</div><div class="q"><button class="pri" data-say="${esc(w.es)}">🔊 Прослушать</button></div></div>`);
     setTimeout(() => speak(w.es, true), 200);
-    optList(box, opts.map(o => o.ru), opts.indexOf(w), ok => { feedback(box, ok ? 'ok' : 'bad', w.es, ''); done(ok ? 'ok' : 'bad'); });
+    optList(box, opts.map(o => o.ru), opts.indexOf(w), (ok, g) => { feedback(box, ok ? 'ok' : 'bad', w.es, ''); done(ok ? 'ok' : 'bad', g); });
     return box;
   };
   R.wtype = (it, done) => {
     const w = it.w;
     const sub = { t: 'input', q: `${w.ru}`, a: [w.es, wordKey(w)].concat(w.alt || []), hint: it.art ? 'с артиклем или без' : '' };
-    const b = R.input(sub, r => { done(r); });
+    const b = R.input(sub, (r, g) => { done(r, g); });
     b.insertBefore(el('<div class="small mute">Напишите по-испански</div>'), b.firstChild);
     return b;
   };
@@ -381,7 +382,7 @@
     const w = it.w;
     const box = el(`<div><div class="small mute">Какой артикль?</div><div class="q big">___ ${esc(it.key)} <span class="small mute">(${esc(w.ru)})</span></div></div>`);
     const opts = /s$/.test(it.art) ? ['los', 'las'] : ['el', 'la'];
-    optList(box, opts, opts.indexOf(it.art), ok => { speak(w.es); feedback(box, ok ? 'ok' : 'bad', w.es, w.note || ''); done(ok ? 'ok' : 'bad'); });
+    optList(box, opts, opts.indexOf(it.art), (ok, g) => { speak(w.es); feedback(box, ok ? 'ok' : 'bad', w.es, w.note || ''); done(ok ? 'ok' : 'bad', g); });
     return box;
   };
   R.theory = (it, done) => {
@@ -405,6 +406,80 @@
     if (tense === 'ger' || tense === 'part') return `<div style="overflow-x:auto"><table>${verbs.map((v, i) => `<tr><td class="mute">${esc(v)}</td><td>${esc(f[i][0])}</td></tr>`).join('')}</table></div>`;
     const P = tense === 'imp' || tense === 'impneg' ? [1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 5];
     return `<div style="overflow-x:auto"><table><tr><th></th>${verbs.map(v => `<th>${esc(v)}</th>`).join('')}</tr>${P.map(p => `<tr><td class="mute">${Conj.PERS[p]}</td>${f.map(x => `<td>${esc(x[p])}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  }
+
+  // ---------- «Спросить нейросеть» и перевод фразы ----------
+  // prefill: сайт сам подставляет текст из ?q=; иначе вопрос копируется в буфер — вставить в чат (Ctrl+V)
+  const AI = {
+    claude: { name: 'Claude', url: q => 'https://claude.ai/new?q=' + encodeURIComponent(q), prefill: true },
+    chatgpt: { name: 'ChatGPT', url: q => 'https://chatgpt.com/?q=' + encodeURIComponent(q), prefill: true },
+    qwen: { name: 'Qwen', url: () => 'https://chat.qwen.ai/', prefill: false },
+    deepseek: { name: 'DeepSeek', url: () => 'https://chat.deepseek.com/', prefill: false },
+  };
+  const aiOf = () => AI[S.settings.ai] || AI.claude;
+  const plain = s => String(s == null ? '' : s).replace(/\*\*?|_{3,}/g, m => m[0] === '_' ? '___' : '').replace(/\s+\n/g, '\n').trim();
+  const WTASK = { wchoice: 'выбрать перевод испанского слова', wrev: 'выбрать испанское слово по русскому переводу', waudio: 'на слух выбрать перевод слова', wtype: 'написать слово по-испански по русскому переводу', wcloze: 'вставить слово в пример', wart: 'выбрать артикль' };
+  function taskInfo(it) {
+    // -> { kind:'grammar'|'word', topic, task, correct, phrase }
+    const u = UNITS[it.unit]; const topic = u ? (u.title + (u.titleRu ? ' (' + u.titleRu + ')' : '')) : (it.unit === 'my' ? 'Мои слова' : '');
+    if (it.w) {
+      const w = it.w; let task = WTASK[it.t] || 'упражнение на слово', correct = w.es + ' — ' + w.ru, phrase = '';
+      if (it.t === 'wcloze') { const ex = it.clozeEx || exsOf(w)[0] || ''; const re = new RegExp(escRe(it.clozeKey || it.key), 'i'); task += ': «' + ex.replace(re, '___') + '» (подсказка: ' + w.ru + ')'; correct = (ex.match(re) || [it.key])[0]; phrase = ex; }
+      else if (it.t === 'wart') { task += ': ___ ' + it.key + ' (' + w.ru + ')'; correct = it.art + ' ' + it.key; }
+      else if (it.t === 'wchoice' || it.t === 'waudio') { task += ': ' + w.es + '; варианты: ' + [w].concat(it.distract || []).map(o => o.ru).join(' / '); phrase = w.ex || ''; }
+      else if (it.t === 'wrev') { task += ': ' + w.ru + '; варианты: ' + [w].concat(it.distract || []).map(o => o.es).join(' / '); }
+      else task += ': ' + w.ru;
+      return { kind: 'word', topic, task, correct, phrase, word: w };
+    }
+    let task = '', correct = '', phrase = '';
+    if (it.t === 'choice') { task = plain(it.q) + '\nВарианты: ' + it.o.map(plain).join(' / '); correct = it.o[it.a]; phrase = fullSentence(it.q, it.o[it.a]); }
+    else if (it.t === 'input') { task = plain(it.q) + (it.hint ? ' (подсказка: ' + plain(it.hint) + ')' : ''); correct = it.a.join(' / '); phrase = fullSentence(it.q, it.a[0]); }
+    else if (it.t === 'gaps') { task = plain(it.q.replace(/\[(.+?)\]/g, '___')) + (it.bank ? '\nСлова: ' + shuffle(it.q.match(/\[(.+?)\]/g).map(m => m.slice(1, -1).split('|')[0]).concat(it.extra || [])).join(', ') : ''); correct = it.q.match(/\[(.+?)\]/g).map(m => m.slice(1, -1).split('|')[0]).join(' | '); phrase = plain(it.q.replace(/\[(.+?)\]/g, (m, a) => a.split('|')[0])); }
+    else if (it.t === 'tr') { task = 'Перевести на испанский: ' + plain(it.ru); correct = it.a.join(' / '); }
+    else if (it.t === 'order') { task = 'Собрать фразу из слов' + (it.ru ? ' («' + plain(it.ru) + '»)' : '') + ': ' + shuffle(it.a.split(/\s+/)).join(' '); correct = it.a; phrase = it.a; }
+    else if (it.t === 'conj') { const pers = Conj.PERS[it.person] || ''; task = 'Проспрягать: ' + it.verb + ' — ' + (Conj.TENSES[it.tense] || it.tense) + (pers && it.tense !== 'ger' && it.tense !== 'part' ? ', ' + pers : ''); correct = it.a[0]; }
+    else if (it.t === 'match') { task = 'Соединить пары: ' + it.pairs.map(p => plain(p[0])).join(', '); correct = it.pairs.map(p => plain(p[0]) + ' — ' + plain(p[1])).join('; '); }
+    return { kind: 'grammar', topic, task, correct, phrase };
+  }
+  function aiPrompt(it, res, given) {
+    const T = taskInfo(it), verdict = res === 'ok' ? 'верно' : res === 'accent' ? 'почти верно (ошибка в ударении/ñ)' : 'неверно';
+    const L = ['Я учу испанский (уровень A1–B1), родной язык — русский. Отвечай по-русски, коротко и понятно.'];
+    if (T.kind === 'word') {
+      L.push(`Объясни слово «${T.word.es}» (${T.word.ru}): значение и оттенки, как употребляется, частые сочетания, 3 коротких примера с переводом.` + (res !== 'ok' ? ' Я ошибся — объясни, чем моё слово отличается от правильного и как не путать.' : ''));
+    } else {
+      L.push('Объясни, почему правильный ответ именно такой' + (res !== 'ok' ? ' и в чём моя ошибка' : '') + '. Назови правило и дай 2–3 похожих примера с переводом.');
+    }
+    L.push('');
+    if (T.topic) L.push('Тема: ' + T.topic);
+    L.push('Задание: ' + T.task);
+    if (given != null && given !== '') L.push('Мой ответ: ' + given + ' — ' + verdict);
+    L.push('Правильный ответ: ' + T.correct);
+    if (it.tl) L.push('Перевод фразы: ' + plain(it.tl));
+    if (it.ex && T.kind === 'grammar') L.push('Пояснение в приложении: ' + plain(it.ex));
+    return L.join('\n');
+  }
+  async function copyText(t) {
+    try { await navigator.clipboard.writeText(t); return true; } catch (e) { }
+    try { const ta = document.createElement('textarea'); ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch (e) { return false; }
+  }
+  function askAI(it, res, given) {
+    const a = aiOf(), q = aiPrompt(it, res, given);
+    const w = window.open(a.url(q), '_blank', 'noopener');
+    copyText(q).then(ok => toast(a.prefill ? `Открываю ${a.name}…` + (ok ? ' (вопрос также скопирован)' : '') : (ok ? `Вопрос скопирован — вставьте его в чат ${a.name}` : `Не удалось скопировать вопрос`), 3500));
+    if (!w && !a.prefill) toast('Браузер заблокировал новое окно', 3000);
+  }
+  function afterTools(it, res, given) {
+    const T = taskInfo(it), a = aiOf();
+    const row = el(`<div class="aitools"></div>`);
+    if (!it.tl && T.phrase && T.kind === 'word') {
+      const b = el(`<button type="button" class="ghost linkbtn">🌐 Перевод фразы</button>`);
+      b.onclick = () => window.open('https://translate.google.com/?sl=es&tl=ru&op=translate&text=' + encodeURIComponent(T.phrase), '_blank', 'noopener');
+      row.appendChild(b);
+    }
+    const ask = el(`<button type="button" class="ghost linkbtn">🤖 Спросить ${esc(a.name)}</button>`);
+    ask.onclick = () => askAI(it, res, given);
+    row.appendChild(ask);
+    return row;
   }
 
   // ---------- session runner ----------
@@ -440,13 +515,18 @@
     const actions = el('<div class="row sticky-actions" style="justify-content:flex-end"></div>');
     const next = el('<button class="pri" id="next">Проверить</button>');
     let answered = false;
-    const onDone = res => {
+    const onDone = (res, given) => {
       answered = true; delete c.dataset.noru;
-      if (res !== 'intro') record(it, res);
+      if (res !== 'intro') { record(it, res); try { c.appendChild(afterTools(it, res, given)); } catch (e) { console.warn(e); } }
       next.textContent = 'Дальше'; next.disabled = false; next.focus();
     };
     const ren = R[it.t]; if (!ren) { r.i++; return step(); }
     const node = ren(it, onDone); c.appendChild(node);
+    if (it.tl && !node.isIntro) {
+      const tb = el(`<div class="tlrow"><button class="ghost linkbtn" type="button">🌐 Перевод фразы</button><div class="tl" hidden>${md(it.tl)}</div></div>`);
+      const q = node.querySelector('.q'); (q && q.parentNode === node ? q : node.firstChild).after(tb);
+      tb.querySelector('button').onclick = () => { const d = tb.querySelector('.tl'); d.hidden = !d.hidden; };
+    }
     if (node.isIntro) next.textContent = it.t === 'theory' ? 'Понятно, к упражнениям' : it.t === 'vintro' ? 'К вопросам' : 'Запомнил(а)';
     else if (!node.submit) { next.textContent = 'Дальше'; next.disabled = true; }
     next.onclick = () => {
@@ -869,6 +949,9 @@
       <div class="row" style="margin-top:8px"><button data-say="Hola, ¿qué tal? Vamos a aprender español.">Проверить голос</button></div>
       ${voices.length ? '' : '<div class="small mute">Испанский голос в браузере не найден. На Android: Настройки → Синтез речи → установить испанский; на iOS/macOS: Универсальный доступ → Устный контент → Голоса.</div>'}
       </div>
+      <div class="card"><h2 style="margin-top:0">Объяснения от нейросети</h2>
+      <label>Куда отправлять вопрос «Спросить…» <select id="ai">${Object.entries(AI).map(([k, a]) => `<option value="${k}" ${k === (st.ai || 'claude') ? 'selected' : ''}>${a.name}${a.prefill ? '' : ' (через буфер обмена)'}</option>`).join('')}</select></label>
+      <div class="small mute">После ответа в задании появляется кнопка «🤖 Спросить…»: откроется выбранный чат с готовым вопросом (задание, ваш ответ, правильный ответ). Claude и ChatGPT подставляют вопрос сами; для Qwen и DeepSeek вопрос копируется — вставьте его в поле чата. Нужна учётная запись на сайте нейросети.</div></div>
       <div class="card"><h2 style="margin-top:0">Google-таблица</h2>
       <div id="gs"></div></div>
       <div class="card"><h2 style="margin-top:0">Данные</h2>
@@ -881,6 +964,7 @@
     $('#lv').onchange = e => { set('startLevel', e.target.value); S.pointer = { grammar: '', vocab: '' }; save(); };
     $('#vo').onchange = e => set('voice', e.target.value);
     $('#rt').onchange = e => set('rate', +e.target.value);
+    $('#ai').onchange = e => set('ai', e.target.value);
     $('#as').onchange = e => { set('sound', e.target.checked); if (!e.target.checked) try { speechSynthesis.cancel(); } catch (x) { } };
     $('#exp').onclick = () => { const b = new Blob([JSON.stringify(S)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'espanol-progress-' + today() + '.json'; a.click(); };
     $('#imp').onchange = async e => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.cards) throw 0; mergeIn({ cards: d.cards, lessons: d.lessons, sessions: d.sessions || {} }); toast('Импортировано'); } catch (x) { toast('Не тот файл'); } };
