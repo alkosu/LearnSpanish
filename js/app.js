@@ -816,16 +816,25 @@
       else if (src.startsWith('u:')) units = [src.slice(2)];
       else if (['A1', 'A2', 'B1'].includes(src)) units = COURSE.units.filter(u => u.kind === 'vocab' && u.level === src).map(u => u.id);
       else units = COURSE.units.filter(u => u.kind === 'vocab').map(u => u.id).concat(['my']);
+      if (src === 'studied') { // только темы, где есть карточки слов — не грузим остальные
+        const has = new Set(Object.keys(S.cards).filter(k => k.startsWith('w:')).map(k => k.split(':')[1]));
+        units = units.filter(id => has.has(id));
+      }
+      const Ds = await Promise.all(units.map(id => unitData(id).catch(() => null))); // параллельно, а не по одной
       const pairs = [];
-      for (const id of units) {
-        const D = await unitData(id);
+      for (const D of Ds) {
+        if (!D) continue;
         for (const w of D.words) {
-          if (src === 'studied' && !card('w:' + id + ':' + wordKey(w))) continue;
+          if (src === 'studied' && !card('w:' + D.id + ':' + wordKey(w))) continue;
           pairs.push([D, w]);
         }
       }
-      let items = shuffle(pairs).map(([D, w]) => wordItems(D, w, 'test', mode === 'mix' ? null : mode)).filter(it => mode === 'mix' || it.t === mode);
-      items = items.slice(0, n);
+      const items = []; // задания строим только для нужного числа слов
+      for (const [D, w] of shuffle(pairs)) {
+        const it = wordItems(D, w, 'test', mode === 'mix' ? null : mode);
+        if (mode === 'mix' || it.t === mode) items.push(it);
+        if (items.length >= n) break;
+      }
       $('#wterr').style.color = 'var(--bad)';
       if (!items.length) { $('#wterr').textContent = src === 'studied' ? 'Пока нет изучаемых слов — выберите тему или уровень.' : mode === 'wcloze' ? 'Для этих слов нет примеров.' : 'Нет слов для тренировки.'; return; }
       runQueue(items.map(it => Object.assign(it, { noGrade: 1 })), { practice: 1 });
