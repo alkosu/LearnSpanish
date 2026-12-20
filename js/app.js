@@ -83,6 +83,20 @@
     const d = await r.json(); d.id = id; d.kind = u.kind; cache[id] = d; return d;
   }
   const wordKey = w => w.es.replace(/^(el|la|los|las|un|una)\s+/i, '').trim();
+  // все допустимые написания слова: «humano, -a» → humano / humana / humano, -a; «a / b» → a, b; с артиклем и без
+  function answersOf(w) {
+    const out = [w.es, wordKey(w)].concat(w.alt || []);
+    const base = wordKey(w);
+    const m = base.match(/^(.+?),\s*-?([a-záéíóúñ]+)$/i);
+    if (m && !/^(el|la|los|las) /i.test(m[2])) {
+      const masc = m[1].trim(), suf = m[2];
+      const fem = suf.length > 3 ? suf : (masc.endsWith('o') ? masc.slice(0, -1) + suf : masc + suf);
+      out.push(masc, fem);
+    }
+    base.split(/\s*[\/;]\s*/).forEach(x => { if (x && x !== base) out.push(x, x.replace(/^(el|la|los|las)\s+/i, '')); });
+    w.es.split(/,\s*(?=(el|la|los|las)\s)/i).forEach(x => { if (x && /^(el|la|los|las)\s/i.test(x)) out.push(x.trim(), x.replace(/^(el|la|los|las)\s+/i, '').trim()); });
+    return [...new Set(out.filter(Boolean))];
+  }
   const lessonState = id => S.lessons[id] || (S.lessons[id] = { theory: 0, test: 0, done: 0, upd: 0 });
   const touchLesson = id => { lessonState(id).upd = Date.now(); save(); };
 
@@ -141,7 +155,7 @@
     const pool = V.words.filter(x => x !== w);
     const art = /^(el|la|los|las)\s/i.test(w.es) && !w.es.includes(',') && !w.es.includes('/') ? w.es.split(' ')[0].toLowerCase() : null;
     let clozeKey = null, clozeEx = null;
-    for (const ex of shuffle(exsOf(w))) { const k0 = [key].concat(w.alt || []).find(k => k && new RegExp('(^|[^a-záéíóúñü])' + escRe(k) + '([^a-záéíóúñü]|$)', 'i').test(ex)); if (k0) { clozeKey = k0; clozeEx = ex; break; } }
+    for (const ex of shuffle(exsOf(w))) { const k0 = [key].concat(w.alt || [], answersOf(w).filter(x => !/[,\/]/.test(x))).find(k => k && new RegExp('(^|[^a-záéíóúñü])' + escRe(k) + '([^a-záéíóúñü]|$)', 'i').test(ex)); if (k0) { clozeKey = k0; clozeEx = ex; break; } }
     const cloze = !!clozeKey;
     let kinds;
     if (mode === 'test') kinds = ['wchoice', 'wrev', 'wtype', 'waudio'].concat(cloze ? ['wcloze'] : []);
@@ -368,7 +382,7 @@
   };
   R.wtype = (it, done) => {
     const w = it.w;
-    const sub = { t: 'input', q: `${w.ru}`, a: [w.es, wordKey(w)].concat(w.alt || []), hint: it.art ? 'с артиклем или без' : '' };
+    const sub = { t: 'input', q: `${w.ru}`, a: answersOf(w), hint: it.art ? 'с артиклем или без' : '' };
     const b = R.input(sub, (r, g) => { done(r, g); });
     b.insertBefore(el('<div class="small mute">Напишите по-испански</div>'), b.firstChild);
     return b;
@@ -1120,9 +1134,11 @@
   }
   async function myScreen() {
     const my = S.myWords || [];
-    view.innerHTML = `<div class="card"><span class="lvl">Личный словарь</span><h2 style="margin:4px 0 0">Мои слова</h2><div class="mute small">Слова, добавленные из словаря. Они идут в занятия первыми и повторяются как остальные.</div>
+    view.innerHTML = `<div class="card"><span class="lvl">Личный словарь</span><h2 style="margin:4px 0 0">Мои слова</h2><div class="mute small">Слова, добавленные из словаря. Они идут в занятия первыми и повторяются как остальные. Нажмите на слово, чтобы увидеть перевод и толкование.</div>
       <div class="row" style="margin-top:12px">${my.length ? '<button id="mypr">Упражнения</button>' : ''}${my.length >= 4 ? '<button data-test="my">Проверочная</button>' : ''}</div></div>
-      <div class="card">${my.length ? my.map((w, i) => { const c = card('w:my:' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}${w.ru ? `<div class="small">${esc(w.ru)}</div>` : ''}${w.def ? `<div class="small mute" style="margin-top:2px">📖 ${esc(w.def)}</div>` : ''}${w.ex ? `<div class="small mute"><i>${esc(w.ex)}</i></div>` : ''}</div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}<button class="ghost small" data-del="${i}" aria-label="Удалить">✕</button></div>`; }).join('') : '<div class="small mute">Пока пусто.</div>'}</div>`;
+      <div class="card">${my.length ? my.map((w, i) => { const c = card('w:my:' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b class="myw" data-i="${i}" style="cursor:pointer">${esc(w.es)}</b> ${spk(w.es)}<div class="mydet" id="myd${i}" style="display:none">${w.ru ? `<div class="small">${esc(w.ru)}</div>` : ''}${w.def ? `<div class="small mute" style="margin-top:2px">📖 ${esc(w.def)}</div>` : ''}${w.ex ? `<div class="small mute"><i>${esc(w.ex)}</i></div>` : ''}<button class="chip small" data-rae="${i}" style="margin-top:4px">Полная статья RAE</button></div></div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}<button class="ghost small" data-del="${i}" aria-label="Удалить">✕</button></div>`; }).join('') : '<div class="small mute">Пока пусто.</div>'}</div>`;
+    view.querySelectorAll('.myw').forEach(b => b.onclick = () => { const d = $('#myd' + b.dataset.i); d.style.display = d.style.display === 'none' ? '' : 'none'; });
+    view.querySelectorAll('[data-rae]').forEach(b => b.onclick = () => { const w = my[+b.dataset.rae]; if (window.Dict) Dict.openSheet(wordKey(w).replace(/,.*$/, '').split(/\s*\/\s*/)[0]); });
     view.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const w = my[+b.dataset.del]; if (!confirm('Удалить «' + w.es + '»?')) return; delete S.cards['w:my:' + wordKey(w)]; my.splice(+b.dataset.del, 1); S.myWordsDeleted = (S.myWordsDeleted || []).concat(w.es); save(); syncSoon(); myScreen(); });
     const pr = $('#mypr'); if (pr) pr.onclick = async () => { const D = await unitData('my'); runQueue(shuffle(D.words).slice(0, 12).map(w => wordItems(D, w, D.words.length >= 4 ? 'test' : undefined)).map(it => D.words.length < 4 && ['wchoice', 'wrev', 'waudio'].includes(it.t) ? Object.assign(it, { t: 'wtype' }) : it), { practice: 1 }); };
   }
