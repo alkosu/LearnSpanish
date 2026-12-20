@@ -10,6 +10,7 @@ import json, re, sys, pathlib
 APP = pathlib.Path(sys.argv[1])
 SRC = pathlib.Path(sys.argv[2])
 
+TR_INLINE = {}
 def parse_voc(text, src):
     units = []; cur = None
     for ln, raw in enumerate(text.split('\n'), 1):
@@ -23,7 +24,12 @@ def parse_voc(text, src):
         if len(parts) < 2 or not parts[0] or not parts[1]:
             raise ValueError(f'{src}:{ln}: bad word line: {line}')
         w = {'es': parts[0], 'ru': parts[1]}
-        if len(parts) > 2 and parts[2]: w['ex'] = parts[2]
+        if len(parts) > 2 and parts[2]:
+            ex = parts[2]
+            if ' = ' in ex:  # пример с переводом прямо в строке: «Ejemplo. = Пример.»
+                ex, exru = [x.strip() for x in ex.split(' = ', 1)]
+                TR_INLINE[ex] = exru
+            w['ex'] = ex
         if len(parts) > 3 and parts[3]: w['note'] = parts[3]
         alt = []
         if re.match(r'^(el|la|los|las) .+, (el|la|los|las) .+$', w['es']):  # el casero, la casera
@@ -69,8 +75,8 @@ for f in sorted(SRC.glob('*.voc')):
                 if x not in seen: seen.append(x)
             if seen: w['ex'] = seen[0]; w['exs'] = seen
             if seen:
-                w['exr'] = [TR.get(x, '') for x in seen]
-                no_tr += [x for x in seen if x not in TR]
+                w['exr'] = [TR.get(x) or TR_INLINE.get(x, '') for x in seen]
+                no_tr += [x for x in seen if x not in TR and x not in TR_INLINE]
         ids = [w['es'] for w in u['words']]
         dup = {x for x in ids if ids.count(x) > 1}
         if dup: print('WARN duplicate words in', u['id'], dup)

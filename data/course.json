@@ -332,6 +332,24 @@
 "file": "lessons/g-a-21.json"
 },
 {
+"id": "v-pc-a1-1",
+"kind": "vocab",
+"level": "A1",
+"title": "Cervantes A1: persona y datos personales",
+"titleRu": "Сервантес A1: человек и личные данные",
+"file": "vocab/v-pc-a1-1.json",
+"n": 31
+},
+{
+"id": "v-pc-a1-2",
+"kind": "vocab",
+"level": "A1",
+"title": "Cervantes A1: vida diaria, estudios y ciudad",
+"titleRu": "Сервантес A1: повседневность, учёба, город",
+"file": "vocab/v-pc-a1-2.json",
+"n": 40
+},
+{
 "id": "g-a-22",
 "kind": "grammar",
 "level": "A2",
@@ -517,6 +535,24 @@
 "titleRu": "Интернет и телефон",
 "file": "vocab/v-a-29.json",
 "n": 28
+},
+{
+"id": "v-pc-a2-1",
+"kind": "vocab",
+"level": "A2",
+"title": "Cervantes A2: persona, familia y comida",
+"titleRu": "Сервантес A2: человек, семья, еда",
+"file": "vocab/v-pc-a2-1.json",
+"n": 35
+},
+{
+"id": "v-pc-a2-2",
+"kind": "vocab",
+"level": "A2",
+"title": "Cervantes A2: trabajo, ocio y sociedad",
+"titleRu": "Сервантес A2: работа, досуг, общество",
+"file": "vocab/v-pc-a2-2.json",
+"n": 68
 },
 {
 "id": "g-b-01",
@@ -1088,6 +1124,51 @@
 "file": "lessons/g-b-34.json"
 },
 {
+"id": "v-pc-b1-1",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: cuerpo, carácter y relaciones",
+"titleRu": "Сервантес B1: тело, характер, отношения",
+"file": "vocab/v-pc-b1-1.json",
+"n": 36
+},
+{
+"id": "v-pc-b1-2",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: comida, salud y casa",
+"titleRu": "Сервантес B1: еда, здоровье, дом",
+"file": "vocab/v-pc-b1-2.json",
+"n": 44
+},
+{
+"id": "v-pc-b1-3",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: estudios, trabajo y medios",
+"titleRu": "Сервантес B1: учёба, работа, СМИ",
+"file": "vocab/v-pc-b1-3.json",
+"n": 49
+},
+{
+"id": "v-pc-b1-4",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: sociedad, ciencia y mundo",
+"titleRu": "Сервантес B1: общество, наука, мир",
+"file": "vocab/v-pc-b1-4.json",
+"n": 64
+},
+{
+"id": "v-pc-b1-5",
+"kind": "vocab",
+"level": "B1",
+"title": "Cervantes B1: nociones generales",
+"titleRu": "Сервантес B1: общие понятия (существование, время, оценка)",
+"file": "vocab/v-pc-b1-5.json",
+"n": 61
+},
+{
 "id": "g-c-01",
 "kind": "grammar",
 "level": "B2",
@@ -1110,6 +1191,15 @@
 "title": "Los artículos: usos avanzados",
 "titleRu": "Артикли: продвинутые случаи",
 "file": "lessons/g-c-03.json"
+},
+{
+"id": "v-pc-b2-1",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: el cuerpo y la vida",
+"titleRu": "B2: тело и жизнь",
+"file": "vocab/v-pc-b2-1.json",
+"n": 47
 },
 {
 "id": "g-c-04",
@@ -1136,6 +1226,15 @@
 "file": "lessons/g-c-06.json"
 },
 {
+"id": "v-pc-b2-2",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: carácter y sentimientos",
+"titleRu": "B2: характер и чувства",
+"file": "vocab/v-pc-b2-2.json",
+"n": 56
+},
+{
 "id": "g-c-07",
 "kind": "grammar",
 "level": "B2",
@@ -1158,6 +1257,15 @@
 "title": "Pretérito imperfecto: valores avanzados",
 "titleRu": "Имперфект: продвинутые значения",
 "file": "lessons/g-c-09.json"
+},
+{
+"id": "v-pc-b2-3",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: relaciones y celebraciones",
+"titleRu": "B2: отношения и праздники",
+"file": "vocab/v-pc-b2-3.json",
+"n": 50
 },
 {
 "id": "g-c-10",
@@ -1184,6 +1292,15 @@
 "file": "lessons/g-c-12.json"
 },
 {
+"id": "v-pc-b2-4",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: comida y cocina",
+"titleRu": "B2: еда и кухня",
+"file": "vocab/v-pc-b2-4.json",
+"n": 45
+},
+{
 "id": "g-c-13",
 "kind": "grammar",
 "level": "B2",
@@ -1206,6 +1323,15 @@
 "title": "Formas no personales y perífrasis verbales",
 "titleRu": "Неличные формы и глагольные перифразы",
 "file": "lessons/g-c-15.json"
+},
+{
+"id": "v-pc-b2-5",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: educación y trabajo",
+"titleRu": "B2: образование и работа",
+"file": "vocab/v-pc-b2-5.json",
+"n": 47
 },
 {
 "id": "g-c-16",
@@ -1232,6 +1358,15 @@
 "file": "lessons/g-c-18.json"
 },
 {
+"id": "v-pc-b2-6",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: medios, ciudad y servicios",
+"titleRu": "B2: СМИ, город, услуги",
+"file": "vocab/v-pc-b2-6.json",
+"n": 46
+},
+{
 "id": "g-c-19",
 "kind": "grammar",
 "level": "B2",
@@ -1254,6 +1389,15 @@
 "title": "Oraciones consecutivas",
 "titleRu": "Следствие: así que, por eso, de ahí que…",
 "file": "lessons/g-c-21.json"
+},
+{
+"id": "v-pc-b2-7",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: compras, salud y viajes",
+"titleRu": "B2: покупки, здоровье, путешествия",
+"file": "vocab/v-pc-b2-7.json",
+"n": 58
 },
 {
 "id": "g-c-22",
@@ -1280,6 +1424,15 @@
 "file": "lessons/g-c-24.json"
 },
 {
+"id": "v-pc-b2-8",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: economía, política y sociedad",
+"titleRu": "B2: экономика, политика, общество",
+"file": "vocab/v-pc-b2-8.json",
+"n": 62
+},
+{
 "id": "g-c-25",
 "kind": "grammar",
 "level": "B2",
@@ -1304,6 +1457,15 @@
 "file": "lessons/g-c-27.json"
 },
 {
+"id": "v-pc-b2-9",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: naturaleza y medio ambiente",
+"titleRu": "B2: природа и экология",
+"file": "vocab/v-pc-b2-9.json",
+"n": 40
+},
+{
 "id": "g-c-28",
 "kind": "grammar",
 "level": "B2",
@@ -1318,6 +1480,15 @@
 "title": "Las preposiciones",
 "titleRu": "Предлоги: продвинутые случаи",
 "file": "lessons/g-c-29.json"
+},
+{
+"id": "v-pc-b2-10",
+"kind": "vocab",
+"level": "B2",
+"title": "B2: nociones generales",
+"titleRu": "B2: общие понятия",
+"file": "vocab/v-pc-b2-10.json",
+"n": 122
 }
 ],
 "verbSets": {

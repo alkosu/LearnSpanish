@@ -1,0 +1,194 @@
+// Слова из Plan Curricular del Instituto Cervantes (nociones específicas), которых не было в курсе.
+@id v-pc-a1-1
+@level A1
+@title Cervantes A1: persona y datos personales
+@ru Сервантес A1: человек и личные данные
+el nombre | имя | ¿Cuál es tu nombre? = Как тебя зовут?
+el apellido | фамилия | Mi primer apellido es García. = Моя первая фамилия — Гарсия.
+el señor, la señora | господин, госпожа | El señor López no está. = Сеньора Лопеса нет.
+la avenida | проспект | Vivo en la avenida de la Constitución. = Я живу на проспекте Конституции.
+el código postal | почтовый индекс | ¿Cuál es el código postal? = Какой почтовый индекс?
+la fecha de nacimiento | дата рождения | Escriba su fecha de nacimiento. = Напишите дату рождения.
+el lugar de nacimiento | место рождения | Mi lugar de nacimiento es Moscú. = Место моего рождения — Москва.
+la nacionalidad | гражданство | ¿Qué nacionalidad tienes? = Какое у тебя гражданство?
+el extranjero, la extranjera | иностранец, иностранка | En mi clase hay muchos extranjeros. = В моём классе много иностранцев.
+alemán, -a | немецкий, немец | Mi jefe es alemán. = Мой начальник — немец.
+japonés, -a | японский, японец | Me gusta la comida japonesa. = Мне нравится японская еда.
+marroquí | марокканский, марокканец | Mi vecino es marroquí. = Мой сосед — марокканец.
+la edad | возраст | ¿Qué edad tiene tu hijo? = Сколько лет твоему сыну?
+el niño, la niña | ребёнок, мальчик, девочка | Los niños juegan en el parque. = Дети играют в парке.
+el chico, la chica | парень, девушка | Esa chica es mi hermana. = Та девушка — моя сестра.
+el hombre | мужчина; человек | Es un hombre muy alto. = Это очень высокий мужчина.
+el estado civil | семейное положение | ¿Cuál es su estado civil? = Каково ваше семейное положение?
+el carné de identidad | удостоверение личности | Necesito su carné de identidad. = Мне нужно ваше удостоверение личности.
+el carné de conducir | водительские права | Tengo el carné de conducir. = У меня есть права.
+la cartera | бумажник; портфель | He perdido la cartera. = Я потерял бумажник.
+el amigo, la amiga | друг, подруга | Es mi mejor amigo. = Это мой лучший друг.
+feo, -a | некрасивый | La casa es un poco fea. = Дом немного некрасивый.
+claro, -a | светлый | Tiene los ojos claros. = У неё светлые глаза.
+oscuro, -a | тёмный | Prefiero los colores oscuros. = Я предпочитаю тёмные цвета.
+pequeño, -a | маленький | Vivo en un piso pequeño. = Я живу в маленькой квартире.
+nuevo, -a | новый | Tengo un móvil nuevo. = У меня новый телефон.
+bonito, -a | красивый, симпатичный | ¡Qué ciudad tan bonita! = Какой красивый город!
+interesante | интересный | El libro es muy interesante. = Книга очень интересная.
+caro, -a | дорогой | Este restaurante es caro. = Этот ресторан дорогой.
+barato, -a | дешёвый | La fruta es barata en el mercado. = На рынке фрукты дешёвые.
+malo, -a | плохой; больной | Estoy malo, me quedo en casa. = Я болею, остаюсь дома.
+
+@id v-pc-a1-2
+@level A1
+@title Cervantes A1: vida diaria, estudios y ciudad
+@ru Сервантес A1: повседневность, учёба, город
+la merienda | полдник | La merienda es a las seis. = Полдник в шесть.
+el agua con gas | газированная вода | Un agua con gas, por favor. = Газированную воду, пожалуйста.
+el café cortado | кофе с каплей молока | Un cortado, por favor. = Кортадо, пожалуйста.
+el bocadillo | бутерброд (из багета) | Un bocadillo de jamón. = Бутерброд с хамоном.
+el sándwich | сэндвич | Me hago un sándwich de queso. = Делаю себе сэндвич с сыром.
+la hamburguesa | гамбургер | Los niños quieren hamburguesas. = Дети хотят гамбургеры.
+la paella | паэлья | Los domingos comemos paella. = По воскресеньям мы едим паэлью.
+el restaurante | ресторан | Cenamos en un restaurante italiano. = Мы ужинаем в итальянском ресторане.
+el instituto | школа (средняя) | Mi hijo va al instituto. = Мой сын ходит в среднюю школу.
+las Matemáticas | математика | Tengo examen de Matemáticas. = У меня экзамен по математике.
+la Historia | история | Me gusta la clase de Historia. = Мне нравится урок истории.
+la lección | урок (в учебнике) | Estudiad la lección cinco. = Выучите пятый урок.
+la unidad | раздел, юнит | Abrid el libro en la unidad tres. = Откройте книгу на третьем разделе.
+la pregunta | вопрос | Tengo una pregunta. = У меня вопрос.
+el ama de casa | домохозяйка | Mi madre es ama de casa. = Моя мама — домохозяйка.
+el ingeniero, la ingeniera | инженер | Mi padre es ingeniero. = Мой отец — инженер.
+el fax | факс | Mándame un fax. = Пришли мне факс.
+el turista, la turista | турист, туристка | En verano hay muchos turistas. = Летом много туристов.
+la información | информация; справочная | Pregunta en información. = Спроси в справочной.
+el periódico | газета | Leo el periódico por la mañana. = Я читаю газету утром.
+el juego | игра | Es un juego para niños. = Это игра для детей.
+el estudio | квартира-студия; учёба | Vivo en un estudio. = Я живу в студии.
+la escalera | лестница | Subo por la escalera. = Я поднимаюсь по лестнице.
+céntrico, -a | в центре, центральный | Busco un piso céntrico. = Ищу квартиру в центре.
+bien comunicado | с хорошим транспортом | El piso está bien comunicado. = У квартиры хорошее транспортное сообщение.
+la calefacción central | центральное отопление | El edificio tiene calefacción central. = В доме центральное отопление.
+el vídeo | видео; видеомагнитофон | Vimos un vídeo en clase. = Мы смотрели видео на уроке.
+el euro | евро | Cuesta diez euros. = Стоит десять евро.
+el céntimo | цент | Son dos euros y cincuenta céntimos. = Два евро пятьдесят центов.
+el supermercado | супермаркет | Compro en el supermercado. = Я покупаю в супермаркете.
+el comprador, la compradora | покупатель | El comprador paga con tarjeta. = Покупатель платит картой.
+el vendedor, la vendedora | продавец | El vendedor es muy amable. = Продавец очень любезный.
+ir andando | идти пешком | Voy andando al trabajo. = Я хожу на работу пешком.
+la estación de autobuses | автовокзал | La estación de autobuses está lejos. = Автовокзал далеко.
+el rey, la reina | король, королева | El rey visitó la ciudad. = Король посетил город.
+la religión | религия | ¿Cuál es tu religión? = Какая у тебя религия?
+cristiano, -a | христианин; христианский | Es una familia cristiana. = Это христианская семья.
+judío, -a | еврей; иудейский | Visitamos el barrio judío. = Мы посетили еврейский квартал.
+musulmán, musulmana | мусульманин; мусульманский | Mi compañero es musulmán. = Мой коллега — мусульманин.
+budista | буддист | Es budista desde joven. = Он буддист с юности.
+
+@id v-pc-a2-1
+@level A2
+@title Cervantes A2: persona, familia y comida
+@ru Сервантес A2: человек, семья, еда
+la muela | коренной зуб | Me duele una muela. = У меня болит коренной зуб.
+el sexo | пол | Indique su sexo. = Укажите ваш пол.
+encantar | очень нравиться | Me encanta el mar. = Я обожаю море.
+tener sueño | хотеть спать | Tengo mucho sueño. = Я очень хочу спать.
+apellidarse | носить фамилию | ¿Cómo se apellida usted? = Какая у вас фамилия?
+el bebé | младенец | El bebé duerme. = Малыш спит.
+la persona mayor | пожилой человек | Hay que ayudar a las personas mayores. = Нужно помогать пожилым людям.
+la tarjeta de visita | визитка | Le dejo mi tarjeta de visita. = Оставляю вам свою визитку.
+el maletín | портфель, дипломат | Lleva el ordenador en el maletín. = Он носит ноутбук в портфеле.
+los gemelos | близнецы | Mis hermanos son gemelos. = Мои братья — близнецы.
+el vecino, la vecina | сосед, соседка | Mi vecina es muy amable. = Моя соседка очень любезная.
+el socio, la socia | компаньон; член клуба | Soy socio del club. = Я член клуба.
+el ron | ром | Un ron con cola. = Ром с колой.
+la ginebra | джин | Un gin-tonic lleva ginebra. = В джин-тоник входит джин.
+el cava | кава (игристое) | Brindamos con cava. = Мы чокаемся кавой.
+el champán | шампанское | Abrimos una botella de champán. = Мы открыли бутылку шампанского.
+la sal | соль | Pásame la sal. = Передай мне соль.
+el jamón de York | ветчина | Un sándwich de jamón de York. = Сэндвич с ветчиной.
+la vainilla | ваниль | Helado de vainilla, por favor. = Ванильное мороженое, пожалуйста.
+el ingrediente | ингредиент | ¿Qué ingredientes lleva? = Какие в нём ингредиенты?
+la tapa | тапа, закуска | Pedimos unas tapas. = Мы заказали тапас.
+la pizzería | пиццерия | Cenamos en una pizzería. = Мы ужинали в пиццерии.
+la comida rápida | фастфуд | No como comida rápida. = Я не ем фастфуд.
+la comida china | китайская еда | Pedimos comida china. = Мы заказали китайскую еду.
+el chef | шеф-повар | El chef es italiano. = Шеф-повар — итальянец.
+la escuela de idiomas | языковая школа | Estudio en una escuela de idiomas. = Я учусь в языковой школе.
+la biblioteca municipal | городская библиотека | La biblioteca municipal abre a las nueve. = Городская библиотека открывается в девять.
+el diploma | диплом | Me dieron un diploma. = Мне дали диплом.
+el Derecho | право (наука) | Estudia Derecho. = Он учится на юриста.
+completar | дополнить, заполнить | Completa las frases. = Дополни предложения.
+la redacción | сочинение | Escribe una redacción. = Напиши сочинение.
+el dibujo | рисунок | Mira el dibujo. = Посмотри на рисунок.
+la regla | правило; линейка | Aprende la regla. = Выучи правило.
+la fórmula | формула | No recuerdo la fórmula. = Не помню формулу.
+la fotocopiadora | ксерокс | La fotocopiadora no funciona. = Ксерокс не работает.
+
+@id v-pc-a2-2
+@level A2
+@title Cervantes A2: trabajo, ocio y sociedad
+@ru Сервантес A2: работа, досуг, общество
+el funcionario, la funcionaria | госслужащий | Mi madre es funcionaria. = Моя мама — госслужащая.
+el empresario, la empresaria | предприниматель | Es un empresario rico. = Это богатый предприниматель.
+hacer de canguro | сидеть с детьми | Mi hija hace de canguro. = Моя дочь подрабатывает няней.
+el negocio | бизнес, дело | Tiene un negocio de ropa. = У него бизнес по продаже одежды.
+la fábrica | завод, фабрика | Trabaja en una fábrica de coches. = Он работает на автозаводе.
+la multinacional | международная компания | Trabajo en una multinacional. = Я работаю в международной компании.
+la librería | книжный магазин | Compré el libro en una librería. = Я купил книгу в книжном магазине.
+el uniforme | униформа | Los niños llevan uniforme. = Дети носят форму.
+el producto | продукт, товар | Es un producto nuevo. = Это новый продукт.
+el hobby | хобби | Mi hobby es la fotografía. = Моё хобби — фотография.
+el zoológico | зоопарк | Vamos al zoológico. = Мы идём в зоопарк.
+tener planes | иметь планы | ¿Tienes planes para el sábado? = У тебя есть планы на субботу?
+la caña | маленький бокал пива | Una caña, por favor. = Маленькое пиво, пожалуйста.
+la música clásica | классическая музыка | Escucho música clásica. = Я слушаю классическую музыку.
+el ajedrez | шахматы | Juego al ajedrez con mi hijo. = Я играю в шахматы с сыном.
+el parchís | парчис (настольная игра) | Jugamos al parchís en familia. = Мы играем в парчис всей семьёй.
+la cabina (telefónica) | телефонная будка | Ya no hay cabinas. = Будок больше нет.
+la publicidad | реклама | Hay mucha publicidad en la tele. = По телевизору много рекламы.
+el presentador, la presentadora | ведущий, ведущая | La presentadora es muy famosa. = Ведущая очень известна.
+el chat | чат | Hablamos por el chat. = Мы общаемся в чате.
+la cocina eléctrica | электроплита | Tenemos cocina eléctrica. = У нас электроплита.
+la Seguridad Social | соцстрахование (система здравоохранения) | Tengo médico de la Seguridad Social. = У меня врач по госстраховке.
+la Cruz Roja | Красный Крест | Llamaron a la Cruz Roja. = Вызвали Красный Крест.
+¡Socorro! | Помогите! | ¡Socorro! ¡Ayuda! = Помогите! На помощь!
+la papelería | канцелярский магазин | Compro cuadernos en la papelería. = Тетради я покупаю в канцтоварах.
+la tienda de decoración | магазин декора | Fuimos a una tienda de decoración. = Мы ходили в магазин декора.
+la agencia de viajes | турагентство | Compramos el viaje en una agencia. = Мы купили поездку в агентстве.
+el frutero, la frutera | продавец фруктов | El frutero me guarda las mejores naranjas. = Продавец откладывает мне лучшие апельсины.
+la cazadora | куртка (короткая) | Llevo una cazadora de cuero. = На мне кожаная куртка.
+el calzoncillo | мужские трусы | Los calzoncillos están en el cajón. = Трусы в ящике.
+la harina | мука | Un paquete de harina. = Пачка муки.
+la caja | коробка | Una caja de galletas. = Коробка печенья.
+el bote | банка | Un bote de mermelada. = Банка джема.
+el IVA | НДС | El precio no incluye el IVA. = Цена не включает НДС.
+el gorro | шапка | Ponte el gorro, hace frío. = Надень шапку, холодно.
+el empleado, la empleada | сотрудник | La empresa tiene cien empleados. = В компании сто сотрудников.
+el presidente, la presidenta | президент; председатель | El presidente habló en la tele. = Президент выступил по телевизору.
+el agricultor, la agricultora | фермер | Los agricultores venden en el mercado. = Фермеры продают на рынке.
+la tecnología | технология | Me interesa la tecnología. = Меня интересуют технологии.
+el científico, la científica | учёный | Es una científica famosa. = Это известная учёная.
+la informática | информатика | Trabajo en informática. = Я работаю в IT.
+el informático, la informática | программист, айтишник | Mi hermano es informático. = Мой брат — айтишник.
+el gobierno | правительство | El gobierno aprobó la ley. = Правительство приняло закон.
+la política | политика | No me interesa la política. = Меня не интересует политика.
+el partido político | политическая партия | Hay muchos partidos políticos. = Есть много политических партий.
+el ministro, la ministra | министр | El ministro de Educación. = Министр образования.
+el príncipe, la princesa | принц, принцесса | La princesa es muy joven. = Принцесса очень молода.
+el ejército | армия | Mi abuelo estuvo en el ejército. = Мой дедушка служил в армии.
+la paz | мир (не война) | Queremos la paz. = Мы хотим мира.
+el artista, la artista | художник, артист | Es una gran artista. = Она великая художница.
+el músico, la música | музыкант | Mi hijo quiere ser músico. = Мой сын хочет стать музыкантом.
+el flamenco | фламенко | Vimos un espectáculo de flamenco. = Мы смотрели шоу фламенко.
+el tango | танго | Bailan tango muy bien. = Они очень хорошо танцуют танго.
+el cuento | сказка; рассказ | Léeme un cuento. = Прочитай мне сказку.
+la Navidad | Рождество | ¡Feliz Navidad! = С Рождеством!
+creer en Dios | верить в Бога | Mi abuela cree en Dios. = Моя бабушка верит в Бога.
+el mundo | мир (Земля) | Quiero viajar por todo el mundo. = Я хочу путешествовать по всему миру.
+el noroeste | северо-запад | Galicia está en el noroeste. = Галисия на северо-западе.
+el sudeste | юго-восток | Murcia está en el sudeste. = Мурсия на юго-востоке.
+el habitante | житель | La ciudad tiene un millón de habitantes. = В городе миллион жителей.
+la calle peatonal | пешеходная улица | Paseamos por la calle peatonal. = Мы гуляем по пешеходной улице.
+cosmopolita | космополитичный | Barcelona es una ciudad cosmopolita. = Барселона — космополитичный город.
+industrial | промышленный | Es una ciudad industrial. = Это промышленный город.
+antiguo, -a | старинный; бывший | Vivo en la parte antigua. = Я живу в старой части.
+la naturaleza | природа | Me encanta la naturaleza. = Я обожаю природу.
+la margarita | ромашка | El campo está lleno de margaritas. = Поле полно ромашек.
+el pino | сосна | Hay pinos junto a la playa. = У пляжа растут сосны.
+el olivo | оливковое дерево | Andalucía está llena de olivos. = Андалусия полна оливковых деревьев.
