@@ -14,7 +14,7 @@
   const defState = () => ({
     device: 'd' + Math.random().toString(36).slice(2, 8),
     cards: {}, lessons: {}, sessions: {}, log: [], logSynced: 0,
-    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5, ai: 'claude' },
+    settings: { minutes: 20, newWords: 10, newItems: 8, startLevel: 'A1', rate: 0.95, voice: '', sound: true, myVerbs: [], myTenses: ['pres'], verbsDaily: true, verbsPerDay: 5, verbsUpd: 0, verbPool: 100, verbsNew: 5, ai: 'claude', font: 100 },
     sheetId: '', lastSync: 0, pointer: { grammar: '', vocab: '' }, myWords: []
   });
   let S = load();
@@ -679,12 +679,15 @@
     return [];
   }
 
+  function applyFont() { const f = (S.settings.font || 100) / 100; document.documentElement.style.setProperty('--fs', f); }
+  applyFont();
+
   // ---------- screens ----------
   const screens = {};
   async function go(name, arg) {
     if (RUN && !confirm('Прервать занятие?')) return;
     if (RUN) finish(true);
-    document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.go === name));
+    document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.go === (name === 'drill' ? 'verbs' : name)));
     view.innerHTML = '<p class="mute">Загрузка…</p>';
     try { await screens[name](arg); } catch (e) { console.error(e); view.innerHTML = `<div class="fb bad">Ошибка: ${esc(e.message)}</div>`; }
     window.scrollTo(0, 0);
@@ -847,7 +850,13 @@
       runQueue(items.map(it => Object.assign(it, { noGrade: 1 })), { practice: 1 });
     };
   }
-  screens.drill = async () => {
+  screens.words = async () => {
+    view.innerHTML = wordTrainerHtml();
+    bindWordTrainer();
+    for (const h of HOOKS.drill) await h(view);
+  };
+  screens.drill = () => screens.verbs();
+  screens.verbs = async () => {
     const T = ['pres', 'indef', 'imperf', 'perf', 'fut', 'cond', 'subj', 'imp', 'impneg', 'plus', 'ger', 'part'];
     const sets = COURSE.verbSets || {};
     const names = COURSE.verbSetNames || {};
@@ -859,7 +868,7 @@
       const learned = pool.filter(x => { const c = card('vb:' + x.v); return c && c.reps >= 3; }).length;
       const started = pool.filter(x => card('vb:' + x.v)).length;
       const PRESETS = { base: ['pres', 'indef', 'perf'], main: ['pres', 'indef', 'imperf', 'perf', 'fut', 'imp'], all: T.slice() };
-      view.innerHTML = wordTrainerHtml() + `<div class="card"><h2 style="margin-top:0">Частотные глаголы</h2>
+      view.innerHTML = `<div class="card"><h2 style="margin-top:0">Частотные глаголы</h2>
         <div class="small mute">${VERBS.length} самых употребительных глаголов испанского с переводом. Выберите объём — новые глаголы будут добавляться в ежедневное занятие по порядку частотности, изученные повторяются по интервальной системе.</div>
         <label>Учить <select id="vpool" style="width:auto">${[[0, 'выкл'], [100, 'топ-100'], [300, 'топ-300'], [500, 'топ-500'], [9999, 'все ' + VERBS.length]].map(([n, l]) => `<option value="${n}" ${n === PN ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         ${pool.length ? `<div class="small mute">Начато: ${started} · выучено: ${learned} из ${pool.length}</div><div class="bar" style="margin:6px 0 4px"><i style="width:${Math.round(100 * learned / pool.length)}%"></i></div>` : ''}
@@ -880,7 +889,6 @@
         <div class="row" style="margin-top:12px"><button class="pri" id="go">Тренировка: 20 вопросов</button></div>
         <div id="err" class="small" style="color:var(--bad);min-height:18px"></div></div>
         <div class="card"><div class="mute small">Таблица спряжения</div><div class="row"><input type="text" id="cv" placeholder="глагол, напр. volver" autocapitalize="off" style="flex:1"><select id="ct" style="width:auto">${T.map(t => `<option value="${t}">${Conj.TENSES[t]}</option>`).join('')}</select></div><div id="ctab"></div></div>`;
-      bindWordTrainer();
       $('#vpool').onchange = e => { st.verbPool = +e.target.value; touch(); render(); };
       $('#vnew').onchange = e => { st.verbsNew = +e.target.value; touch(); };
       view.querySelectorAll('[data-pre]').forEach(b => b.onclick = () => { st.myTenses = PRESETS[b.dataset.pre].slice(); touch(); render(); });
@@ -927,7 +935,6 @@
       $('#cv').oninput = show; $('#ct').onchange = show;
     };
     render();
-    for (const h of HOOKS.drill) await h(view);
   };
 
   screens.stats = async () => {
@@ -958,6 +965,9 @@
       <label>Новых упражнений по грамматике <select id="ni">${[4, 6, 8, 10, 12].map(m => `<option ${m === st.newItems ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
       <label>Начать с уровня <select id="lv">${LEVELS.map(l => `<option ${l === st.startLevel ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       </div>
+      <div class="card"><h2 style="margin-top:0">Вид</h2>
+      <label>Размер шрифта <select id="fs">${[[85, 'мелкий'], [100, 'обычный'], [115, 'крупный'], [130, 'очень крупный'], [150, 'максимальный']].map(([v, l]) => `<option value="${v}" ${v === (st.font || 100) ? 'selected' : ''}>${l} (${v}%)</option>`).join('')}</select></label>
+      <div class="small mute">Меняет размер текста заданий, уроков и списков.</div></div>
       <div class="card"><h2 style="margin-top:0">Озвучка</h2>
       <label>Голос <select id="vo"><option value="">по умолчанию (es-ES)</option>${voices.map(v => `<option ${v.name === st.voice ? 'selected' : ''} value="${esc(v.name)}">${esc(v.name)} (${v.lang})</option>`).join('')}</select></label>
       <label>Скорость <select id="rt">${[0.7, 0.8, 0.9, 0.95, 1, 1.1].map(r => `<option ${r === st.rate ? 'selected' : ''}>${r}</option>`).join('')}</select></label>
@@ -981,6 +991,7 @@
     $('#vo').onchange = e => set('voice', e.target.value);
     $('#rt').onchange = e => set('rate', +e.target.value);
     $('#ai').onchange = e => set('ai', e.target.value);
+    $('#fs').onchange = e => { set('font', +e.target.value); applyFont(); };
     $('#as').onchange = e => { set('sound', e.target.checked); if (!e.target.checked) try { speechSynthesis.cancel(); } catch (x) { } };
     $('#exp').onclick = () => { const b = new Blob([JSON.stringify(S)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'espanol-progress-' + today() + '.json'; a.click(); };
     $('#imp').onchange = async e => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.cards) throw 0; mergeIn({ cards: d.cards, lessons: d.lessons, sessions: d.sessions || {} }); toast('Импортировано'); } catch (x) { toast('Не тот файл'); } };

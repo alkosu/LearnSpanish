@@ -19,12 +19,16 @@ button.ghost{border-color:transparent;background:transparent}
 button:disabled{opacity:.5;cursor:default}
 input[type=text],textarea,select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px}
 input[type=text]:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:-1px}
-.wrap{max-width:720px;margin:0 auto;padding:12px 16px 96px}
+.wrap{max-width:720px;margin:0 auto;padding:12px 16px 40px}
+#view{zoom:var(--fs,1)}
 header.top{display:flex;align-items:center;gap:8px;padding:10px 16px;max-width:720px;margin:0 auto}
 header.top h1{font-size:18px;margin:0;flex:1;font-weight:600}
-nav.tabs{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
-nav.tabs button{border:0;border-radius:0;background:none;flex:1;max-width:180px;padding:10px 4px;font-size:13px;color:var(--mute)}
-nav.tabs button.on{color:var(--acc);font-weight:600}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);flex-wrap:wrap;row-gap:4px;padding-top:calc(8px + env(safe-area-inset-top));border-bottom:1px solid var(--line)}
+nav.tabs{display:flex;gap:2px;flex:0 0 auto;margin-left:auto}
+nav.tabs button{border:0;border-radius:10px;background:none;width:44px;height:40px;padding:0;display:flex;align-items:center;justify-content:center;color:var(--mute)}
+nav.tabs button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+nav.tabs button.on{color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}
+@media (max-width:420px){header.top h1{flex-basis:100%}nav.tabs{margin:0;width:100%;justify-content:space-between}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:12px 0}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .mute{color:var(--mute)}.small{font-size:13px}
@@ -57,28 +61,30 @@ input.gapin{display:inline-block;width:auto;min-width:90px;padding:2px 6px;margi
 .stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .stat div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px}
 .stat b{display:block;font-size:22px}
-.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;font-size:14px;z-index:9;max-width:90%}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;font-size:14px;z-index:9;max-width:90%}
 .speak{border:0;background:none;padding:2px 6px;font-size:18px;color:var(--acc)}
 .match{display:grid;grid-template-columns:1fr 1fr;gap:8px}.match button{text-align:left}
 .match button.sel{outline:2px solid var(--acc)}.match button.done{opacity:.4}
 .heat{display:flex;gap:3px;flex-wrap:wrap}.heat i{width:12px;height:12px;border-radius:3px;background:var(--line)}
 .lvl{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.04em}
-.sticky-actions{position:sticky;bottom:60px;background:linear-gradient(transparent,var(--bg) 30%);padding-top:16px}
+.sticky-actions{position:sticky;bottom:0;padding-bottom:calc(8px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);padding-top:16px}
 details summary{cursor:pointer}
 label{display:block;margin:8px 0}
 label.chip,label.row{display:inline-flex}
 </style>
 </head>
 <body>
-<header class="top"><h1 id="title">Español A1→B1</h1><span id="sync" class="small mute"></span></header>
+<header class="top"><h1 id="title">Español A1→B1</h1><span id="sync" class="small mute"></span>
+  <nav class="tabs" id="tabs">
+    <button data-go="home" title="Сегодня" aria-label="Сегодня"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg></button>
+    <button data-go="course" title="Курс" aria-label="Курс"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/></svg></button>
+    <button data-go="words" title="Тренажёр слов" aria-label="Тренажёр слов"><svg viewBox="0 0 24 24"><path d="M4 18 8.5 6 13 18"/><path d="M5.7 14h5.6"/><path d="M15 10h5"/><path d="M15 14h5"/><path d="M15 18h3"/></svg></button>
+    <button data-go="verbs" title="Глаголы" aria-label="Глаголы"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg></button>
+    <button data-go="stats" title="Прогресс" aria-label="Прогресс"><svg viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg></button>
+    <button data-go="settings" title="Настройки" aria-label="Настройки"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+  </nav>
+</header>
 <main class="wrap" id="view"></main>
-<nav class="tabs" id="tabs">
-  <button data-go="home">Сегодня</button>
-  <button data-go="course">Курс</button>
-  <button data-go="drill">Тренажёр</button>
-  <button data-go="stats">Прогресс</button>
-  <button data-go="settings">Настройки</button>
-</nav>
 <script src="js/config.js"></script>
 <script src="js/conj.js"></script>
 <script src="js/app.js"></script>
