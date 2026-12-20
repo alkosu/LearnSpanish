@@ -1,0 +1,766 @@
+ser | быть (сущность, характеристика)
+estar | быть, находиться (состояние, место)
+haber | иметь (вспомогательный); hay — есть, имеется
+tener | иметь
+hacer | делать
+poder | мочь
+decir | говорить, сказать
+ir | идти, ехать
+ver | видеть
+dar | давать
+saber | знать, уметь
+querer | хотеть; любить
+llegar | приходить, прибывать
+pasar | проходить; происходить; проводить (время)
+deber | быть должным
+poner | класть, ставить
+parecer | казаться
+quedar | оставаться; договариваться о встрече
+creer | верить, считать
+hablar | говорить, разговаривать
+llevar | нести, носить; уносить
+dejar | оставлять; позволять
+seguir | следовать; продолжать
+encontrar | находить
+llamar | звать; звонить
+venir | приходить, приезжать
+pensar | думать
+salir | выходить
+volver | возвращаться
+tomar | брать; пить; принимать
+conocer | знать (быть знакомым)
+vivir | жить
+sentir | чувствовать
+tratar | обращаться (с); пытаться (tratar de)
+mirar | смотреть
+contar | считать; рассказывать
+empezar | начинать
+esperar | ждать; надеяться
+buscar | искать
+existir | существовать
+entrar | входить
+trabajar | работать
+escribir | писать
+perder | терять; проигрывать
+producir | производить
+ocurrir | происходить
+entender | понимать
+pedir | просить; заказывать
+recibir | получать
+recordar | помнить, вспоминать
+terminar | заканчивать
+permitir | позволять, разрешать
+aparecer | появляться
+conseguir | добиваться, доставать
+comenzar | начинать
+servir | служить; подавать (еду)
+sacar | вынимать, доставать
+necesitar | нуждаться
+mantener | поддерживать, содержать
+resultar | оказываться
+leer | читать
+caer | падать
+cambiar | менять
+presentar | представлять
+crear | создавать
+abrir | открывать
+considerar | считать, рассматривать
+oír | слышать
+acabar | заканчивать
+convertir | превращать
+ganar | выигрывать; зарабатывать
+formar | формировать, образовывать
+traer | приносить
+partir | делить; отправляться
+morir | умирать
+aceptar | принимать, соглашаться
+realizar | осуществлять
+suponer | предполагать
+comprender | понимать
+lograr | добиваться, удаваться
+explicar | объяснять
+preguntar | спрашивать
+tocar | трогать; играть (на инструменте)
+reconocer | узнавать; признавать
+estudiar | учиться, изучать
+alcanzar | достигать, догонять
+nacer | рождаться
+dirigir | руководить, направлять
+correr | бегать
+utilizar | использовать
+pagar | платить
+ayudar | помогать
+gustar | нравиться
+jugar | играть
+escuchar | слушать
+cumplir | выполнять; исполняться (о возрасте)
+ofrecer | предлагать
+descubrir | открывать (обнаруживать)
+levantar | поднимать
+intentar | пытаться
+usar | использовать
+decidir | решать
+repetir | повторять
+olvidar | забывать
+valer | стоить
+comer | есть, обедать
+mostrar | показывать
+ocupar | занимать
+mover | двигать
+continuar | продолжать
+suceder | случаться
+fijar | закреплять, назначать
+referir | ссылаться; рассказывать
+acercar | приближать
+dedicar | посвящать
+aprender | учить, учиться
+comprar | покупать
+subir | подниматься
+evitar | избегать
+interesar | интересовать
+cerrar | закрывать
+echar | бросать, выбрасывать
+responder | отвечать
+sufrir | страдать
+importar | иметь значение; импортировать
+obtener | получать
+observar | наблюдать
+indicar | указывать
+imaginar | представлять (себе)
+soler | иметь обыкновение
+detener | останавливать, задерживать
+desarrollar | развивать
+señalar | указывать, отмечать
+elegir | выбирать
+preparar | готовить
+proponer | предлагать
+demostrar | доказывать, показывать
+significar | значить
+reunir | собирать, объединять
+faltar | не хватать
+acompañar | сопровождать
+desear | желать
+enseñar | учить, преподавать; показывать
+construir | строить
+vender | продавать
+representar | представлять (собой)
+desaparecer | исчезать
+mandar | посылать; приказывать
+matar | убивать
+permanecer | оставаться, пребывать
+dormir | спать
+andar | ходить
+dudar | сомневаться
+preferir | предпочитать
+lanzar | бросать, запускать
+recoger | собирать, забирать
+acordar | договариваться; acordarse — помнить
+establecer | устанавливать
+desarrollar | развивать
+añadir | добавлять
+tirar | бросать; тянуть
+crecer | расти
+compartir | делить(ся)
+asegurar | уверять; страховать
+celebrar | праздновать
+cubrir | покрывать
+defender | защищать
+resolver | решать (проблему)
+avanzar | продвигаться
+pertenecer | принадлежать
+sostener | держать, поддерживать
+contestar | отвечать
+afirmar | утверждать
+negar | отрицать
+lograr | добиваться
+abandonar | покидать, бросать
+desear | желать
+apoyar | поддерживать, опирать
+visitar | посещать
+viajar | путешествовать
+descansar | отдыхать
+morir | умирать
+beber | пить
+cocinar | готовить еду
+limpiar | чистить, убирать
+lavar | мыть, стирать
+vestir | одевать
+conducir | водить (машину)
+caminar | ходить пешком
+nadar | плавать
+bailar | танцевать
+cantar | петь
+dibujar | рисовать
+pintar | красить; рисовать (красками)
+enviar | отправлять
+mandar | посылать
+contener | содержать
+incluir | включать
+aumentar | увеличивать
+reducir | сокращать, уменьшать
+destruir | разрушать
+cuidar | заботиться, ухаживать
+casar | женить; casarse — жениться, выходить замуж
+divorciar | разводить; divorciarse — разводиться
+sonreír | улыбаться
+reír | смеяться
+llorar | плакать
+gritar | кричать
+temer | бояться
+odiar | ненавидеть
+amar | любить
+besar | целовать
+abrazar | обнимать
+saludar | здороваться
+despedir | провожать; увольнять
+invitar | приглашать
+preocupar | беспокоить
+molestar | мешать, беспокоить
+doler | болеть
+cansar | утомлять
+aburrir | наскучивать
+divertir | развлекать
+enfadar | сердить
+alegrar | радовать
+sorprender | удивлять
+asustar | пугать
+enamorar | влюблять
+equivocar | ошибиться (equivocarse)
+quejar | жаловаться (quejarse)
+atrever | осмеливаться (atreverse)
+arrepentir | раскаиваться (arrepentirse)
+despertar | будить
+levantar | поднимать
+acostar | укладывать спать
+duchar | принимать душ (ducharse)
+bañar | купать
+peinar | причёсывать
+afeitar | брить
+maquillar | гримировать, красить
+sentar | сажать; sentarse — садиться
+colgar | вешать
+encender | зажигать, включать
+apagar | гасить, выключать
+romper | ломать, рвать
+arreglar | чинить, приводить в порядок
+funcionar | работать (о технике)
+conectar | подключать
+cargar | грузить, заряжать
+guardar | хранить, сохранять
+borrar | стирать, удалять
+copiar | копировать
+imprimir | печатать
+firmar | подписывать
+rellenar | заполнять
+reservar | бронировать
+alquilar | снимать, сдавать в аренду
+mudar | переселять; mudarse — переезжать
+cobrar | взимать плату, получать деньги
+gastar | тратить
+ahorrar | экономить, копить
+prestar | одалживать (давать)
+deber | быть должным
+costar | стоить
+valer | стоить
+devolver | возвращать (вещь)
+cambiar | менять
+probar | пробовать; примерять
+elegir | выбирать
+llenar | наполнять
+vaciar | опустошать
+calentar | нагревать
+enfriar | охлаждать
+cortar | резать
+freír | жарить
+hervir | кипятить
+mezclar | смешивать
+servir | подавать; служить
+desayunar | завтракать
+almorzar | обедать (второй завтрак)
+cenar | ужинать
+merendar | полдничать
+fumar | курить
+respirar | дышать
+toser | кашлять
+curar | лечить
+operar | оперировать
+mejorar | улучшать
+empeorar | ухудшать
+enfermar | заболеть
+adelgazar | худеть
+engordar | толстеть
+crecer | расти
+envejecer | стареть
+nacer | рождаться
+sobrevivir | выживать
+salvar | спасать
+proteger | защищать
+atacar | нападать
+luchar | бороться
+vencer | побеждать
+ganar | выигрывать
+perder | проигрывать
+empatar | сыграть вничью
+entrenar | тренировать(ся)
+competir | соревноваться
+participar | участвовать
+organizar | организовывать
+planear | планировать
+dirigir | руководить
+controlar | контролировать
+gestionar | управлять, вести (дела)
+administrar | управлять, администрировать
+contratar | нанимать
+despedir | увольнять
+jubilar | отправлять на пенсию (jubilarse)
+dimitir | уходить в отставку
+negociar | вести переговоры
+vender | продавать
+exportar | экспортировать
+invertir | инвестировать
+fabricar | производить
+distribuir | распределять
+transportar | перевозить
+entregar | вручать, доставлять
+recoger | забирать
+cargar | грузить
+descargar | разгружать; скачивать
+conducir | водить
+aparcar | парковать
+frenar | тормозить
+acelerar | ускорять
+girar | поворачивать
+cruzar | пересекать
+atravesar | пересекать, проходить насквозь
+recorrer | проезжать, обходить
+dirigirse | направляться
+alejar | удалять
+acercar | приближать
+bajar | спускаться; опускать
+subir | подниматься
+caer | падать
+saltar | прыгать
+empujar | толкать
+coger | брать, хватать; садиться (на транспорт)
+agarrar | хватать
+soltar | отпускать
+tocar | трогать
+sujetar | держать, удерживать
+colocar | размещать
+quitar | убирать, снимать
+meter | класть внутрь, совать
+sacar | вынимать
+esconder | прятать
+buscar | искать
+hallar | находить
+perder | терять
+encontrar | находить
+notar | замечать
+fijarse | обращать внимание
+advertir | предупреждать; замечать
+avisar | предупреждать, сообщать
+informar | информировать
+comunicar | сообщать
+anunciar | объявлять
+publicar | публиковать
+expresar | выражать
+describir | описывать
+comentar | комментировать
+discutir | обсуждать; спорить
+opinar | считать, высказывать мнение
+sugerir | предлагать, советовать
+recomendar | рекомендовать
+aconsejar | советовать
+convencer | убеждать
+insistir | настаивать
+exigir | требовать
+prohibir | запрещать
+obligar | обязывать
+impedir | препятствовать
+obedecer | слушаться
+respetar | уважать; соблюдать
+cumplir | выполнять
+prometer | обещать
+jurar | клясться
+mentir | лгать
+engañar | обманывать
+confiar | доверять
+sospechar | подозревать
+acusar | обвинять
+denunciar | заявлять (в полицию)
+robar | красть
+castigar | наказывать
+perdonar | прощать
+agradecer | благодарить
+felicitar | поздравлять
+regalar | дарить
+compartir | делиться
+pertenecer | принадлежать
+depender | зависеть
+corresponder | соответствовать
+convenir | подходить, быть выгодным
+bastar | быть достаточным
+sobrar | быть лишним, оставаться
+faltar | не хватать
+caber | вмещаться
+medir | измерять
+pesar | весить; взвешивать
+contar | считать
+calcular | вычислять
+sumar | складывать
+restar | вычитать
+multiplicar | умножать
+dividir | делить
+comparar | сравнивать
+distinguir | различать
+diferenciar | различать
+clasificar | классифицировать
+ordenar | упорядочивать; приказывать
+analizar | анализировать
+investigar | исследовать
+comprobar | проверять
+revisar | проверять, пересматривать
+corregir | исправлять
+aprobar | одобрять; сдавать (экзамен)
+suspender | проваливать (экзамен); приостанавливать
+examinar | экзаменовать; осматривать
+estudiar | учиться
+memorizar | запоминать
+practicar | практиковать
+repasar | повторять (материал)
+traducir | переводить
+pronunciar | произносить
+deletrear | произносить по буквам
+conjugar | спрягать
+significar | значить
+definir | определять
+resumir | резюмировать
+concluir | заключать, завершать
+terminar | заканчивать
+finalizar | завершать
+iniciar | начинать
+comenzar | начинать
+continuar | продолжать
+interrumpir | прерывать
+parar | останавливать(ся)
+detener | останавливать
+retrasar | задерживать
+adelantar | обгонять; переносить вперёд
+tardar | задерживаться, занимать время
+durar | длиться
+pasear | гулять
+correr | бегать
+volar | летать
+navegar | плавать (на судне); сидеть в интернете
+bucear | нырять
+esquiar | кататься на лыжах
+patinar | кататься на коньках
+pescar | ловить рыбу
+cazar | охотиться
+cultivar | выращивать
+plantar | сажать (растения)
+regar | поливать
+sembrar | сеять
+recolectar | собирать урожай
+llover | идти (о дожде)
+nevar | идти (о снеге)
+brillar | сиять
+soplar | дуть
+quemar | жечь
+apagar | тушить
+contaminar | загрязнять
+reciclar | перерабатывать
+reutilizar | использовать повторно
+consumir | потреблять
+producir | производить
+generar | генерировать, вызывать
+provocar | вызывать, провоцировать
+causar | причинять, вызывать
+evitar | избегать
+prevenir | предотвращать
+solucionar | решать
+resolver | решать
+superar | преодолевать
+afectar | влиять, затрагивать
+influir | влиять
+cambiar | менять
+transformar | преобразовывать
+adaptar | приспосабливать
+acostumbrar | приучать; acostumbrarse — привыкать
+aprovechar | пользоваться (возможностью)
+disfrutar | наслаждаться
+sentir | чувствовать
+padecer | страдать (болезнью)
+soportar | выносить
+aguantar | терпеть
+tolerar | терпеть, допускать
+aceptar | принимать
+rechazar | отвергать
+negar | отрицать
+admitir | допускать, признавать
+reconocer | признавать
+confesar | признаваться
+revelar | раскрывать
+ocultar | скрывать
+mostrar | показывать
+enseñar | показывать; учить
+exponer | выставлять; излагать
+demostrar | доказывать
+probar | доказывать; пробовать
+comprobar | проверять
+confirmar | подтверждать
+asegurar | гарантировать
+garantizar | гарантировать
+cancelar | отменять
+anular | аннулировать
+renovar | обновлять, продлевать
+sustituir | заменять
+añadir | добавлять
+quitar | убирать
+eliminar | устранять
+incluir | включать
+excluir | исключать
+unir | соединять
+separar | разделять
+juntar | соединять, собирать
+reunir | собирать
+repartir | распределять, раздавать
+dividir | делить
+ocupar | занимать
+llenar | заполнять
+rodear | окружать
+cubrir | покрывать
+envolver | заворачивать
+abrir | открывать
+cerrar | закрывать
+pulsar | нажимать
+apretar | сжимать, нажимать
+tirar | тянуть; бросать
+arrastrar | тащить
+colgar | вешать
+doblar | сгибать; складывать; поворачивать
+estirar | растягивать
+girar | вращать
+mover | двигать
+temblar | дрожать
+vibrar | вибрировать
+sonar | звучать, звенеть
+callar | молчать
+escuchar | слушать
+oír | слышать
+oler | пахнуть, нюхать
+probar | пробовать
+mirar | смотреть
+observar | наблюдать
+vigilar | охранять, следить
+cuidar | ухаживать
+atender | обслуживать; уделять внимание
+servir | обслуживать
+ayudar | помогать
+colaborar | сотрудничать
+cooperar | сотрудничать
+apoyar | поддерживать
+animar | подбадривать
+dudar | сомневаться
+decidir | решать
+elegir | выбирать
+escoger | выбирать
+preferir | предпочитать
+desear | желать
+soñar | мечтать; видеть сны
+imaginar | воображать
+inventar | изобретать
+crear | создавать
+diseñar | проектировать
+construir | строить
+fundar | основывать
+establecer | устанавливать
+instalar | устанавливать
+montar | собирать (механизм); кататься (верхом, на велосипеде)
+desmontar | разбирать
+reparar | ремонтировать
+pintar | красить
+decorar | украшать
+adornar | украшать
+mejorar | улучшать
+aumentar | увеличивать
+disminuir | уменьшать
+bajar | снижать
+subir | повышать
+alcanzar | достигать
+lograr | достигать
+fracasar | терпеть неудачу
+fallar | подводить, не срабатывать
+equivocarse | ошибаться
+acertar | угадывать, попадать
+adivinar | угадывать
+suponer | предполагать
+sospechar | подозревать
+temer | опасаться
+arriesgar | рисковать
+atreverse | осмеливаться
+intentar | пытаться
+tratar | пытаться; обращаться
+esforzarse | стараться
+dedicarse | заниматься (профессией)
+trabajar | работать
+descansar | отдыхать
+dormir | спать
+soñar | видеть сны
+despertar | просыпаться
+madrugar | рано вставать
+trasnochar | поздно ложиться
+celebrar | праздновать
+brindar | поднимать тост
+casarse | жениться
+nacer | рождаться
+crecer | расти
+educar | воспитывать
+criar | выращивать, воспитывать
+alimentar | кормить
+adoptar | усыновлять; принимать
+heredar | наследовать
+conservar | сохранять
+proteger | защищать
+amenazar | угрожать
+asustar | пугать
+huir | убегать
+escapar | убегать
+esconder | прятать
+rescatar | спасать
+salvar | спасать
+herir | ранить
+golpear | ударять
+pegar | клеить; бить
+chocar | сталкиваться
+romper | ломать
+destruir | разрушать
+quemar | сжигать
+hundir | топить
+flotar | плавать на поверхности
+llegar | прибывать
+marcharse | уходить, уезжать
+irse | уходить
+alojarse | останавливаться (в отеле)
+instalarse | обосноваться
+residir | проживать
+habitar | населять, жить
+emigrar | эмигрировать
+regresar | возвращаться
+acompañar | сопровождать
+seguir | следовать
+guiar | вести, направлять
+orientar | ориентировать
+perderse | заблудиться
+explicar | объяснять
+aclarar | прояснять
+contestar | отвечать
+preguntar | спрашивать
+consultar | консультироваться
+solicitar | запрашивать, подавать заявку
+pedir | просить
+rogar | умолять, просить
+ofrecer | предлагать
+proponer | предлагать
+invitar | приглашать
+visitar | навещать
+recibir | принимать (гостей), получать
+saludar | приветствовать
+presentar | представлять
+conocer | знакомиться
+tratar | общаться
+relacionar | связывать
+comunicarse | общаться
+charlar | болтать
+conversar | беседовать
+contar | рассказывать
+narrar | повествовать
+escribir | писать
+leer | читать
+redactar | составлять (текст)
+editar | редактировать; издавать
+grabar | записывать (звук, видео)
+filmar | снимать на видео
+fotografiar | фотографировать
+retratar | изображать, портретировать
+dibujar | рисовать
+esculpir | ваять
+componer | сочинять
+interpretar | исполнять; толковать
+actuar | действовать; играть (роль)
+representar | представлять
+ensayar | репетировать
+aplaudir | аплодировать
+criticar | критиковать
+valorar | оценивать
+juzgar | судить
+condenar | осуждать
+absolver | оправдывать
+declarar | заявлять, давать показания
+testificar | давать показания
+votar | голосовать
+gobernar | управлять (страной)
+elegir | избирать
+legislar | издавать законы
+cooperar | сотрудничать
+manifestar | демонстрировать; выражать
+protestar | протестовать
+reclamar | требовать, предъявлять претензию
+quejarse | жаловаться
+exigir | требовать
+merecer | заслуживать
+ganar | зарабатывать
+cobrar | получать (деньги)
+pagar | платить
+deber | быть должным
+prestar | одалживать
+pedir prestado | брать взаймы
+financiar | финансировать
+invertir | вкладывать
+ahorrar | копить
+gastar | тратить
+derrochar | транжирить
+comprar | покупать
+adquirir | приобретать
+encargar | заказывать, поручать
+devolver | возвращать
+cambiar | обменивать
+regatear | торговаться
+rebajar | снижать цену
+subir | повышать
+costar | стоить
+valer | стоить
+pesar | весить
+envasar | упаковывать (в тару)
+empaquetar | упаковывать
+enviar | отправлять
+recibir | получать
+llamar | звонить
+colgar | вешать трубку
+marcar | набирать (номер); отмечать
+conectarse | подключаться
+descargar | скачивать
+subir | загружать (в интернет)
+compartir | делиться
+borrar | удалять
+guardar | сохранять
+archivar | архивировать
+buscar | искать
+navegar | сидеть в интернете
+chatear | переписываться в чате
+teclear | печатать на клавиатуре
+pinchar | кликать; прокалывать
+hacer clic | кликать
+seleccionar | выбирать
+arrastrar | перетаскивать
+abrir | открывать
+cerrar | закрывать
+apagar | выключать
+encender | включать
+reiniciar | перезагружать
+actualizar | обновлять
+instalar | устанавливать
+desinstalar | удалять (программу)
+configurar | настраивать
+programar | программировать
+calcular | вычислять

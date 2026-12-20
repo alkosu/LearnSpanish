@@ -131,13 +131,15 @@
     }
     return out;
   }
-  function wordItems(V, w, mode) {
+  const exsOf = w => w.exs && w.exs.length ? w.exs : (w.ex ? [w.ex] : []);
+  function wordItems(V, w, mode, force) {
     const key = wordKey(w), cid = 'w:' + V.id + ':' + key;
     const c = card(cid);
     const reps = c ? c.reps : 0;
     const pool = V.words.filter(x => x !== w);
     const art = /^(el|la|los|las)\s/i.test(w.es) && !w.es.includes(',') && !w.es.includes('/') ? w.es.split(' ')[0].toLowerCase() : null;
-    const clozeKey = w.ex ? [key].concat(w.alt || []).find(k => k && new RegExp('(^|[^a-záéíóúñü])' + escRe(k) + '([^a-záéíóúñü]|$)', 'i').test(w.ex)) : null;
+    let clozeKey = null, clozeEx = null;
+    for (const ex of shuffle(exsOf(w))) { const k0 = [key].concat(w.alt || []).find(k => k && new RegExp('(^|[^a-záéíóúñü])' + escRe(k) + '([^a-záéíóúñü]|$)', 'i').test(ex)); if (k0) { clozeKey = k0; clozeEx = ex; break; } }
     const cloze = !!clozeKey;
     let kinds;
     if (mode === 'test') kinds = ['wchoice', 'wrev', 'wtype', 'waudio'].concat(cloze ? ['wcloze'] : []);
@@ -146,8 +148,9 @@
     else if (reps < 3) kinds = ['wrev', 'waudio'].concat(cloze ? ['wcloze'] : []).concat(art ? ['wart'] : []);
     else kinds = ['wtype', 'wtype', 'waudio'].concat(cloze ? ['wcloze'] : []).concat(art ? ['wart'] : []);
     if (!S.settings.sound) kinds = kinds.filter(x => x !== 'waudio'); if (!kinds.length) kinds = ['wrev'];
-    const k = pick(kinds);
-    return { t: k, cid, unit: V.id, w, art, key, clozeKey, distract: shuffle(pool).slice(0, 3) };
+    let k = pick(kinds);
+    if (force && (force !== 'wcloze' || cloze) && (force !== 'wart' || art)) k = force;
+    return { t: k, cid, unit: V.id, w, art, key, clozeKey, clozeEx, distract: shuffle(pool).slice(0, 3) };
   }
   const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -329,7 +332,7 @@
   // vocabulary
   R.wintro = (it, done) => {
     const w = it.w;
-    const box = el(`<div style="text-align:center;padding:12px 0"><div class="small mute">Новое слово</div><div class="big" style="font-size:30px;margin:8px 0">${esc(w.es)} ${spk(w.es)}</div><div style="font-size:20px">${esc(w.ru)}</div>${w.ex ? `<div class="mute" style="margin-top:14px">${esc(w.ex)} ${spk(w.ex)}</div>` : ''}${w.exRu ? `<div class="small mute">${esc(w.exRu)}</div>` : ''}</div>`);
+    const box = el(`<div style="text-align:center;padding:12px 0"><div class="small mute">Новое слово</div><div class="big" style="font-size:30px;margin:8px 0">${esc(w.es)} ${spk(w.es)}</div><div style="font-size:20px">${esc(w.ru)}</div>${exsOf(w).slice(0, 3).map(x => `<div class="mute tapwords" style="margin-top:10px">${esc(x)} ${spk(x)}</div>`).join('')}</div>`);
     setTimeout(() => speak(w.es), 150);
     box.submit = () => { done('intro'); return true; }; box.isIntro = true; return box;
   };
@@ -369,8 +372,9 @@
   };
   R.wcloze = (it, done) => {
     const w = it.w, re = new RegExp(escRe(it.clozeKey || it.key), 'i');
-    const m = w.ex.match(re);
-    const sub = { t: 'input', q: w.ex.replace(re, '___') + (w.exRu ? `\n*(${w.exRu})*` : ''), a: [m ? m[0] : it.key], hint: w.ru };
+    const ex = it.clozeEx || exsOf(w)[0] || '';
+    const m = ex.match(re);
+    const sub = { t: 'input', q: ex.replace(re, '___'), a: [m ? m[0] : it.key], hint: w.ru };
     return R.input(sub, done);
   };
   R.wart = (it, done) => {
@@ -432,11 +436,12 @@
     $('#snd').onclick = () => { S.settings.sound = !S.settings.sound; save(); $('#snd').textContent = S.settings.sound ? '🔊' : '🔇'; if (!S.settings.sound) try { speechSynthesis.cancel(); } catch (e) { } toast(S.settings.sound ? 'Озвучка включена' : 'Озвучка выключена', 1200); };
     $('#quit').onclick = () => { if (confirm('Закончить занятие? Результаты сохранятся.')) finish(true); };
     const c = el('<div class="card"></div>'); view.appendChild(c);
+    if (/^w(choice|rev|type|audio|cloze|art)$/.test(it.t)) c.dataset.noru = '1';
     const actions = el('<div class="row sticky-actions" style="justify-content:flex-end"></div>');
     const next = el('<button class="pri" id="next">Проверить</button>');
     let answered = false;
     const onDone = res => {
-      answered = true;
+      answered = true; delete c.dataset.noru;
       if (res !== 'intro') record(it, res);
       next.textContent = 'Дальше'; next.disabled = false; next.focus();
     };
@@ -681,7 +686,7 @@
     const u = UNITS[id]; const D = await unitData(id); const ls = lessonState(id);
     let body = '';
     if (u.kind === 'grammar') body = `<div class="theory">${theoryHtml(D)}</div>`;
-    else body = `<div>${D.words.map(w => { const c = card('w:' + id + ':' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}<div class="small mute">${esc(w.ru)}${w.ex ? ' · <i>' + esc(w.ex) + '</i>' : ''}</div></div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}</div>`; }).join('')}</div>`;
+    else body = `<div>${D.words.map(w => { const c = card('w:' + id + ':' + wordKey(w)); return `<div class="unit" style="cursor:default"><div class="t"><b>${esc(w.es)}</b> ${spk(w.es)}<div class="small mute">${esc(w.ru)}</div>${exsOf(w).map(x => `<div class="small tapwords" style="margin-top:2px"><i>${esc(x)}</i></div>`).join('')}</div>${c ? `<span class="pill ${c.reps >= 3 ? 'ok' : 'grey'}">${c.reps >= 3 ? 'знаю' : 'учу'}</span>` : ''}</div>`; }).join('')}</div>`;
     view.innerHTML = `<div class="card"><span class="lvl">${u.level} · ${u.kind === 'grammar' ? 'грамматика' : 'лексика'}</span><h2 style="margin:4px 0 0">${esc(u.title)}</h2><div class="mute">${esc(u.titleRu || '')}</div>
       <div class="row" style="margin-top:12px">
         <button class="pri" id="learn">${currentUnit(u.kind) === u ? 'Это текущий урок' : 'Учить этот урок'}</button>
@@ -705,6 +710,47 @@
     for (const x of pool) { const id = x.verb + ':' + x.tense + ':' + x.person; if (seen.has(id)) continue; seen.add(id); out.push(Object.assign(x, { cid: 'mv:' + id, noSrs: 0, noGrade: 1 })); if (out.length >= n) break; }
     return out;
   }
+  // ---------- тренажёр слов ----------
+  function wordTrainerHtml() {
+    const wt = JSON.parse(localStorage.getItem('espB1.wt') || '{"src":"studied","mode":"mix","n":20}');
+    const vocab = COURSE.units.filter(u => u.kind === 'vocab');
+    const srcOpts = [['studied', 'Слова, которые я учу'], ['my', 'Мои слова (' + (S.myWords || []).length + ')'], ['A1', 'Уровень A1'], ['A2', 'Уровень A2'], ['B1', 'Уровень B1'], ['all', 'Все слова курса']].concat(vocab.map(u => ['u:' + u.id, u.level + ' · ' + u.title]));
+    const modes = [['mix', 'Смешанный'], ['wchoice', 'Испанский → русский'], ['wrev', 'Русский → испанский'], ['wtype', 'Написание'], ['wcloze', 'Примеры: слово в предложении']].concat(S.settings.sound ? [['waudio', 'На слух']] : []);
+    return `<div class="card"><h2 style="margin-top:0">Тренажёр слов</h2>
+      <label>Слова <select id="wtsrc">${srcOpts.map(([v, l]) => `<option value="${esc(v)}" ${wt.src === v ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
+      <label>Режим <select id="wtmode">${modes.map(([v, l]) => `<option value="${v}" ${wt.mode === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label>Вопросов <select id="wtn" style="width:auto">${[10, 20, 40].map(n => `<option ${n === wt.n ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+      <div class="row" style="margin-top:10px"><button class="pri" id="wtgo">Начать</button></div>
+      <div id="wterr" class="small" style="color:var(--bad);min-height:18px"></div>
+      <div class="small mute">Тренировка не сдвигает расписание повторений — это дополнительная практика.</div></div>`;
+  }
+  function bindWordTrainer() {
+    const save2 = () => localStorage.setItem('espB1.wt', JSON.stringify({ src: $('#wtsrc').value, mode: $('#wtmode').value, n: +$('#wtn').value }));
+    ['#wtsrc', '#wtmode', '#wtn'].forEach(q => $(q).onchange = () => { save2(); $('#wterr').textContent = ''; });
+    $('#wtgo').onclick = async () => {
+      save2();
+      const src = $('#wtsrc').value, mode = $('#wtmode').value, n = +$('#wtn').value;
+      $('#wterr').style.color = 'var(--mute)'; $('#wterr').textContent = 'Подбираю слова…';
+      let units = [];
+      if (src === 'my') units = ['my'];
+      else if (src.startsWith('u:')) units = [src.slice(2)];
+      else if (['A1', 'A2', 'B1'].includes(src)) units = COURSE.units.filter(u => u.kind === 'vocab' && u.level === src).map(u => u.id);
+      else units = COURSE.units.filter(u => u.kind === 'vocab').map(u => u.id).concat(['my']);
+      const pairs = [];
+      for (const id of units) {
+        const D = await unitData(id);
+        for (const w of D.words) {
+          if (src === 'studied' && !card('w:' + id + ':' + wordKey(w))) continue;
+          pairs.push([D, w]);
+        }
+      }
+      let items = shuffle(pairs).map(([D, w]) => wordItems(D, w, 'test', mode === 'mix' ? null : mode)).filter(it => mode === 'mix' || it.t === mode);
+      items = items.slice(0, n);
+      $('#wterr').style.color = 'var(--bad)';
+      if (!items.length) { $('#wterr').textContent = src === 'studied' ? 'Пока нет изучаемых слов — выберите тему или уровень.' : mode === 'wcloze' ? 'Для этих слов нет примеров.' : 'Нет слов для тренировки.'; return; }
+      runQueue(items.map(it => Object.assign(it, { noGrade: 1 })), { practice: 1 });
+    };
+  }
   screens.drill = async () => {
     const T = ['pres', 'indef', 'imperf', 'perf', 'fut', 'cond', 'subj', 'imp', 'impneg', 'plus', 'ger', 'part'];
     const sets = COURSE.verbSets || {};
@@ -717,7 +763,7 @@
       const learned = pool.filter(x => { const c = card('vb:' + x.v); return c && c.reps >= 3; }).length;
       const started = pool.filter(x => card('vb:' + x.v)).length;
       const PRESETS = { base: ['pres', 'indef', 'perf'], main: ['pres', 'indef', 'imperf', 'perf', 'fut', 'imp'], all: T.slice() };
-      view.innerHTML = `<div class="card"><h2 style="margin-top:0">Частотные глаголы</h2>
+      view.innerHTML = wordTrainerHtml() + `<div class="card"><h2 style="margin-top:0">Частотные глаголы</h2>
         <div class="small mute">${VERBS.length} самых употребительных глаголов испанского с переводом. Выберите объём — новые глаголы будут добавляться в ежедневное занятие по порядку частотности, изученные повторяются по интервальной системе.</div>
         <label>Учить <select id="vpool" style="width:auto">${[[0, 'выкл'], [100, 'топ-100'], [300, 'топ-300'], [500, 'топ-500'], [9999, 'все ' + VERBS.length]].map(([n, l]) => `<option value="${n}" ${n === PN ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         ${pool.length ? `<div class="small mute">Начато: ${started} · выучено: ${learned} из ${pool.length}</div><div class="bar" style="margin:6px 0 4px"><i style="width:${Math.round(100 * learned / pool.length)}%"></i></div>` : ''}
@@ -738,6 +784,7 @@
         <div class="row" style="margin-top:12px"><button class="pri" id="go">Тренировка: 20 вопросов</button></div>
         <div id="err" class="small" style="color:var(--bad);min-height:18px"></div></div>
         <div class="card"><div class="mute small">Таблица спряжения</div><div class="row"><input type="text" id="cv" placeholder="глагол, напр. volver" autocapitalize="off" style="flex:1"><select id="ct" style="width:auto">${T.map(t => `<option value="${t}">${Conj.TENSES[t]}</option>`).join('')}</select></div><div id="ctab"></div></div>`;
+      bindWordTrainer();
       $('#vpool').onchange = e => { st.verbPool = +e.target.value; touch(); render(); };
       $('#vnew').onchange = e => { st.verbsNew = +e.target.value; touch(); };
       view.querySelectorAll('[data-pre]').forEach(b => b.onclick = () => { st.myTenses = PRESETS[b.dataset.pre].slice(); touch(); render(); });
@@ -973,5 +1020,5 @@
     document.addEventListener('visibilitychange', () => { if (document.hidden) syncSoon(); });
     if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
   })();
-  window.__app = { S: () => S, conj: Conj, buildSession, unitData, check, esc, md, el, toast, speak, spk, go, save, course: () => COURSE, hooks: HOOKS, addMyWord };
+  window.__app = { S: () => S, conj: Conj, buildSession, unitData, check, esc, md, el, toast, speak, spk, go, save, course: () => COURSE, hooks: HOOKS, addMyWord, verbs: () => VERBS, google: { on: () => G.on(), linked: () => !!localStorage.getItem('espB1.gauth'), getToken, gapi }, cfg: CFG };
 })();

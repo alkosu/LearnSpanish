@@ -61,6 +61,9 @@
       }
     }
     if (!map.size) throw new Error('В файлах не найдено словарных статей');
+    return saveMap(map, n, { files: files.map(f => f.name), source: 'files' }, onProgress);
+  }
+  async function saveMap(map, n, extra, onProgress) {
     onProgress && onProgress('Сохранение в браузере…');
     await tx(STORE, 'readwrite', s => s.clear());
     const entries = [...map.entries()];
@@ -69,7 +72,8 @@
       await tx(STORE, 'readwrite', s => { chunk.forEach(([k, v]) => s.put(v, k)); });
       onProgress && onProgress(`Сохранение: ${Math.round(100 * i / entries.length)}%`);
     }
-    await tx('meta', 'readwrite', s => s.put({ words: map.size, entries: n, date: new Date().toISOString(), files: files.map(f => f.name) }, 'info'));
+    await tx('meta', 'readwrite', s => s.put(Object.assign({ words: map.size, entries: n, date: new Date().toISOString(), files: [] }, extra), 'info'));
+    IRR = null;
     return { words: map.size, entries: n };
   }
 
@@ -148,43 +152,56 @@
     if (VOC) return VOC; VOC = new Map();
     const units = (A.course() || { units: [] }).units.filter(u => u.kind === 'vocab');
     await Promise.all(units.map(async u => {
-      try { const d = await A.unitData(u.id); d.words.forEach(w => { const keys = [w.es].concat(w.alt || []).map(k => norm(k.replace(/^(el|la|los|las)\s+/i, ''))); keys.forEach(k => { if (!VOC.has(k)) VOC.set(k, { w, unit: u }); }); }); } catch (e) { }
+      try { const d = await A.unitData(u.id); d.words.forEach(w => { const keys = [w.es].concat(w.alt || []).map(k => norm(k.replace(/^(el|la|los|las)\s+/i, ''))); keys.forEach(k => { if (!VOC.has(k)) VOC.set(k, { ru: w.ru, es: w.es, src: u.title, exs: w.exs || (w.ex ? [w.ex] : []) }); }); }); } catch (e) { }
     }));
-    (A.S().myWords || []).forEach(w => VOC.set(norm(w.es.replace(/^(el|la|los|las)\s+/i, '')), { w, unit: { title: 'Мои слова' } }));
+    (A.verbs() || []).forEach(x => { const k = norm(x.v.replace(/se$/, '')); if (!VOC.has(k)) VOC.set(k, { ru: x.ru, es: x.v, src: 'частотные глаголы' }); });
+    (A.S().myWords || []).forEach(w => VOC.set(norm(w.es.replace(/^(el|la|los|las)\s+/i, '')), { ru: w.ru, es: w.es, src: 'Мои слова', exs: w.ex ? [w.ex] : [] }));
     return VOC;
+  }
+  async function findRu(w0, res) {
+    const voc = await vocIndex();
+    const keys = [w0].concat((res && res.found || []).map(f => f.key)).concat(candidates(w0).slice(0, 40));
+    for (const k of keys) { const v = voc.get(k); if (v) return v; }
+    for (const f of (res && res.found) || []) { const e = f.entries.find(x => x.ru); if (e) return { ru: e.ru, es: f.key, src: 'словарь' }; }
+    return null;
   }
 
   // ---------- rendering ----------
   function fmtDef(d) {
-    // split numbered senses "1. … 2. …"
     const parts = d.split(/\s{1,2}(?=\d{1,2}\.\s)/);
     return parts.map(p => `<div style="margin:3px 0">${esc(p.trim())}</div>`).join('');
   }
+  const shortDef = d => { const parts = d.split(/\s{1,2}(?=\d{1,2}\.\s)/).map(x => x.trim()).filter(Boolean); let out = parts.slice(0, 2).join(' '); return out.length > 260 ? out.slice(0, 260) + '…' : out; };
   async function renderLookup(box, word) {
     const has = await info();
     box.innerHTML = '<div class="small mute">Поиск…</div>';
-    const voc = await vocIndex();
     const res = has ? await lookup(word) : { word: norm(word), found: [] };
     const w0 = res.word;
-    const keysForRu = [w0].concat(res.found.map(f => f.key)).concat(candidates(w0).slice(0, 12));
-    const ru = keysForRu.map(k => voc.get(k)).find(Boolean);
-    const head = res.found[0] ? res.found[0].key : w0;
-    let html = `<div class="row" style="justify-content:space-between;align-items:flex-start"><div><div class="big">${esc(head)} ${A.spk(head)}</div>${head !== w0 ? `<div class="small mute">форма: ${esc(w0)}</div>` : ''}</div></div>`;
-    if (ru) html += `<div class="fb ok" style="color:var(--ink)"><b>${esc(ru.w.ru)}</b> <span class="small mute">· ${esc(ru.w.es)} · ${esc(ru.unit.title)}</span>${ru.w.ex ? `<div class="small mute">${esc(ru.w.ex)}</div>` : ''}</div>`;
-    else html += `<div class="small mute" style="margin:6px 0">Русского перевода в материалах курса нет.</div>`;
-    if (!has) html += `<div class="fb warn" style="color:var(--ink)">Словарь RAE не загружен. Загрузите файлы в «Настройки → Словарь RAE».</div>`;
-    else if (!res.found.length) html += `<div class="small mute">В словаре RAE не найдено.</div>`;
-    res.found.forEach(f => f.entries.slice(0, 4).forEach(e => { html += `<div style="border-top:1px solid var(--line);padding:8px 0;font-size:15px"><b>${esc(e.h)}</b><div>${fmtDef(e.d.length > 1500 ? e.d.slice(0, 1500) + '…' : e.d)}</div></div>`; }));
+    const ru = await findRu(w0, res);
+    const head = res.found[0] ? res.found[0].key : (ru ? norm(ru.es.replace(/^(el|la|los|las)\s+/i, '')) : w0);
+    const ruHtml = ru ? `<div class="fb ok" style="color:var(--ink)"><b>${esc(ru.ru)}</b> <span class="small mute">· ${esc(ru.es)} · ${esc(ru.src)}</span>${(ru.exs || []).slice(0, 3).map(x => `<div class="small mute">${esc(x)}</div>`).join('')}</div>` : `<div class="small mute" style="margin:6px 0">Русского перевода в материалах курса нет — нажмите «Перевести».</div>`;
+    let html = `<div><div class="big">${esc(head)} ${A.spk(head)}</div>${head !== w0 ? `<div class="small mute">форма: ${esc(w0)}</div>` : ''}</div>`;
+    const raeFound = res.found.length > 0;
+    if (raeFound) {
+      // сначала толкование RAE, перевод — по нажатию
+      html += `<button class="chip" id="showru" style="margin:8px 0">Показать перевод</button><div id="ruwrap" style="display:none">${ruHtml}</div>`;
+      res.found.forEach(f => f.entries.slice(0, 4).forEach(e => { html += `<div style="border-top:1px solid var(--line);padding:8px 0;font-size:15px"><b>${esc(e.h)}</b><div>${fmtDef(e.d.length > 1500 ? e.d.slice(0, 1500) + '…' : e.d)}</div></div>`; }));
+    } else {
+      html += ruHtml;
+      if (!has) html += `<div class="small mute">Толковый словарь RAE не загружен (Настройки → Словарь RAE).</div>`;
+      else html += `<div class="small mute">В словаре RAE не найдено.</div>`;
+    }
     html += `<div class="row" style="margin-top:8px"><a class="chip" style="border:1px solid var(--line);text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://translate.google.com/?sl=es&tl=ru&text=${encodeURIComponent(head)}&op=translate">Перевести ↗</a><button class="chip" id="addmy">+ В мои слова</button></div>
-      <div id="addform" style="display:none;margin-top:8px"><input type="text" id="myes" value="${esc(ru ? ru.w.es : head)}" placeholder="слово (с артиклем)"><input type="text" id="myru" style="margin-top:6px" value="${esc(ru ? ru.w.ru : '')}" placeholder="перевод на русский"><input type="text" id="myex" style="margin-top:6px" value="${esc(ru && ru.w.ex ? ru.w.ex : '')}" placeholder="пример (необязательно)"><div class="small" id="myerr" style="color:var(--bad);min-height:18px"></div><button class="pri" id="mysave">Сохранить</button></div>`;
+      <div id="addform" style="display:none;margin-top:8px"><input type="text" id="myes" value="${esc(ru ? ru.es : head)}" placeholder="слово (с артиклем)"><input type="text" id="myru" style="margin-top:6px" value="${esc(ru ? ru.ru : '')}" placeholder="перевод на русский"><input type="text" id="myex" style="margin-top:6px" value="${esc(ru && ru.exs && ru.exs[0] ? ru.exs[0] : '')}" placeholder="пример (необязательно)"><div class="small" id="myerr" style="color:var(--bad);min-height:18px"></div><button class="pri" id="mysave">Сохранить</button></div>`;
     box.innerHTML = html;
+    const sr = box.querySelector('#showru'); if (sr) sr.onclick = () => { box.querySelector('#ruwrap').style.display = ''; sr.remove(); };
     box.querySelector('#addmy').onclick = () => { box.querySelector('#addform').style.display = ''; box.querySelector('#myru').focus(); };
     box.querySelector('#myru').oninput = () => box.querySelector('#myerr').textContent = '';
     box.querySelector('#mysave').onclick = () => {
       const es = box.querySelector('#myes').value.trim(), r = box.querySelector('#myru').value.trim(), ex = box.querySelector('#myex').value.trim();
       if (!es || !r) { box.querySelector('#myerr').textContent = 'Заполните слово и перевод'; return; }
       A.addMyWord({ es, ru: r, ex });
-      VOC && VOC.set(norm(es.replace(/^(el|la|los|las)\s+/i, '')), { w: { es, ru: r, ex }, unit: { title: 'Мои слова' } });
+      VOC && VOC.set(norm(es.replace(/^(el|la|los|las)\s+/i, '')), { ru: r, es, src: 'Мои слова', exs: ex ? [ex] : [] });
       toast('Добавлено в «Мои слова»'); box.querySelector('#addform').style.display = 'none';
     };
   }
@@ -192,16 +209,91 @@
   // ---------- bottom sheet ----------
   let sheet = null;
   function openSheet(word) {
-    closeSheet();
+    closeSheet(); closePop();
     sheet = el(`<div style="position:fixed;left:0;right:0;bottom:0;max-height:70vh;overflow:auto;background:var(--card);border-top:1px solid var(--line);border-radius:16px 16px 0 0;padding:14px 16px 24px;z-index:20;box-shadow:0 -8px 30px rgba(0,0,0,.15)"><div style="max-width:720px;margin:0 auto"><div class="row" style="justify-content:space-between"><span class="lvl">Словарь</span><button class="ghost" id="dclose" aria-label="Закрыть">✕</button></div><div id="dbox"></div></div></div>`);
     document.body.appendChild(sheet);
     sheet.querySelector('#dclose').onclick = closeSheet;
     renderLookup(sheet.querySelector('#dbox'), word);
   }
   function closeSheet() { if (sheet) sheet.remove(); sheet = null; }
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeSheet(); closePop(); } });
 
-  // selection -> floating button
+  // ---------- тап по слову: сначала RAE, при удержании — русский ----------
+  const TAP_SEL = '.q, .tapwords, .theory p, .theory li, .theory .ex, .theory td, .fb .exp';
+  const st = document.createElement('style');
+  st.textContent = `${TAP_SEL.split(', ').map(x => '#view ' + x).join(', ')}{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;cursor:pointer}
+    .wpop{position:fixed;z-index:25;max-width:min(360px,92vw);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.18);font-size:15px;line-height:1.45}
+    .wpop .h{font-weight:600}.wpop .m{color:var(--mute);font-size:12px;margin-top:6px}.wtap{background:var(--acc2);border-radius:4px}`;
+  document.head.appendChild(st);
+  let pop = null, holdT = null, mark = null;
+  function closePop() { if (pop) pop.remove(); pop = null; if (mark) { try { const p = mark.parentNode; p.replaceChild(document.createTextNode(mark.textContent), mark); p.normalize(); } catch (e) { } mark = null; } }
+  function wordAt(x, y) {
+    let node, off;
+    if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); if (!c) return null; node = c.offsetNode; off = c.offset; }
+    else if (document.caretRangeFromPoint) { const r = document.caretRangeFromPoint(x, y); if (!r) return null; node = r.startContainer; off = r.startOffset; }
+    if (!node || node.nodeType !== 3) return null;
+    const t = node.textContent; const re = /[a-záéíóúüñA-ZÁÉÍÓÚÜÑ]/;
+    let a = off, b = off;
+    while (a > 0 && re.test(t[a - 1])) a--;
+    while (b < t.length && re.test(t[b])) b++;
+    if (b - a < 2) return null;
+    return { node, a, b, word: t.slice(a, b) };
+  }
+  function place(rect) {
+    const pw = pop.offsetWidth, ph = pop.offsetHeight;
+    let left = Math.min(window.innerWidth - pw - 8, Math.max(8, rect.left + rect.width / 2 - pw / 2));
+    let top = rect.top - ph - 8; if (top < 8) top = rect.bottom + 8;
+    pop.style.left = left + 'px'; pop.style.top = top + 'px';
+  }
+  async function showPop(hit, mode) {
+    const rect = mark ? mark.getBoundingClientRect() : { left: 0, top: 0, width: 0, bottom: 0 };
+    if (!pop) { pop = el('<div class="wpop"></div>'); document.body.appendChild(pop); }
+    pop.innerHTML = '<span class="m">…</span>'; place(rect);
+    const has = await info();
+    const res = has ? await lookup(hit.word) : { word: norm(hit.word), found: [] };
+    if (!pop) return;
+    const w0 = res.word;
+    const head = res.found[0] ? res.found[0].key : w0;
+    const noru = !!(mark && mark.closest('[data-noru="1"]'));
+    if (noru && (mode === 'ru' || !res.found.length)) { pop.innerHTML = `<div class="h">${esc(head)}</div><div class="m">Перевод — после ответа</div>`; place(rect); return; }
+    let useRu = mode === 'ru' || !res.found.length;
+    let html;
+    if (!useRu) {
+      const e = res.found[0].entries[0];
+      html = `<div class="h">${esc(head)} ${A.spk(head)}</div><div>${esc(shortDef(e.d))}</div><div class="m">Удерживайте — перевод · ещё раз — полная статья</div>`;
+    } else {
+      const ru = await findRu(w0, res); if (!pop) return;
+      html = `<div class="h">${esc(ru ? ru.es : head)} ${A.spk(head)}</div><div>${ru ? esc(ru.ru) : '<span class="m">перевода в курсе нет</span>'}</div><div class="m">${ru ? esc(ru.src) + ' · ' : ''}нажмите ещё раз — полная статья</div>`;
+    }
+    pop.innerHTML = html; pop.dataset.word = hit.word; place(rect);
+  }
+  let downAt = null, lastWord = null;
+  document.addEventListener('pointerdown', e => {
+    if (e.button && e.button !== 0) return;
+    if (pop && pop.contains(e.target)) return;
+    const host = e.target.closest(TAP_SEL);
+    if (!host || !host.closest('#view') || e.target.closest('button,input,textarea,select,a,.opt,.chip')) { closePop(); return; }
+    const peek = wordAt(e.clientX, e.clientY);
+    if (!peek) { closePop(); return; }
+    // повторный тап по тому же слову — полная статья
+    if (pop && lastWord === peek.word) { const w = peek.word; closePop(); openSheet(w); lastWord = null; return; }
+    closePop();
+    const hit = wordAt(e.clientX, e.clientY); if (!hit) return;
+    lastWord = hit.word;
+    try { const r = document.createRange(); r.setStart(hit.node, hit.a); r.setEnd(hit.node, hit.b); mark = document.createElement('span'); mark.className = 'wtap'; r.surroundContents(mark); } catch (x) { mark = null; }
+    downAt = { x: e.clientX, y: e.clientY };
+    showPop(hit, 'rae');
+    clearTimeout(holdT);
+    holdT = setTimeout(() => { if (downAt) showPop(hit, 'ru'); }, 550);
+  }, true);
+  const cancelHold = () => { clearTimeout(holdT); downAt = null; };
+  document.addEventListener('pointerup', cancelHold, true);
+  document.addEventListener('pointercancel', cancelHold, true);
+  document.addEventListener('pointermove', e => { if (downAt && Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y) > 12) cancelHold(); }, true);
+  document.addEventListener('contextmenu', e => { if (e.target.closest && e.target.closest(TAP_SEL) && e.target.closest('#view')) e.preventDefault(); }, true);
+  window.addEventListener('scroll', () => closePop(), true);
+
+  // selection -> floating button (для текста вне упражнений)
   let fab = null, selT = null;
   function hideFab() { if (fab) fab.remove(); fab = null; }
   function onSel() {
@@ -217,24 +309,168 @@
     }, 250);
   }
   document.addEventListener('selectionchange', onSel);
-  document.addEventListener('dblclick', e => { if (e.target.closest('input,textarea,button')) return; onSel(); });
+
+  // ---------- Google-таблица со словарём ----------
+  const SH = 'https://sheets.googleapis.com/v4/spreadsheets/', DR = 'https://www.googleapis.com/drive/v3/files';
+  const DICT_TAG = () => ((A.cfg && A.cfg.APP_TAG) || 'espanolB1') + '-dict';
+  const sheetIdFromUrl = u => { const m = String(u).match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]{20,})/) || String(u).match(/^([a-zA-Z0-9-_]{25,})$/); return m ? m[1] : null; };
+  const gidFromUrl = u => { const m = String(u).match(/[#&?]gid=(\d+)/); return m ? m[1] : null; };
+  async function allEntries() {
+    const d = await db();
+    return new Promise((res, rej) => {
+      const out = []; const r = d.transaction(STORE).objectStore(STORE).openCursor();
+      r.onsuccess = () => { const c = r.result; if (!c) return res(out); c.value.forEach(e => out.push([c.key, e.h, e.d.length > 49000 ? e.d.slice(0, 49000) : e.d, e.ru || ''])); c.continue(); };
+      r.onerror = () => rej(r.error);
+    });
+  }
+  async function findOwnSheet() {
+    const q = encodeURIComponent(`appProperties has { key='app' and value='${DICT_TAG()}' } and trashed=false`);
+    const f = await A.google.gapi(`${DR}?q=${q}&fields=files(id,name,modifiedTime)&spaces=drive`);
+    return f.files && f.files[0] ? f.files[0] : null;
+  }
+  async function uploadToSheet(onProgress) {
+    const rows = await allEntries();
+    if (!rows.length) throw new Error('Сначала загрузите словарь в приложение');
+    await A.google.getToken(!A.google.linked());
+    let file = await findOwnSheet(); let id;
+    const total = rows.length + 1;
+    if (file) {
+      id = file.id;
+      const meta = await A.google.gapi(`${SH}${id}?fields=sheets.properties`);
+      const sp = meta.sheets[0].properties;
+      await A.google.gapi(`${SH}${id}:batchUpdate`, { method: 'POST', body: JSON.stringify({ requests: [{ updateSheetProperties: { properties: { sheetId: sp.sheetId, title: 'Dict', gridProperties: { rowCount: total + 10, columnCount: 4, frozenRowCount: 1 } }, fields: 'title,gridProperties.rowCount,gridProperties.columnCount,gridProperties.frozenRowCount' } }] }) });
+      await A.google.gapi(`${SH}${id}/values/Dict!A1:D:clear`, { method: 'POST', body: '{}' });
+    } else {
+      const sh = await A.google.gapi(SH.slice(0, -1), { method: 'POST', body: JSON.stringify({ properties: { title: 'Español — словарь' }, sheets: [{ properties: { title: 'Dict', gridProperties: { rowCount: total + 10, columnCount: 4, frozenRowCount: 1 } } }] }) });
+      id = sh.spreadsheetId;
+      await A.google.gapi(`${DR}/${id}`, { method: 'PATCH', body: JSON.stringify({ appProperties: { app: DICT_TAG() } }) });
+    }
+    await A.google.gapi(`${SH}${id}/values/Dict!A1:D1?valueInputOption=RAW`, { method: 'PUT', body: JSON.stringify({ values: [['key', 'headword', 'definition', 'ru']] }) });
+    const CH = 3000;
+    for (let i = 0; i < rows.length; i += CH) {
+      const part = rows.slice(i, i + CH);
+      await A.google.gapi(`${SH}${id}/values/Dict!A${i + 2}:D${i + 1 + part.length}?valueInputOption=RAW`, { method: 'PUT', body: JSON.stringify({ values: part }) });
+      onProgress && onProgress(`Выгрузка в Google-таблицу: ${Math.round(100 * (i + part.length) / rows.length)}%`);
+    }
+    localStorage.setItem('espB1.dictSheet', id);
+    await tx('meta', 'readwrite', s => s.get('info').onsuccess = function () { const v = this.result || {}; v.sheetId = id; s.put(v, 'info'); });
+    return { id, rows: rows.length };
+  }
+  function rowsToMap(rows, header) {
+    // поддержка: key|headword|definition|ru (выгрузка приложения) и двуязычных таблиц es|ru|example
+    const H = (header || []).map(h => String(h || '').trim().toLowerCase());
+    const col = names => H.findIndex(h => names.includes(h));
+    let iK = col(['key', 'clave']), iH = col(['headword', 'lema', 'palabra', 'word', 'es', 'español', 'испанский', 'слово']), iD = col(['definition', 'definición', 'def', 'significado', 'описание', 'толкование']), iR = col(['ru', 'русский', 'перевод', 'translation', 'traducción']), iE = col(['example', 'ejemplo', 'пример', 'ex']);
+    if (iH < 0 && iK < 0) { iK = 0; iH = 1; iD = 2; iR = 3; }
+    const map = new Map(); let n = 0;
+    for (const r of rows) {
+      const head = String(r[iH >= 0 ? iH : iK] || '').trim(); if (!head) continue;
+      let def = iD >= 0 ? String(r[iD] || '').trim() : '';
+      const ru = iR >= 0 ? String(r[iR] || '').trim() : '';
+      const ex = iE >= 0 ? String(r[iE] || '').trim() : '';
+      if (!def && ex) def = ex;
+      if (!def && !ru) continue;
+      const bare = head.replace(/^(el|la|los|las|un|una)\s+/i, '');
+      const keys = iK >= 0 && r[iK] ? [norm(String(r[iK]))] : (parseLine(bare + '^' + (def || '-')) || { keys: [norm(bare)] }).keys;
+      for (const k of keys) { if (!k) continue; let a = map.get(k); if (!a) map.set(k, a = []); a.push({ h: head, d: def || ru, ru }); n++; }
+    }
+    return { map, n };
+  }
+  function parseCSV(text) {
+    const rows = []; let row = [], f = '', q = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+      else if (c === '"') q = true;
+      else if (c === ',') { row.push(f); f = ''; }
+      else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; }
+      else if (c !== '\r') f += c;
+    }
+    if (f || row.length) { row.push(f); rows.push(row); }
+    return rows;
+  }
+  async function readPublic(id, gid, onProgress) {
+    // таблица с доступом «все, у кого есть ссылка» — без входа, частями
+    const out = []; let header = null; const CH = 5000;
+    for (let off = 0; off < 2e6; off += CH) {
+      const tq = encodeURIComponent(`select * limit ${CH} offset ${off}`);
+      const url = `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=0${gid ? '&gid=' + gid : ''}&tq=${tq}`;
+      const r = await fetch(url, { credentials: 'omit' });
+      const t = await r.text();
+      if (!r.ok || /^\s*<!DOCTYPE|<html/i.test(t)) throw new Error('public');
+      const rows = parseCSV(t).filter(x => x.some(v => v !== ''));
+      if (off === 0) header = rows.shift();
+      out.push(...rows);
+      onProgress && onProgress(`Загружено строк: ${out.length.toLocaleString('ru')}`);
+      if (rows.length < CH - 1) break;
+    }
+    return { header, rows: out };
+  }
+  async function readApi(id, onProgress) {
+    const meta = await A.google.gapi(`${SH}${id}?fields=sheets.properties`);
+    const title = meta.sheets[0].properties.title;
+    const out = []; let header = null; const CH = 10000;
+    for (let s = 1; s < 2e6; s += CH) {
+      const r = await A.google.gapi(`${SH}${id}/values/${encodeURIComponent(`'${title}'!A${s}:F${s + CH - 1}`)}`);
+      const rows = r.values || [];
+      if (s === 1) header = rows.shift();
+      out.push(...rows);
+      onProgress && onProgress(`Загружено строк: ${out.length.toLocaleString('ru')}`);
+      if (rows.length < CH - (s === 1 ? 1 : 0)) break;
+    }
+    return { header, rows: out };
+  }
+  async function loadFromSheet(idOrUrl, onProgress, opts = {}) {
+    const id = sheetIdFromUrl(idOrUrl); if (!id) throw new Error('Не похоже на ссылку на Google-таблицу');
+    let data = null, err = null;
+    if (!opts.apiOnly) { try { data = await readPublic(id, gidFromUrl(idOrUrl), onProgress); } catch (e) { err = e; } }
+    if (!data) {
+      if (!A.google.on()) throw new Error('Таблица недоступна без входа. Откройте доступ «Все, у кого есть ссылка — читатель» или настройте вход через Google.');
+      try { await A.google.getToken(!A.google.linked()); data = await readApi(id, onProgress); }
+      catch (e) { throw new Error('Нет доступа к таблице. Владелец должен открыть доступ «Все, у кого есть ссылка — читатель». (' + e.message + ')'); }
+    }
+    const { map, n } = rowsToMap(data.rows, data.header);
+    if (!map.size) throw new Error('В таблице не найдено слов. Нужны столбцы key/headword/definition/ru или es/ru/example.');
+    return saveMap(map, n, { files: ['Google-таблица'], source: 'sheet', sheetId: id }, onProgress);
+  }
 
   // ---------- settings & drill integration ----------
   async function settingsCard(container) {
     const i = await info();
-    const card = el(`<div class="card"><h2 style="margin-top:0">Словарь RAE</h2>
-      <div class="small mute">${i ? `Загружен: ${i.words.toLocaleString('ru')} слов (${i.files.join(', ')}), ${new Date(i.date).toLocaleDateString('ru')}.` : 'Не загружен. Выберите файлы Dict_A.csv и Dict_B-Z.csv — словарь сохранится только в этом браузере и в репозиторий не попадёт.'}</div>
-      <div class="row" style="margin-top:10px"><label class="chip" style="border:1px solid var(--line);padding:10px 16px;border-radius:10px;margin:0;cursor:pointer">${i ? 'Загрузить заново' : 'Выбрать файлы'}<input type="file" id="dfiles" accept=".csv,.txt" multiple hidden></label>${i ? '<button class="ghost" id="ddel" style="color:var(--bad)">Удалить словарь</button>' : ''}</div>
-      <div class="small" id="dprog" style="margin-top:6px"></div>
-      <div class="small mute" style="margin-top:6px">Как пользоваться: выделите слово двойным кликом (на телефоне — долгим нажатием) и нажмите кнопку «📖». Русский перевод показывается, если слово есть в материалах курса или в «Моих словах».</div></div>`);
+    const G = A.google;
+    const srcTxt = i ? (i.source === 'sheet' ? 'из Google-таблицы' : (i.files || []).join(', ')) : '';
+    const card = el(`<div class="card"><h2 style="margin-top:0">Словарь</h2>
+      <div class="small mute">${i ? `Загружен: ${i.words.toLocaleString('ru')} слов (${esc(srcTxt)}), ${new Date(i.date).toLocaleDateString('ru')}.` : 'Не загружен. Источники: файлы RAE (Dict_A.csv, Dict_B-Z.csv), ваша Google-таблица или ссылка на чужую таблицу.'}</div>
+      <div class="row" style="margin-top:10px"><label class="chip" style="border:1px solid var(--line);padding:10px 16px;border-radius:10px;margin:0;cursor:pointer">Файлы CSV<input type="file" id="dfiles" accept=".csv,.txt" multiple hidden></label>${i ? '<button class="ghost" id="ddel" style="color:var(--bad)">Удалить из браузера</button>' : ''}</div>
+      <div style="margin-top:12px"><b class="small">Google-таблица</b></div>
+      <div class="row" style="margin-top:6px">${G.on() ? `${i ? '<button id="dup">Выгрузить словарь в мою таблицу</button>' : ''}<button id="downown">Загрузить из моей таблицы</button>` : '<span class="small mute">Вход через Google не настроен (js/config.js) — доступна загрузка по публичной ссылке.</span>'}</div>
+      <div id="dsheet" class="small" style="margin-top:6px"></div>
+      <div class="row" style="margin-top:8px"><input type="text" id="durl" placeholder="ссылка на Google-таблицу со словарём" style="flex:1" autocapitalize="off"><button id="dlink">Подключить</button></div>
+      <div class="small" id="dprog" style="margin-top:6px;min-height:18px"></div>
+      <div class="small mute">Тап по слову в упражнении — толкование, удержание — русский перевод, второй тап — полная статья. Таблица по ссылке: столбцы <code>key | headword | definition | ru</code> (как в выгрузке) или <code>es | ru | example</code>. Чтобы другой человек подключил ваш словарь, откройте ему доступ к таблице «Все, у кого есть ссылка — читатель».</div></div>`);
     container.appendChild(card);
+    const p = card.querySelector('#dprog');
+    const fail = x => { p.style.color = 'var(--bad)'; p.textContent = 'Ошибка: ' + x.message; };
+    const okDone = (r, t) => { p.style.color = ''; p.textContent = `${t}: ${r.words.toLocaleString('ru')} слов.`; VOC = null; toast('Словарь загружен'); setTimeout(() => A.go('settings'), 1200); };
+    const sid = (i && i.sheetId) || localStorage.getItem('espB1.dictSheet');
+    if (sid) card.querySelector('#dsheet').innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(sid)}" target="_blank" rel="noopener">открыть</a> · ссылку можно передать другому пользователю`;
     card.querySelector('#dfiles').onchange = async e => {
       const files = [...e.target.files]; if (!files.length) return;
-      const p = card.querySelector('#dprog');
-      try { const r = await importFiles(files, t => p.textContent = t); p.textContent = `Готово: ${r.words.toLocaleString('ru')} слов.`; toast('Словарь загружен'); IRR = null; setTimeout(() => A.go('settings'), 900); }
-      catch (x) { p.style.color = 'var(--bad)'; p.textContent = 'Ошибка: ' + x.message; }
+      try { const r = await importFiles(files, t => p.textContent = t); okDone(r, 'Готово'); } catch (x) { fail(x); }
     };
-    const d = card.querySelector('#ddel'); if (d) d.onclick = async () => { if (!confirm('Удалить словарь из браузера?')) return; await tx(STORE, 'readwrite', s => s.clear()); await tx('meta', 'readwrite', s => s.delete('info')); A.go('settings'); };
+    const d = card.querySelector('#ddel'); if (d) d.onclick = async () => { if (!confirm('Удалить словарь из браузера? Таблица на Google Диске останется.')) return; await tx(STORE, 'readwrite', s => s.clear()); await tx('meta', 'readwrite', s => s.delete('info')); A.go('settings'); };
+    const up = card.querySelector('#dup'); if (up) up.onclick = async () => { try { const r = await uploadToSheet(t => { p.style.color = ''; p.textContent = t; }); p.textContent = `Выгружено строк: ${r.rows.toLocaleString('ru')}.`; card.querySelector('#dsheet').innerHTML = `Таблица словаря: <a href="https://docs.google.com/spreadsheets/d/${esc(r.id)}" target="_blank" rel="noopener">открыть</a>`; } catch (x) { fail(x); } };
+    const own = card.querySelector('#downown'); if (own) own.onclick = async () => {
+      try { await G.getToken(!G.linked()); const f = await findOwnSheet(); if (!f) throw new Error('В вашем Google Диске нет таблицы словаря — сначала выгрузите словарь с устройства, где он загружен.'); const r = await loadFromSheet(f.id, t => { p.style.color = ''; p.textContent = t; }, { apiOnly: true }); okDone(r, 'Загружено из таблицы'); } catch (x) { fail(x); }
+    };
+    card.querySelector('#dlink').onclick = async () => {
+      const u = card.querySelector('#durl').value.trim();
+      if (!u) { p.style.color = 'var(--bad)'; p.textContent = 'Вставьте ссылку на таблицу'; return; }
+      try { const r = await loadFromSheet(u, t => { p.style.color = ''; p.textContent = t; }); okDone(r, 'Подключено'); } catch (x) { fail(x); }
+    };
+    card.querySelector('#durl').oninput = () => p.textContent = '';
+    // авто-предложение на новом устройстве
+    if (!i && G.on() && G.linked()) { try { const f = await findOwnSheet(); if (f) { p.style.color = ''; p.innerHTML = 'На вашем Google Диске найден словарь — нажмите «Загрузить из моей таблицы».'; } } catch (e) { } }
   }
   function searchCard(container) {
     const card = el(`<div class="card"><div class="mute small">Поиск в словаре</div><div class="row"><input type="text" id="dq" placeholder="слово, напр. tengo, casas, alquiler" autocapitalize="off" style="flex:1"><button id="dgo">Найти</button></div><div id="dres" style="margin-top:10px"></div></div>`);
@@ -245,5 +481,5 @@
   }
   A.hooks.settings.push(settingsCard);
   A.hooks.drill.push(searchCard);
-  window.Dict = { lookup, importFiles, info, openSheet, candidates };
+  window.Dict = { lookup, importFiles, info, openSheet, candidates, loadFromSheet, uploadToSheet, rowsToMap, parseCSV };
 })();

@@ -1,0 +1,454 @@
+el agua || El agua del grifo se puede beber.
+alquilar || Alquilamos un coche para el viaje.
+el alquiler || El alquiler incluye los gastos de comunidad.
+la avería || El técnico vino a arreglar la avería.
+el bloque de pisos || En mi bloque de pisos hay cuarenta vecinos.
+la calefacción || La calefacción central se enciende en noviembre.
+el casero, la casera || La casera nos devolvió la fianza.
+la comunidad de vecinos || La comunidad de vecinos se reúne una vez al año.
+el dueño, la dueña || La dueña del bar es muy simpática.
+la factura || La factura del agua llega cada dos meses.
+la fianza || Si dejas el piso limpio, te devuelven la fianza.
+firmar un contrato || Antes de firmar un contrato, léelo bien.
+la hipoteca || Este año terminamos de pagar la hipoteca.
+el inquilino, la inquilina || Los inquilinos anteriores dejaron el piso sucio.
+luminoso, -a || Buscamos un salón luminoso.
+la luz || Se ha ido la luz en todo el edificio.
+la mudanza || Una empresa de mudanzas nos ayudó.
+el pago por adelantado || El hotel exige el pago por adelantado.
+el piso || Compramos un piso de tres habitaciones.
+el portero, la portera || La portera tiene una llave de mi casa.
+la propiedad || Tienen una propiedad en el campo.
+el propietario, la propietaria || El propietario quiere subir el alquiler.
+la reparación || La reparación del ascensor tarda una semana.
+de segunda mano || Me compré un coche de segunda mano.
+soleado, -a || Hoy será un día soleado.
+la ubicación || Te mando la ubicación del restaurante.
+las vistas || Desde el ático hay unas vistas increíbles.
+la vivienda || El precio de la vivienda ha subido mucho.
+el hombro || Llevo la bolsa al hombro.
+el pecho || Tengo un dolor en el pecho. || Respira hondo y saca el pecho.
+la barriga || Me duele la barriga.
+la cintura || Estos pantalones me quedan grandes de cintura.
+el tronco || Gira el tronco a la derecha. || El tronco del árbol es muy grueso.
+la rodilla || Me he hecho daño en la rodilla.
+el tobillo || Tengo el tobillo hinchado.
+la muñeca || Me duele la muñeca de usar el ratón. || La niña juega con su muñeca.
+la articulación || Con la edad duelen las articulaciones. || La rodilla es una articulación.
+el hueso || Me he roto un hueso del pie. || El perro come un hueso.
+el músculo || Me duelen todos los músculos. || Hay que fortalecer los músculos de la espalda.
+el corazón || El corazón late más rápido cuando corres. || Te quiero de todo corazón.
+la ceja || Tiene las cejas muy finas. || Levantó una ceja sorprendido.
+la pestaña || Se me ha metido una pestaña en el ojo. || Tiene las pestañas largas.
+el labio || Me he mordido el labio. || Tiene el labio partido por el frío.
+la uña || Córtate las uñas. || Se pinta las uñas de rojo.
+estar en forma || Para estar en forma hay que comer bien.
+mantenerse en forma || Mi abuelo se mantiene en forma nadando. || ¿Cómo te mantienes en forma?
+hacer ejercicio || El médico me ha dicho que haga ejercicio.
+hacer abdominales || Hago abdominales cada mañana. || Hacer abdominales fortalece la espalda.
+los abdominales || Me duelen los abdominales. || Haz tres series de abdominales.
+hacer flexiones || Hago veinte flexiones al día. || No puedo hacer flexiones.
+los estiramientos || Haz estiramientos antes de correr. || Los estiramientos evitan lesiones.
+estirar || Estira las piernas después de correr.
+levantar pesas || Levanto pesas dos veces por semana. || Levantar pesas es bueno para los huesos.
+el levantamiento de pesas || El levantamiento de pesas es un deporte olímpico. || Practica levantamiento de pesas.
+levantar los brazos || Levanta los brazos por encima de la cabeza. || Levantamos los brazos y respiramos.
+bajar los brazos || Baja los brazos despacio. || Ahora bajamos los brazos.
+flexionar la rodilla || Flexiona la rodilla derecha. || Me duele al flexionar la rodilla.
+doblar la cintura || Dobla la cintura hacia delante. || No puedo doblar la cintura.
+mover el cuerpo || Bailar es mover el cuerpo con música. || Hay que mover el cuerpo cada día.
+saltar || Los niños saltan en la cama. || Salta la cuerda durante cinco minutos.
+sudar || En agosto sudo mucho.
+controlar la respiración || En yoga aprendes a controlar la respiración. || Al nadar hay que controlar la respiración.
+relajarse || Me relajo leyendo un libro.
+estar de pie || Los camareros están de pie todo el día.
+estar sentado, -a || Estoy sentado ocho horas en la oficina. || No es bueno estar sentado tanto tiempo.
+dar un paseo || Después de cenar damos un paseo.
+adelgazar || Quiero adelgazar antes del verano.
+engordar || El azúcar engorda.
+el monitor, la monitora || La monitora del gimnasio me hizo un plan.
+la tobillera || Llevo una tobillera para correr. || El médico me dio una tobillera.
+maquillarse || Se maquilla en el coche.
+pintarse los labios || Se pinta los labios antes de salir. || Nunca me pinto los labios.
+la barra de labios || Siempre llevo una barra de labios en el bolso. || Esta barra de labios es roja.
+darse rímel || Me doy rímel solo para las fiestas. || Date rímel, te queda bien.
+depilarse || Se depila las piernas antes del verano. || Muchos hombres se depilan.
+la cera || Me depilo con cera. || La cera está muy caliente.
+las pinzas || Me quito las cejas con pinzas. || Necesito unas pinzas.
+la lima || Llevo una lima de uñas en el bolso. || Esta lima es de cristal.
+limarse las uñas || Se lima las uñas en el autobús. || Me limo las uñas cada semana.
+la cuchilla de afeitar || Cambia la cuchilla de afeitar. || Me corté con la cuchilla de afeitar.
+extrovertido, -a || Los niños extrovertidos hacen amigos fácilmente.
+introvertido, -a || Soy bastante introvertido. || Las personas introvertidas necesitan estar solas.
+hablador, -a || Mi hijo es muy hablador en clase.
+sincero, -a || Te voy a ser sincero: no me gusta.
+mentiroso, -a || Nadie confía en un mentiroso.
+paciente || Es muy paciente con sus alumnos.
+impaciente || Estoy impaciente por verte. || No seas tan impaciente.
+seguro, -a || ¿Estás seguro de que es aquí?
+inseguro, -a || Se siente inseguro hablando en público. || Es una chica un poco insegura.
+intranquilo, -a || Estoy intranquilo porque no llama. || Pasé una noche intranquila.
+arrogante || Es un chico muy arrogante. || No seas arrogante.
+conservador, -a || Mis padres son bastante conservadores. || Tiene ideas conservadoras.
+liberal || Es una persona muy liberal. || Tiene una mentalidad liberal.
+travieso, -a || El gato es muy travieso.
+vago, -a || Mi hijo es un poco vago para estudiar.
+tener buen carácter || Mi suegra tiene buen carácter. || Es fácil vivir con él, tiene buen carácter.
+tener mal carácter || El vecino tiene mal carácter, nunca saluda.
+tener sentido del humor || Para este trabajo hay que tener sentido del humor.
+el carácter || Tiene un carácter muy fuerte. || Los dos hermanos tienen el mismo carácter.
+la personalidad || Tiene una personalidad muy especial. || Es una persona con mucha personalidad.
+la alegría || La noticia nos dio mucha alegría.
+alegrarse || Me alegro mucho por ti.
+el aburrimiento || ¡Qué aburrimiento de película! || Come por aburrimiento.
+aburrirse || Los niños se aburren en los viajes largos.
+aburrido, -a || La conferencia fue muy aburrida. || Estoy aburrido, no hay nada que hacer.
+divertirse || ¡Que os divirtáis!
+la diversión || La diversión está garantizada. || Para él, trabajar es una diversión.
+divertido, -a || Tu hermano es muy divertido.
+disfrutar de || Disfrutamos de la comida y del paisaje.
+enamorarse || Se enamoraron en la universidad.
+enamorado, -a || Está enamorado de su compañera. || Parecen muy enamorados.
+el enamoramiento || El enamoramiento dura unos meses. || Están en la fase de enamoramiento.
+enfadarse || Mi mujer se enfada si llego tarde.
+el enfado || Ya se le ha pasado el enfado. || No entiendo su enfado.
+estar de mal humor || Hoy el jefe está de mal humor. || ¿Por qué estás de mal humor?
+ponerse de buen humor || Con el sol me pongo de buen humor. || Se puso de buen humor al ver el regalo.
+ponerse de mal humor || Me pongo de mal humor cuando hay atasco.
+preocuparse || No te preocupes por mí.
+la preocupación || Su principal preocupación es el trabajo. || Gracias por tu preocupación.
+deprimirse || Se deprime en invierno. || No te deprimas, todo saldrá bien.
+deprimido, -a || Está deprimido desde que perdió el trabajo.
+la depresión || La depresión es una enfermedad seria. || Salió de la depresión con ayuda.
+el estrés || El estrés afecta a la salud.
+estresado, -a || Estoy muy estresado con el trabajo. || La gente está estresada en la ciudad.
+estresarse || Me estreso antes de los exámenes. || No te estreses por eso.
+dar miedo || Me da miedo conducir de noche.
+dar pena || Me da pena irme de aquí.
+dar lástima || Me da lástima tirar la comida. || Da lástima ver el parque tan sucio.
+la satisfacción || Es una gran satisfacción ayudar. || El trabajo bien hecho da satisfacción.
+satisfecho, -a || El cliente quedó muy satisfecho.
+satisfacer || El hotel no satisfizo nuestras expectativas. || Es difícil satisfacer a todos.
+soportar || No soporto la gente que grita.
+encontrarse regular || Hoy me encuentro regular, creo que tengo fiebre. || —¿Qué tal? —Regular, me encuentro regular.
+la amistad || Nuestra amistad dura ya veinte años. || La amistad es muy importante para mí.
+la pareja || ¿Tienes pareja?
+la relación de pareja || La comunicación es clave en una relación de pareja. || Tienen una relación de pareja muy sana.
+la pareja de hecho || Se registraron como pareja de hecho. || Son pareja de hecho desde 2015.
+vivir en pareja || Vivir en pareja no siempre es fácil. || Llevan un año viviendo en pareja.
+el novio, la novia || Te presento a mi novia. || El novio llegó tarde a la boda.
+el noviazgo || Tuvieron un noviazgo de cinco años. || Durante el noviazgo vivían en ciudades distintas.
+salir con || Mi hija sale con un chico italiano.
+tener novio || Mi hermana tiene novio. || ¿Tienes novio?
+llevar X años juntos || Llevan diez años juntos y no se han casado.
+comprometerse || Se comprometieron en Navidad. || Me comprometo a ayudarte.
+el compromiso || Anunciaron su compromiso. || Tengo un compromiso esta noche.
+casarse || Mi hermano se casa en mayo.
+estar casado, -a || Llevo veinte años casado. || ¿Estás casada?
+el matrimonio || El matrimonio civil es más sencillo. || Su matrimonio duró cuarenta años.
+la convivencia || La convivencia con mi suegra es difícil. || Hay normas de convivencia en el edificio.
+convivir || En esta ciudad conviven varias culturas.
+llevarse bien || Los niños se llevan muy bien.
+llevarse mal || Se lleva mal con su jefe. || Mis hijos se llevan mal.
+caer bien || Tus amigos me caen muy bien.
+caer mal || El nuevo vecino me cae mal. || ¿Por qué te cae mal?
+discutir || Discutimos sobre política.
+la discusión || Tuvieron una discusión por dinero. || Evito las discusiones.
+la crisis || La pareja está en crisis. || La crisis económica afectó a todos.
+dejar a alguien || La dejó después de diez años.
+romper con alguien || Rompió con su novio por teléfono. || Ha roto con su pareja.
+separarse || Mis padres se separaron cuando era pequeño. || Se separaron de mutuo acuerdo.
+la separación || La separación fue difícil para los niños. || Están en trámites de separación.
+divorciarse || Se divorciaron hace dos años. || Muchas parejas se divorcian.
+el divorcio || El divorcio fue amistoso. || Pidió el divorcio.
+viudo, -a || Mi abuela es viuda. || Se quedó viudo muy joven.
+adoptar || Adoptaron a una niña de China. || Hemos adoptado un perro.
+los padres adoptivos || Sus padres adoptivos lo quieren mucho. || Los padres adoptivos deben pasar una entrevista.
+los hijos adoptivos || Tienen dos hijos adoptivos. || Quieren igual a sus hijos adoptivos.
+educar || Es difícil educar a los adolescentes. || Educan a sus hijos en dos idiomas.
+la educación || La educación de los hijos es responsabilidad de todos. || Gracias, es usted una persona con educación.
+obedecer || El perro obedece a mi hijo.
+la obediencia || La obediencia es importante en el ejército. || El perro fue a clases de obediencia.
+la adolescencia || La adolescencia es una etapa difícil. || En la adolescencia cambié mucho.
+el adolescente, la adolescente || Los adolescentes duermen mucho. || Mi hija es una adolescente.
+el adulto, la adulta || La entrada para adultos cuesta diez euros. || Ya eres un adulto.
+la boda || Estamos invitados a una boda en junio.
+la ceremonia || La ceremonia empieza a las doce. || Fue una ceremonia muy emotiva.
+el banquete || El banquete fue en un hotel. || En el banquete había doscientos invitados.
+el brindis || El padre de la novia hizo un brindis.
+la luna de miel || Se fueron de luna de miel a Italia. || Estamos de luna de miel.
+el viaje de novios || El viaje de novios fue a Tailandia. || Están ahorrando para el viaje de novios.
+el aniversario || Mañana es el aniversario de la empresa. || Celebramos el aniversario de nuestro primer encuentro.
+el aniversario de boda || Para nuestro aniversario de boda fuimos a París. || ¿Cuándo es vuestro aniversario de boda?
+las bodas de plata || Mis padres celebran sus bodas de plata. || Las bodas de plata son a los veinticinco años.
+el evento || El evento se celebra en el auditorio. || Organizamos eventos para empresas.
+la fiesta de disfraces || Para Carnaval hay una fiesta de disfraces. || Fue a la fiesta de disfraces de pirata.
+la fiesta formal / informal || Es una fiesta formal, hay que llevar traje. || Es una fiesta informal, ven como quieras.
+la fiesta tradicional || Las Fallas son una fiesta tradicional valenciana. || En el pueblo hay una fiesta tradicional en agosto.
+la invitación || Gracias por la invitación. || Hemos recibido la invitación de boda.
+invitar || Hoy invito yo.
+el invitado, la invitada || Los invitados llegan a las ocho. || Eres nuestra invitada de honor.
+la lista de invitados || La lista de invitados es muy larga. || ¿Estoy en la lista de invitados?
+asistir || ¿Vas a asistir a la reunión?
+el asistente, la asistente || Los asistentes aplaudieron. || Hubo más de mil asistentes.
+el regalo || Gracias por el regalo. || Le compré un regalo a mi madre.
+el obsequio || Los clientes reciben un obsequio. || Es un obsequio de la empresa.
+envolver || ¿Me lo envuelve para regalo?
+la misa || Mi abuela va a misa los domingos. || La misa empieza a las once.
+el baile || Después de la cena hay baile. || El flamenco es un baile andaluz.
+celebrar || Celebramos el fin de curso con una cena. || ¿Cómo celebráis la Navidad?
+la empresa || La empresa tiene doscientos empleados.
+el departamento comercial || Trabajo en el departamento comercial. || El departamento comercial busca nuevos clientes.
+el departamento financiero || El departamento financiero prepara el presupuesto. || Pregunta en el departamento financiero.
+el departamento de administración || El departamento de administración gestiona las facturas. || Envía el documento al departamento de administración.
+el departamento de marketing || El departamento de marketing prepara la campaña. || Trabaja en el departamento de marketing.
+el departamento de producción || El departamento de producción está en la fábrica. || Hay problemas en el departamento de producción.
+el departamento de investigación y desarrollo || La empresa invierte en el departamento de investigación y desarrollo. || Trabaja como ingeniero en el departamento de investigación y desarrollo.
+la oferta de empleo || He visto una oferta de empleo interesante. || La oferta de empleo pide inglés.
+el anuncio de trabajo || Respondí a un anuncio de trabajo. || Publicaron el anuncio de trabajo en internet.
+la demanda de empleo || La demanda de empleo es alta en verano. || Hay mucha demanda de empleo en el sector turístico.
+la carta de presentación || Adjunto mi currículum y una carta de presentación. || Escribe una carta de presentación breve.
+el currículum || Envié mi currículum a diez empresas. || Tu currículum es muy completo.
+la incorporación inmediata || Se busca camarero con incorporación inmediata. || La oferta exige incorporación inmediata.
+la disponibilidad total || Piden disponibilidad total para viajar. || Tengo disponibilidad total.
+contratar || Van a contratar a más personal en verano.
+firmar un contrato || Hoy firmo el contrato de trabajo. || Firmamos un contrato de un año.
+el contrato fijo || Por fin tengo un contrato fijo. || Es difícil conseguir un contrato fijo.
+el contrato temporal || Tengo un contrato temporal de seis meses. || Los contratos temporales son muy comunes.
+la estabilidad laboral || Busco estabilidad laboral. || La estabilidad laboral es importante para pedir una hipoteca.
+el becario, la becaria || La becaria trabaja con nosotros seis meses. || Empecé como becario en esta empresa.
+el estudiante en prácticas || Tenemos un estudiante en prácticas. || Los estudiantes en prácticas aprenden mucho.
+el sustituto, la sustituta || Mientras está de baja, hay un sustituto. || La sustituta de la profesora es muy buena.
+el comercial, la comercial || El comercial visita a los clientes. || Trabaja de comercial en una empresa de transporte.
+adquirir experiencia || Hice prácticas para adquirir experiencia. || En este trabajo vas a adquirir mucha experiencia.
+la formación continua || La empresa apuesta por la formación continua. || La formación continua es necesaria en informática.
+los cursos de formación || Hago cursos de formación en la empresa. || Los cursos de formación son gratuitos.
+la formación a cargo de la empresa || La oferta incluye formación a cargo de la empresa. || Tenemos formación a cargo de la empresa.
+el horario flexible || Tengo horario flexible y puedo empezar a las diez. || El horario flexible ayuda a conciliar.
+el sueldo || El sueldo es bueno, pero trabajo mucho. || Cobro el sueldo a final de mes.
+la subida salarial || Pedí una subida salarial. || Este año no habrá subida salarial.
+promocionar || Lo han promocionado a jefe de equipo. || Promocionamos el producto en las redes.
+despedir || Han despedido a veinte trabajadores.
+echar a alguien || Lo echaron del trabajo por llegar tarde. || Nos echaron del bar a las dos.
+la huelga || Mañana hay huelga de transporte. || Los trabajadores están en huelga.
+el sindicato || El sindicato negocia con la empresa. || Estoy afiliado a un sindicato.
+la jubilación anticipada || Pidió la jubilación anticipada. || La jubilación anticipada reduce la pensión.
+jubilarse || Quiero jubilarme en la costa.
+la pensión || Mi padre cobra una buena pensión. || La pensión sube cada año.
+las tareas domésticas || Los niños ayudan con las tareas domésticas.
+barrer || Barre la cocina, por favor.
+la escoba || La escoba está detrás de la puerta. || Necesito una escoba nueva.
+el recogedor || Pasa el recogedor después de barrer. || ¿Dónde está el recogedor?
+fregar el suelo || Friego el suelo los viernes. || No pises, acabo de fregar el suelo.
+la fregona || La fregona está en el balcón. || Pasa la fregona por el pasillo.
+el cubo || Llena el cubo de agua. || El cubo de la basura está lleno.
+el estropajo || Friega la sartén con el estropajo. || Compra un estropajo nuevo.
+el trapo || Limpia la mesa con un trapo. || El trapo está mojado.
+limpiar el polvo || Limpio el polvo de los muebles cada semana. || Hay que limpiar el polvo de la estantería.
+quitar el polvo || Quita el polvo de la tele. || No me gusta quitar el polvo.
+pasar el aspirador || ¿Puedes pasar el aspirador por el salón?
+el aspirador || El aspirador hace mucho ruido. || Nos hemos comprado un aspirador robot.
+el detergente || Se ha acabado el detergente. || Este detergente es ecológico.
+la basura || Separa la basura para reciclar. || No tires basura en la playa.
+sacar la basura || Mi hijo saca la basura cada noche.
+tender la ropa || Tiendo la ropa en la terraza. || Con este sol, la ropa tendida se seca rápido.
+la cuerda || La ropa está en la cuerda. || Necesito una cuerda para atar la caja.
+planchar || ¿Me planchas esta camisa?
+la plancha || Cuidado, la plancha está caliente. || La plancha no funciona.
+la tabla de planchar || Saca la tabla de planchar. || La tabla de planchar está detrás de la puerta.
+el delantal || Ponte el delantal para cocinar. || Mi abuela siempre lleva delantal.
+el electrodoméstico || Compramos los electrodomésticos en rebajas. || Este electrodoméstico gasta poca energía.
+el congelador || Hay pescado en el congelador. || El congelador está lleno de hielo.
+programar el horno || Programa el horno a 180 grados. || No sé programar el horno nuevo.
+encender el horno || Enciende el horno diez minutos antes. || ¿Has encendido el horno?
+enchufar || Enchufa la tele, por favor. || ¿Dónde enchufo el cargador?
+desenchufar || Desenchufa la plancha antes de salir. || Desenchufé el router.
+funcionar || El ascensor no funciona desde ayer.
+estar estropeado, -a || La impresora está estropeada.
+estar mal enchufado, -a || La lámpara no se enciende, estará mal enchufada. || El cable está mal enchufado.
+sucio, -a || La ropa sucia va a la lavadora. || El suelo está sucio.
+limpio, -a || La casa está muy limpia. || Ponte una camisa limpia.
+hacer la comida || Hoy hago yo la comida. || ¿Quién hace la comida en tu casa?
+el alimento || La leche es un alimento completo. || Hay que comer alimentos frescos.
+la dieta equilibrada || Una dieta equilibrada incluye fruta y verdura.
+la dieta mediterránea || La dieta mediterránea es muy sana. || El aceite de oliva es la base de la dieta mediterránea.
+la dieta baja en calorías || El médico me recomendó una dieta baja en calorías. || Sigo una dieta baja en calorías.
+la caloría || Este pastel tiene muchas calorías. || Cuento las calorías.
+el colesterol || Tengo el colesterol alto. || Los huevos tienen colesterol.
+la grasa || Esta carne tiene mucha grasa. || Hay que comer menos grasa.
+la proteína || La carne tiene mucha proteína. || Las legumbres son ricas en proteínas.
+los hidratos de carbono || La pasta tiene muchos hidratos de carbono. || Antes de correr como hidratos de carbono.
+la fibra || El pan integral tiene mucha fibra. || La fibra es buena para la digestión.
+la vitamina || La naranja tiene vitamina C. || Tomo vitaminas en invierno.
+los minerales || Las verduras tienen muchos minerales. || Esta agua tiene pocos minerales.
+nutritivo, -a || Las lentejas son muy nutritivas. || Es un desayuno muy nutritivo.
+el sobrepeso || El sobrepeso es malo para el corazón. || Tiene un poco de sobrepeso.
+los lácteos || Los lácteos tienen mucho calcio. || No tomo lácteos.
+la legumbre || Comemos legumbres dos veces por semana. || Las legumbres son muy sanas.
+la lenteja || Mi madre hace lentejas los lunes. || Las lentejas tienen mucho hierro.
+el garbanzo || Los garbanzos se ponen en remojo la noche anterior.
+la alubia || Las alubias con chorizo son típicas del norte. || Compra un kilo de alubias.
+la judía || Hoy hay judías verdes con patatas. || Las judías blancas son muy nutritivas.
+la hortaliza || En el huerto cultivamos hortalizas. || Las hortalizas de temporada son más baratas.
+los vegetales || Hay que comer más vegetales. || Una pizza de vegetales, por favor.
+las espinacas || Las espinacas tienen hierro. || Una tortilla de espinacas.
+la berenjena || La berenjena rellena es muy rica. || Me gusta la berenjena a la plancha.
+el calabacín || Haz una crema de calabacín. || El calabacín es fácil de cocinar.
+el limón || Un té con limón, por favor. || Echa un poco de limón al pescado.
+la cereza || Las cerezas del Jerte son famosas. || En junio hay cerezas.
+los frutos secos || Los frutos secos son muy energéticos. || Soy alérgico a los frutos secos.
+la nuez || Pon nueces en la ensalada. || Las nueces son buenas para el cerebro.
+el cacahuete || Unos cacahuetes con la cerveza. || Es alérgico a los cacahuetes.
+el pan integral || Desayuno tostadas de pan integral. || El pan integral tiene más fibra.
+el marisco || En Galicia se come mucho marisco. || Una paella de marisco, por favor.
+el embutido || El embutido español es famoso. || No como mucho embutido.
+el chorizo || Un bocadillo de chorizo, por favor. || Las lentejas llevan chorizo.
+el salchichón || El salchichón de Vic es muy bueno. || Un poco de salchichón y queso.
+la tabla de embutidos || Pedimos una tabla de embutidos para compartir. || La tabla de embutidos lleva jamón y queso.
+el lomo || El lomo embuchado es muy caro. || Hoy cenamos lomo a la plancha.
+la chuleta de cerdo || Las chuletas de cerdo están en la sartén. || Quiero una chuleta de cerdo con patatas.
+la pechuga de pollo || La pechuga de pollo tiene poca grasa. || Cena pechuga de pollo con ensalada.
+el solomillo de ternera || El solomillo de ternera está muy tierno. || Pedí solomillo de ternera poco hecho.
+las conservas || Tengo conservas en el armario. || Las conservas de atún son muy prácticas.
+el plato preparado || No me gustan los platos preparados. || Compro platos preparados cuando no tengo tiempo.
+el dulce || Me encantan los dulces. || No comas dulces antes de cenar.
+el pastel || Compré un pastel para el cumpleaños. || Este pastel es de chocolate.
+el bizcocho || Mi abuela hace un bizcocho de limón. || Desayuno café con bizcocho.
+la magdalena || Mojo las magdalenas en el café. || Estas magdalenas son caseras.
+el flan || De postre, flan con nata. || El flan está muy bueno.
+la nata || Fresas con nata, por favor. || La salsa lleva nata.
+el caramelo || El niño quiere un caramelo. || Estos caramelos son de menta.
+el licor || Después de cenar tomamos un licor. || Es un licor de hierbas.
+el vino reserva || Para la cena, un vino reserva de Rioja. || El vino reserva pasa un año en barrica.
+los ingredientes || ¿Tienes todos los ingredientes? || Los ingredientes de la paella son arroz, pollo y verduras.
+el entrante || De entrante pedimos croquetas. || Compartimos dos entrantes.
+la croqueta || Las croquetas de jamón son mis favoritas. || Mi madre hace unas croquetas buenísimas.
+cortar || Corta el pan en rebanadas.
+trocear || Trocea el pollo antes de freírlo. || Trocea las verduras para la sopa.
+pelar || Pela las patatas, por favor. || Pelo una naranja.
+cocer || Cuece el arroz veinte minutos.
+hervir || Pon a hervir el agua para la pasta.
+hervido, -a || Me gustan las patatas hervidas. || El agua hervida es más segura.
+cocido, -a || Un huevo cocido para la ensalada. || Las verduras cocidas son muy sanas.
+freír || Fríe la cebolla a fuego lento.
+frito, -a || No comas tantas cosas fritas. || Pescado frito, típico de Málaga.
+sofreír || Sofríe el ajo y la cebolla. || Primero hay que sofreír las verduras.
+el sofrito || El sofrito es la base de muchos platos. || Haz un sofrito con tomate y cebolla.
+rehogar || Rehoga las verduras cinco minutos. || Rehoga la cebolla en un poco de aceite.
+dorar || Dora la carne por los dos lados. || Dora el pan en el horno.
+dorado, -a || Saca el pollo cuando esté dorado. || Las patatas deben quedar doradas.
+horneado, -a || Pescado horneado con patatas. || Prefiero el pollo horneado.
+asado, -a || El cordero asado es típico de Segovia. || Pimientos asados con aceite.
+rebozado, -a || Calamares rebozados, por favor. || El pescado rebozado está crujiente.
+aliñado, -a || La ensalada ya está aliñada. || Me gustan las aceitunas aliñadas.
+condimentar || Condimenta la carne con hierbas. || Condimenta la ensalada al final.
+sazonar || Sazona el pescado con sal y pimienta. || Sazona al gusto.
+la pimienta || Echa un poco de pimienta. || La pimienta negra pica un poco.
+la guindilla || Las gambas al ajillo llevan guindilla. || Ten cuidado, la guindilla pica mucho.
+colar || Cuela el caldo antes de servirlo. || Cuela la pasta.
+calentar || Calienta el aceite antes de freír. || Calienta la cena en el microondas.
+probar || ¿Has probado el gazpacho?
+el sabor || Este helado tiene un sabor raro. || ¿De qué sabor quieres el helado?
+saber bien / mal || Esta leche sabe mal, creo que está caducada.
+no saber a nada || Esta sopa no sabe a nada. || El tomate de invierno no sabe a nada.
+saber fatal || Esta medicina sabe fatal. || El café de la máquina sabe fatal.
+rico, -a || La tortilla está riquísima. || ¡Qué rico huele!
+dulce || Este melón está muy dulce. || No me gusta el vino dulce.
+salado, -a || La sopa está demasiado salada. || Me gustan más las cosas saladas.
+amargo, -a || El café sin azúcar es amargo. || Esta cerveza es un poco amarga.
+ácido, -a || El limón es muy ácido. || El yogur está un poco ácido.
+picante || La comida mexicana es picante. || No me gusta el picante.
+fresco, -a || El pescado está muy fresco. || Bebo agua fresca.
+caliente || La sopa está muy caliente. || Me gusta la leche caliente.
+estar muy hecho || Quiero la carne muy hecha. || El filete está muy hecho, está seco.
+estar poco hecho || El solomillo está poco hecho, como me gusta. || Esta carne está poco hecha.
+picar || Pica la cebolla muy fina. || ¿Picamos algo antes de cenar?
+la Educación Infantil || Mi hija está en Educación Infantil. || La Educación Infantil no es obligatoria.
+la Educación Primaria || La Educación Primaria dura seis años. || Mi hijo está en cuarto de Educación Primaria.
+la Enseñanza Secundaria Obligatoria || La ESO es la Enseñanza Secundaria Obligatoria. || Terminó la Enseñanza Secundaria Obligatoria con buenas notas.
+el Bachillerato || Después del Bachillerato quiere estudiar medicina. || Estoy en segundo de Bachillerato.
+la formación profesional || Hace un curso de formación profesional de electricidad. || La formación profesional tiene mucha salida.
+la universidad || Mi hijo estudia en la universidad de Alicante. || Entré en la universidad a los dieciocho.
+la carrera || ¿Qué carrera estudiaste?
+el grado || Hice un grado en economía. || El grado dura cuatro años.
+el máster || Estoy haciendo un máster en marketing. || El máster es muy caro.
+el doctorado || Está terminando el doctorado. || Hizo el doctorado en Salamanca.
+licenciado, -a || Es licenciado en derecho. || Estoy licenciada en filología.
+universitario, -a || Hay muchos estudiantes universitarios en la ciudad. || La vida universitaria es muy divertida.
+la escuela pública / privada || Mis hijos van a una escuela pública. || La escuela privada es muy cara.
+la asignatura || Las matemáticas son mi asignatura favorita.
+la materia || Es una materia muy difícil. || Domina la materia.
+la asignatura pendiente || Tengo una asignatura pendiente de primero. || Aprender a nadar es mi asignatura pendiente.
+el curso || El curso empieza en septiembre. || Me he apuntado a un curso de cocina.
+la matrícula || El plazo de matrícula termina el viernes. || La matrícula cuesta mil euros.
+matricularse || Me he matriculado en un curso de español. || ¿Cuándo hay que matricularse?
+solicitar una beca || Voy a solicitar una beca para estudiar fuera. || Para solicitar una beca necesitas buenas notas.
+el intercambio || Hice un intercambio en Alemania. || Busco un intercambio de idiomas.
+hacer prácticas || Hago prácticas en un hospital. || Quiero hacer prácticas en una empresa.
+la secretaría || Pregunta en la secretaría del colegio. || La secretaría abre por la mañana.
+la biblioteca || Estudio en la biblioteca. || La biblioteca cierra a las nueve.
+el laboratorio || Las clases de química son en el laboratorio. || Trabaja en un laboratorio.
+el aula multimedia || La clase de hoy es en el aula multimedia. || El aula multimedia tiene veinte ordenadores.
+el examen escrito / oral || Mañana tengo el examen escrito y el jueves el oral. || El examen oral me da más miedo.
+sacar buena nota || Sacó buena nota en matemáticas. || Para sacar buena nota hay que estudiar.
+sacar mala nota || Saqué mala nota en el examen. || Si sacas mala nota, no hay vacaciones.
+aprobar || Aprobé todo en junio. || ¡He aprobado el carné de conducir!
+suspender || Suspendí física. || Si no estudias, vas a suspender.
+quedar alguna asignatura || Me ha quedado una asignatura para septiembre. || ¿Te ha quedado alguna asignatura?
+repetir curso || Si suspende tres asignaturas, repite curso. || Repetí curso en segundo.
+quedarse en blanco || Cuando me hicieron la pregunta, me quedé en blanco.
+aprender de memoria || Aprendí el poema de memoria. || No hay que aprender todo de memoria.
+enseñar || Mi madre me enseñó a cocinar. || Enseña español a extranjeros.
+corregir || El profesor corrige los exámenes. || Corrígeme si me equivoco.
+recordar || No recuerdo su nombre. || Recuérdame que llame al médico.
+olvidar || He olvidado las llaves. || No olvides comprar pan.
+reflexionar || Tengo que reflexionar antes de decidir. || Reflexiona sobre lo que has hecho.
+sacar conclusiones || No saques conclusiones tan rápido. || De la reunión sacamos varias conclusiones.
+la orquesta || La orquesta toca música de Mozart. || Toca el violín en una orquesta.
+el director, la directora de orquesta || El director de orquesta es muy joven. || La directora de orquesta saludó al público.
+el compositor, la compositora || Falla es un compositor español. || La compositora estrenó su ópera.
+la composición || Es una composición para piano. || Esta composición es muy antigua.
+el instrumento de cuerda || La guitarra es un instrumento de cuerda. || Toca varios instrumentos de cuerda.
+el instrumento de viento || La flauta es un instrumento de viento. || Los instrumentos de viento son difíciles.
+el instrumento de percusión || El tambor es un instrumento de percusión. || Le gustan los instrumentos de percusión.
+tocar un instrumento || Mi hija aprende a tocar un instrumento. || ¿Tocas algún instrumento?
+ensayar || La orquesta ensaya todos los días.
+la letra de una canción || No me sé la letra de la canción. || La letra de esta canción es muy triste.
+el sonido || El sonido del mar me relaja. || El sonido de la tele está muy alto.
+el guitarrista, la guitarrista || Paco de Lucía fue un gran guitarrista. || La guitarrista toca flamenco.
+el pianista, la pianista || El pianista dio un concierto precioso. || Mi hija quiere ser pianista.
+el violinista, la violinista || El violinista toca en el metro. || La violinista es muy joven.
+el violonchelo || El violonchelo tiene un sonido grave. || Toca el violonchelo en la orquesta.
+la flauta || Los niños aprenden a tocar la flauta. || La flauta suena muy dulce.
+el clarinete || Mi hermano toca el clarinete. || El clarinete es de madera.
+el saxofón || Le encanta el jazz con saxofón. || Aprendo a tocar el saxofón.
+la trompeta || La trompeta suena muy fuerte. || Toca la trompeta en una banda.
+el tambor || El niño toca el tambor. || Se oían los tambores en la calle.
+la batería || Toca la batería en un grupo. || La batería hace mucho ruido.
+los palillos || Rompió los palillos en el concierto. || Comemos sushi con palillos.
+soplar || Sopla las velas de la tarta. || Hay que soplar fuerte para tocar la trompeta.
+golpear || El viento golpea la ventana. || No golpees la puerta.
+vibrar || El móvil vibra en el bolsillo. || Las cuerdas vibran al tocarlas.
+el bailarín, la bailarina || Es una bailarina de flamenco. || El bailarín saltó muy alto.
+el arte || Me interesa mucho el arte moderno. || Cocinar es un arte.
+la obra || Las Meninas es una obra de Velázquez. || La obra de teatro empieza a las nueve.
+el pintor, la pintora || Goya es un pintor muy famoso. || La pintora expone en Madrid.
+el escultor, la escultora || El escultor trabaja con mármol. || Es una escultora muy conocida.
+el arquitecto, la arquitecta || Gaudí fue un arquitecto genial. || La arquitecta diseñó el edificio.
+la pintura románica || La pintura románica decora las iglesias. || En el museo hay pintura románica.
+el pintor impresionista || Monet es un pintor impresionista. || Me gustan los pintores impresionistas.
+el estilo realista || Pinta con un estilo realista. || El estilo realista copia la realidad.
+el estilo surrealista || Dalí tiene un estilo surrealista. || El estilo surrealista es muy original.
+abstracto, -a || No entiendo el arte abstracto. || Es un cuadro abstracto.
+la figura || En el cuadro hay tres figuras. || Es una figura de porcelana.
+la exposición || La exposición está abierta hasta junio. || Fuimos a una exposición de fotografía.
+el castillo || Visitamos un castillo medieval. || En el monte hay un castillo.
+el palacio || El Palacio Real está en Madrid. || El palacio tiene jardines preciosos.
+la catedral || La catedral de Murcia es muy bonita. || La catedral tardó siglos en construirse.
+la muralla || Ávila tiene una muralla medieval. || Paseamos por la muralla.
+el puente || El puente cruza el río. || Este fin de semana es puente.
+la mezquita || La mezquita de Córdoba es Patrimonio de la Humanidad. || Visitamos la mezquita por la mañana.
+construir || Están construyendo un hotel. || Construyeron la casa en un año.
+el ladrillo || La casa es de ladrillo. || Se necesitan más ladrillos.
+la madera || La mesa es de madera. || Me gustan los suelos de madera.
+el mármol || El suelo es de mármol. || La estatua es de mármol blanco.

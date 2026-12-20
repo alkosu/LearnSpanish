@@ -41,16 +41,34 @@ def parse_voc(text, src):
         cur['words'].append(w)
     return units
 
+EXTRA = {}
+for f in sorted(SRC.glob('ex_*.txt')):
+    for ln, raw in enumerate(f.read_text(encoding='utf-8').split('\n'), 1):
+        raw = raw.strip()
+        if not raw or raw.startswith('//'): continue
+        parts = [x.strip() for x in raw.split(' || ')]
+        if len(parts) < 2: raise ValueError(f'{f}:{ln}: bad example line: {raw}')
+        EXTRA.setdefault(parts[0], []).extend([x for x in parts[1:] if x])
+used_extra = set()
 course_units = []
 vocab_units = {}
 for f in sorted(SRC.glob('*.voc')):
     for u in parse_voc(f.read_text(encoding='utf-8'), f):
+        for w in u['words']:
+            exs = ([w['ex']] if w.get('ex') else []) + EXTRA.get(w['es'], [])
+            if w['es'] in EXTRA: used_extra.add(w['es'])
+            seen = []
+            for x in exs:
+                if x not in seen: seen.append(x)
+            if seen: w['ex'] = seen[0]; w['exs'] = seen
         ids = [w['es'] for w in u['words']]
         dup = {x for x in ids if ids.count(x) > 1}
         if dup: print('WARN duplicate words in', u['id'], dup)
         (APP / 'data/vocab' / (u['id'] + '.json')).write_text(json.dumps(u, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         vocab_units[u['id']] = u
 
+unk = set(EXTRA) - used_extra
+if unk: print('WARN examples for unknown words:', sorted(unk)[:40], len(unk))
 lessons = json.load(open(APP / 'data/lessons/_index.json'))
 order = json.load(open(SRC / 'order.json'))  # list of unit ids in course order
 L = {l['id']: l for l in lessons}

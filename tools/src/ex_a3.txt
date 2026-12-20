@@ -1,0 +1,403 @@
+el trabajo || Mi trabajo está cerca de casa.
+trabajar || ¿En qué trabajas?
+la profesión || Ser médico es una profesión difícil.
+dedicarse a || Me dedico a la informática.
+el empleo || Es difícil encontrar empleo en verano. || Ha perdido su empleo.
+el puesto de trabajo || La empresa ha creado cien puestos de trabajo. || Mi puesto de trabajo está junto a la ventana.
+la oferta de trabajo || Me han hecho una oferta de trabajo en Madrid.
+el anuncio || He puesto un anuncio para vender el coche.
+el currículum || Actualiza tu currículum.
+la entrevista || La entrevista fue muy bien.
+la experiencia || No tengo experiencia en ventas.
+el horario || ¿Cuál es el horario de la tienda?
+a tiempo completo || Busco un trabajo a tiempo completo.
+a tiempo parcial || Trabajo a tiempo parcial, solo por las mañanas. || Es un contrato a tiempo parcial.
+el sueldo || Me han subido el sueldo.
+el salario || El salario mínimo ha subido. || El salario se paga a final de mes.
+ganar dinero || Quiero ganar dinero para viajar. || Con este trabajo gano poco dinero.
+el dinero || No tengo dinero en efectivo. || El dinero no da la felicidad.
+las vacaciones || ¿Dónde vas de vacaciones?
+el paro || Mi vecino lleva un año en el paro.
+el desempleo || El desempleo ha bajado este año. || La tasa de desempleo es alta.
+desempleado, -a || Está desempleado desde marzo. || Hay muchos jóvenes desempleados.
+jubilado, -a || Muchos jubilados viven en la costa.
+la oficina de empleo || Fui a la oficina de empleo a buscar trabajo. || La oficina de empleo abre a las nueve.
+el jefe, la jefa || Mi jefe está de vacaciones.
+el médico, la médica || Tengo que ir al médico. || La médica me ha recetado unas pastillas.
+el enfermero, la enfermera || La enfermera me tomó la tensión. || Mi hermano es enfermero.
+el profesor, la profesora || Mi profesora de español es de Sevilla. || El profesor explica muy bien.
+el abogado, la abogada || Necesito hablar con un abogado. || Su mujer es abogada.
+el periodista, la periodista || La periodista entrevistó al alcalde. || Quiere ser periodista deportivo.
+el escritor, la escritora || Cervantes es el escritor más famoso de España. || Es una escritora muy conocida.
+el actor, la actriz || Es un actor muy famoso. || La actriz ganó un premio.
+el camarero, la camarera || El camarero es muy rápido. || Trabaja de camarera en verano.
+el cocinero, la cocinera || El cocinero del restaurante es italiano. || Mi abuela era una gran cocinera.
+el dependiente, la dependienta || La dependienta me ayudó a elegir. || El dependiente no sabía el precio.
+el cajero, la cajera || Pague en caja, al cajero. || La cajera me dio mal el cambio.
+el conductor, la conductora || El conductor del autobús es muy amable. || Es una conductora prudente.
+el taxista, la taxista || El taxista conoce todas las calles. || Pregunta al taxista cuánto cuesta.
+el policía, la policía || Un policía me ayudó a encontrar la calle. || Llama a la policía.
+el bombero, la bombera || Los bomberos apagaron el fuego. || Mi hijo quiere ser bombero.
+el mecánico, la mecánica || El mecánico arregló el coche en un día. || Llevo el coche al mecánico.
+el fontanero, la fontanera || El fontanero viene mañana a las diez.
+el albañil || El albañil está arreglando la pared. || Los albañiles empiezan temprano.
+el obrero, la obrera || Los obreros trabajan en la obra. || Mi abuelo era obrero en una fábrica.
+el jardinero, la jardinera || El jardinero corta el césped cada semana. || La jardinera cuida las plantas del hotel.
+el peluquero, la peluquera || Mi peluquera es muy buena. || El peluquero me cortó demasiado el pelo.
+el veterinario, la veterinaria || Llevo al perro al veterinario. || La veterinaria le puso una vacuna al gato.
+el administrativo, la administrativa || Trabaja de administrativa en un hospital. || El administrativo prepara las facturas.
+el ejecutivo, la ejecutiva || Es un ejecutivo de una empresa grande. || La ejecutiva viaja mucho.
+la cabeza || Me duele mucho la cabeza.
+la cara || Lávate la cara. || Tiene una cara muy simpática.
+el pelo || Tengo el pelo muy largo. || Mañana voy a cortarme el pelo.
+el ojo || Tengo algo en el ojo.
+la nariz || Me sangra la nariz. || Tiene la nariz grande.
+la boca || Abre la boca, por favor. || No hables con la boca llena.
+los labios || Tengo los labios secos. || Se pinta los labios de rojo.
+el diente || Me duele un diente. || Lávate los dientes.
+la oreja || El niño tiene las orejas grandes. || Lleva un pendiente en la oreja.
+el cuello || Me duele el cuello. || Ponte la bufanda en el cuello.
+la espalda || Llevo la mochila a la espalda.
+el brazo || Me he roto el brazo. || Levanta el brazo.
+la mano || Dame la mano para cruzar. || Lávate las manos.
+el dedo || Me corté el dedo. || Tengo diez dedos en las manos.
+la pierna || Me duele la pierna derecha. || Tiene las piernas muy largas.
+el pie || Me duelen los pies de tanto caminar.
+la piel || Tengo la piel muy seca. || Usa crema para proteger la piel.
+la barba || Mi marido lleva barba. || Se afeitó la barba.
+ducharse || Me ducho con agua caliente. || Después del gimnasio me ducho.
+bañarse || Nos bañamos en el mar. || Los niños se bañan por la noche.
+lavarse el pelo || ¿Cada cuánto te lavas el pelo?
+lavarse los dientes || Lávate los dientes antes de dormir. || Me lavo los dientes tres veces al día.
+cepillarse los dientes || Hay que cepillarse los dientes después de comer. || Cepíllate bien los dientes.
+el cepillo de dientes || He olvidado el cepillo de dientes. || Cambia el cepillo de dientes cada tres meses.
+la pasta de dientes || Se ha acabado la pasta de dientes. || Esta pasta de dientes es de menta.
+peinarse || Péinate antes de salir. || Mi hija se peina sola.
+el peine || ¿Dónde está el peine? || Llevo un peine en el bolso.
+secarse el pelo || Me seco el pelo con secador. || Sécate el pelo, que te vas a resfriar.
+el secador || El secador está en el baño. || El hotel tiene secador.
+afeitarse || Me afeito con maquinilla eléctrica.
+la maquinilla de afeitar || Compré una maquinilla de afeitar nueva. || La maquinilla de afeitar no corta bien.
+el jabón || Lávate las manos con jabón. || Este jabón huele muy bien.
+el gel || El gel de ducha está casi vacío. || Usa gel para el pelo.
+el champú || Este champú es para pelo seco. || No queda champú.
+la esponja || Lávate con la esponja. || La esponja está mojada.
+la crema || Ponte crema para el sol. || Esta crema es para las manos.
+la colonia || Me encanta tu colonia. || Le regalé una colonia a mi padre.
+el desodorante || No olvides el desodorante. || Compré un desodorante sin alcohol.
+las tijeras || Pásame las tijeras, por favor. || Corta el papel con tijeras.
+cuidarse || Cuídate mucho.
+el centro de salud || El centro de salud abre a las ocho.
+el hospital || Mi abuelo está en el hospital. || El hospital está a diez minutos.
+las urgencias || Fuimos a urgencias a las tres de la mañana.
+la ambulancia || La ambulancia llegó en diez minutos.
+la farmacia || ¿Hay una farmacia de guardia cerca? || Compra las pastillas en la farmacia.
+la consulta || El médico pasa consulta por la mañana. || Espere fuera de la consulta.
+la sala de espera || La sala de espera está llena. || Siéntese en la sala de espera.
+pedir cita || He pedido cita por internet.
+la cita || ¿A qué hora es tu cita con el dentista?
+el paciente, la paciente || El médico tiene muchos pacientes. || La paciente está mejor.
+examinar || El médico me examinó la garganta.
+la camilla || Túmbese en la camilla, por favor. || Lo llevaron en camilla.
+encontrarse bien / mal || ¿Te encuentras bien?
+sentirse bien / mal || Hoy me siento mal, me quedo en casa. || Después del descanso me siento bien.
+enfermo, -a || Mi hijo está enfermo y no va al colegio.
+sano, -a || Comer fruta es muy sano.
+cansado, -a || Estoy muy cansado después del viaje. || Tienes cara de cansada.
+doler || ¿Te duele mucho?
+el dolor || Tengo un dolor fuerte en la espalda.
+la enfermedad || Es una enfermedad muy rara. || La gripe es una enfermedad común.
+la gripe || Este invierno toda la familia ha tenido gripe.
+la fiebre || Tengo fiebre y dolor de cabeza.
+la tos || Tengo mucha tos por la noche. || Este jarabe es para la tos.
+la garganta || Me duele la garganta. || Tengo la garganta irritada.
+el estómago || Me duele el estómago. || No comas con el estómago vacío.
+el oído || Oigo mal por el oído izquierdo.
+la infección || Tiene una infección de oído. || Los antibióticos curan la infección.
+la alergia || En primavera tengo alergia.
+alérgico, -a || Mi hija es alérgica a los frutos secos.
+grave || El accidente no fue grave.
+la sangre || Me han sacado sangre. || No me gusta ver la sangre.
+el análisis de sangre || Mañana me hacen un análisis de sangre. || Para el análisis de sangre hay que ir en ayunas.
+la temperatura || Tiene la temperatura un poco alta. || ¿Qué temperatura hace hoy?
+el termómetro || Ponte el termómetro. || El termómetro marca 38 grados.
+tomar la temperatura || La enfermera me tomó la temperatura. || Voy a tomarte la temperatura.
+la tensión alta / baja || Mi padre tiene la tensión alta. || Con el calor tengo la tensión baja.
+tomar la tensión || En la farmacia te toman la tensión. || Me tomo la tensión cada mañana.
+recetar || El médico me ha recetado un jarabe.
+la receta || Sin receta no te dan antibióticos. || El médico me hizo una receta.
+el medicamento || Tómate el medicamento después de comer. || Este medicamento es muy fuerte.
+la medicina || Mi hija estudia medicina. || ¿Te has tomado la medicina?
+la pastilla || Tómate una pastilla cada ocho horas.
+el antibiótico || El antibiótico se toma durante siete días. || No tomes antibióticos sin receta.
+el alcohol || Limpia la herida con alcohol. || No bebo alcohol.
+el tiempo || ¿Qué tiempo hace en Moscú?
+hace buen tiempo || Hoy hace buen tiempo para ir a la playa.
+hace mal tiempo || Hace mal tiempo, mejor nos quedamos en casa. || En invierno hace mal tiempo en el norte.
+hace calor || ¡Qué calor hace hoy!
+hace frío || Hace frío, ponte el abrigo. || En Moscú hace mucho frío en invierno.
+el sol || Hoy hace mucho sol.
+llover || Está lloviendo mucho.
+la lluvia || La lluvia es buena para el campo. || Con la lluvia hay mucho tráfico.
+nevar || Nunca nieva en Torrevieja.
+la nieve || Los niños juegan con la nieve. || La montaña está cubierta de nieve.
+el viento || El viento es muy fuerte hoy.
+la nube || Hay muchas nubes en el cielo. || Una nube tapó el sol.
+nublado, -a || Hoy está nublado.
+el cielo despejado || Hoy el cielo está despejado. || Con el cielo despejado se ven las estrellas.
+el cielo cubierto || Con el cielo cubierto no hace calor. || Mañana tendremos el cielo cubierto.
+la niebla || Hay niebla en la autopista. || Con niebla hay que conducir despacio.
+la tormenta || Anoche hubo una tormenta muy fuerte. || Se acerca una tormenta.
+el relámpago || Vi un relámpago en el cielo. || Después del relámpago se oye el trueno.
+el arco iris || Después de la lluvia salió un arco iris. || El arco iris tiene siete colores.
+el hielo || Pon hielo en la bebida. || Cuidado, hay hielo en la carretera.
+helar || Esta noche puede helar.
+la temperatura || La temperatura máxima será de 30 grados. || Hoy han bajado las temperaturas.
+subir la temperatura || Mañana va a subir la temperatura. || En verano sube mucho la temperatura.
+bajar la temperatura || Por la noche baja la temperatura. || Baja la temperatura del aire acondicionado.
+templado, -a || El clima de la costa es templado. || Prefiero el agua templada.
+variable || El tiempo es muy variable en primavera. || Hoy tendremos tiempo variable.
+la estación || ¿Cuál es tu estación favorita? || El año tiene cuatro estaciones.
+la primavera || En primavera hay flores por todas partes. || La primavera empieza en marzo.
+el verano || En verano vamos a la playa. || El verano en España es muy caluroso.
+el otoño || En otoño caen las hojas. || Me gusta el otoño.
+el invierno || En invierno hace frío. || Este invierno ha llovido poco.
+la luna || Esta noche hay luna llena. || La luna se ve desde la ventana.
+la estrella || En el campo se ven muchas estrellas. || Es una estrella del cine.
+la Tierra || La Tierra gira alrededor del Sol. || Hay que cuidar la Tierra.
+el planeta || Marte es un planeta rojo. || Tenemos que proteger el planeta.
+el hemisferio norte || España está en el hemisferio norte. || En el hemisferio norte el verano es en julio.
+el ecuador || Ecuador está en el ecuador. || Cerca del ecuador siempre hace calor.
+el país || ¿De qué país eres? || España es un país muy turístico.
+la región || Murcia es una región muy agrícola. || ¿Qué región de Rusia conoces?
+la zona || Vivo en una zona tranquila. || Es una zona peatonal.
+el paisaje || El paisaje es precioso. || Me gusta el paisaje de montaña.
+la montaña || Los domingos vamos a la montaña.
+la cordillera || Los Pirineos son una cordillera. || La cordillera separa España de Francia.
+el valle || El pueblo está en un valle. || Desde aquí se ve todo el valle.
+el volcán || En Canarias hay volcanes. || El volcán entró en erupción.
+el bosque || Paseamos por el bosque. || En el bosque hay muchos árboles.
+el río || El río Ebro es muy largo. || Nos bañamos en el río.
+el lago || Hay un lago cerca del pueblo. || El lago está helado.
+el mar || Me encanta nadar en el mar.
+el océano || El océano Atlántico es enorme. || Cruzamos el océano en barco.
+la ola || Hoy hay olas grandes. || Los niños saltan las olas.
+la playa || Vamos a la playa esta tarde. || La playa está llena de gente.
+la costa || La costa mediterránea es muy turística.
+la isla || Mallorca es una isla. || Pasamos las vacaciones en una isla.
+el desierto || En el desierto llueve muy poco. || Almería tiene un desierto.
+el continente || Europa es un continente pequeño. || ¿Cuántos continentes hay?
+el norte || En el norte de España llueve mucho. || Vivo al norte de la ciudad.
+el sur || El sur de España es muy caluroso. || Andalucía está en el sur.
+el este || El sol sale por el este. || Valencia está en el este de España.
+el oeste || El sol se pone por el oeste. || Portugal está al oeste de España.
+el interior || En el interior de España los inviernos son fríos.
+húmedo, -a || La ropa todavía está húmeda.
+seco, -a || El clima de Murcia es seco. || La ropa ya está seca.
+el árbol || Hay un árbol enorme en el jardín. || Los niños suben al árbol.
+la planta || Riego las plantas cada día. || Tengo muchas plantas en la terraza.
+la flor || Le regalé flores a mi mujer. || Esta flor huele muy bien.
+la hoja || En otoño caen las hojas. || Escribe en una hoja de papel.
+regar || Riega las plantas por la tarde.
+el perro, la perra || Tengo un perro muy cariñoso. || Saco a la perra dos veces al día.
+el gato, la gata || El gato duerme en la cama. || Mi gata tiene tres gatitos.
+el pájaro || Los pájaros cantan por la mañana. || Hay un pájaro en la ventana.
+el pez || Mi hijo tiene un pez rojo. || En el río hay muchos peces.
+el caballo || Mi hija monta a caballo. || El caballo corre muy rápido.
+la vaca || Las vacas dan leche. || Hay vacas en el prado.
+el cerdo || El cerdo es un animal inteligente. || En la granja hay cerdos.
+la gallina || Las gallinas ponen huevos. || Tenemos gallinas en el jardín.
+el gallo || El gallo canta por la mañana. || Me despierta el gallo del vecino.
+el loro || El loro habla mucho. || Mi abuela tiene un loro.
+la araña || Hay una araña en el techo. || Me dan miedo las arañas.
+la mosca || Hay muchas moscas en verano. || Cierra la ventana, entran moscas.
+el mosquito || Me ha picado un mosquito. || Por la noche hay mosquitos.
+la granja || Los niños visitan una granja. || Mi tío tiene una granja.
+el coche || El coche está en el garaje.
+el autobús || Voy al trabajo en autobús. || El autobús llega con retraso.
+el metro || El metro es más rápido que el autobús. || Cojo el metro cada día.
+el tren || El tren sale a las ocho. || Viajamos en tren a Madrid.
+el avión || El avión llega a las seis. || Me da miedo el avión.
+el barco || Fuimos a Mallorca en barco. || El barco sale del puerto.
+la moto || Mi hijo quiere una moto. || Voy a trabajar en moto.
+la bicicleta || Voy en bicicleta por la playa. || Me robaron la bicicleta.
+el taxi || Cogemos un taxi al aeropuerto. || Llama a un taxi, por favor.
+a pie || El colegio está cerca, vamos a pie.
+el viaje || El viaje dura dos horas.
+el billete || He comprado los billetes por internet.
+el billete de ida y vuelta || Un billete de ida y vuelta a Valencia, por favor. || El billete de ida y vuelta es más barato.
+la taquilla || Compra las entradas en la taquilla. || La taquilla abre a las diez.
+la estación de tren || La estación de tren está en el centro. || Te recojo en la estación de tren.
+el andén || El tren sale del andén tres. || Espérame en el andén.
+la vía || El tren llega por la vía dos. || No cruces la vía.
+el aeropuerto || Llegamos al aeropuerto con tiempo. || El aeropuerto de Alicante está cerca.
+la terminal || Nuestro vuelo sale de la terminal 2. || La terminal está llena de gente.
+facturar || ¿Puedo facturar esta maleta?
+el mostrador de facturación || El mostrador de facturación abre dos horas antes. || Hay cola en el mostrador de facturación.
+la tarjeta de embarque || Tengo la tarjeta de embarque en el móvil. || Enseñe la tarjeta de embarque, por favor.
+la puerta de embarque || La puerta de embarque es la B12. || Han cambiado la puerta de embarque.
+embarcar || Los pasajeros ya pueden embarcar. || Embarcamos a las siete.
+el control de seguridad || En el control de seguridad hay mucha cola. || Pasamos el control de seguridad.
+el pasaporte || No olvides el pasaporte. || Mi pasaporte caduca este año.
+el equipaje || ¿Cuánto equipaje lleva? || Han perdido mi equipaje.
+el equipaje de mano || Solo llevo equipaje de mano. || El equipaje de mano no puede pesar más de diez kilos.
+la maleta || La maleta pesa mucho. || Todavía no he hecho la maleta.
+recoger el equipaje || Recogemos el equipaje en la cinta cinco. || Tardamos una hora en recoger el equipaje.
+la consigna || Dejamos las maletas en la consigna. || La consigna está en la estación.
+el carrito || Coge un carrito para las maletas. || El carrito del supermercado está roto.
+el vuelo || El vuelo dura cinco horas. || Han cancelado el vuelo.
+despegar || El avión despega a las diez. || Ya hemos despegado.
+aterrizar || Vamos a aterrizar en diez minutos. || El avión aterrizó sin problemas.
+el retraso || Perdón por el retraso.
+la salida || La salida del tren es a las nueve. || ¿Dónde está la salida?
+la llegada || La llegada está prevista a las doce. || Te espero en llegadas.
+el destino || ¿Cuál es el destino de este tren? || Llegamos a nuestro destino.
+el trayecto || El trayecto dura media hora. || En el trayecto leo un libro.
+durar || La película dura dos horas.
+el pasajero, la pasajera || Los pasajeros esperan en la puerta. || Una pasajera se puso enferma.
+el piloto || El piloto nos dio la bienvenida. || Mi primo es piloto.
+el auxiliar de vuelo || El auxiliar de vuelo nos trajo agua. || Trabaja como auxiliar de vuelo.
+la azafata || La azafata explica las normas de seguridad. || Pide una manta a la azafata.
+la tripulación || La tripulación es muy amable. || La tripulación está formada por seis personas.
+el asiento || Mi asiento es el 14C. || Este asiento está ocupado.
+la ventanilla || Prefiero ir en ventanilla.
+el cinturón de seguridad || Abróchense el cinturón de seguridad. || Es obligatorio llevar el cinturón de seguridad.
+abrocharse el cinturón || Abróchate el cinturón, vamos a salir. || Por favor, abróchense el cinturón.
+la salida de emergencia || La salida de emergencia está al fondo. || No bloquee la salida de emergencia.
+el revisor, la revisora || El revisor pide los billetes. || La revisora nos ayudó con las maletas.
+el puerto || El barco llega al puerto a las seis. || Paseamos por el puerto.
+la gasolina || La gasolina está muy cara. || Tengo que poner gasolina.
+contaminar || Los coches contaminan mucho. || No hay que contaminar el mar.
+el hotel || El hotel está cerca de la playa. || ¿En qué hotel os alojáis?
+alojarse || Nos alojamos en un hotel del centro.
+la reserva || Tengo una reserva a nombre de Kosulin. || ¿Puedo cambiar la reserva?
+hacer una reserva || Quiero hacer una reserva para dos noches. || He hecho una reserva por internet.
+reservar una habitación || Quiero reservar una habitación doble. || Reservamos una habitación con vistas al mar.
+cancelar una reserva || ¿Puedo cancelar la reserva sin pagar? || Tuve que cancelar la reserva.
+anular una reserva || Quiero anular mi reserva. || Si anula la reserva, le devolvemos el dinero.
+la cancelación || La cancelación es gratuita. || La cancelación debe hacerse con dos días de antelación.
+la habitación || La habitación es muy grande. || Mi habitación está en el tercer piso.
+la habitación individual || Una habitación individual, por favor. || La habitación individual es más cara.
+la habitación doble || Reservé una habitación doble. || ¿Cuánto cuesta la habitación doble?
+la cama de matrimonio || La habitación tiene cama de matrimonio. || Prefiero una cama de matrimonio.
+la cama individual || Necesitamos dos camas individuales. || La cama individual es pequeña.
+alojamiento y desayuno || El precio incluye alojamiento y desayuno. || Reservamos alojamiento y desayuno.
+media pensión || Con media pensión tienes desayuno y cena. || Hemos cogido media pensión.
+pensión completa || La pensión completa incluye las tres comidas. || ¿Cuánto cuesta la pensión completa?
+la recepción || Pregunta en la recepción. || La recepción está abierta 24 horas.
+el recepcionista, la recepcionista || El recepcionista nos dio la llave. || La recepcionista habla ruso.
+el mostrador || Deje la llave en el mostrador. || Hay cola en el mostrador.
+la llave || He perdido la llave de la habitación. || ¿Dónde están las llaves del coche?
+el botones || El botones subió las maletas. || Dale una propina al botones.
+el ascensor || El ascensor está al fondo. || Subimos en ascensor.
+el aire acondicionado || El aire acondicionado no funciona. || Pon el aire acondicionado, hace calor.
+el servicio de habitaciones || Pedimos la cena al servicio de habitaciones. || El servicio de habitaciones funciona hasta las doce.
+el aparcamiento || El hotel tiene aparcamiento gratuito. || No hay aparcamiento en el centro.
+gratis || La entrada es gratis para niños.
+gratuito, -a || El aparcamiento es gratuito. || La entrada al museo es gratuita los domingos.
+el suplemento || Hay un suplemento por el desayuno. || La cama extra tiene un suplemento.
+la temporada alta / baja || En temporada alta los hoteles son caros. || Viajamos en temporada baja.
+en efectivo || Prefiero pagar en efectivo.
+la tarjeta de crédito || ¿Puedo pagar con tarjeta de crédito? || He perdido la tarjeta de crédito.
+hacer turismo || Este fin de semana vamos a hacer turismo por Granada. || Me gusta hacer turismo en primavera.
+el turismo || El turismo es muy importante en España. || Vive del turismo.
+el tiempo libre || En mi tiempo libre leo y paseo.
+quedar con gente || Me gusta quedar con gente los fines de semana.
+ir de compras || Los sábados vamos de compras. || ¿Vamos de compras al centro?
+la excursión || Mañana hacemos una excursión a la montaña. || La excursión dura todo el día.
+el cine || ¿Vamos al cine esta noche? || El cine está en el centro comercial.
+la película || Hemos visto una película muy buena. || ¿A qué hora empieza la película?
+el teatro || Vamos al teatro el sábado. || El teatro está lleno.
+la obra de teatro || La obra de teatro dura dos horas. || Mi grupo prepara una obra de teatro.
+el museo || El museo cierra los lunes. || Visitamos el museo del Prado.
+la exposición || Hay una exposición de Picasso. || La exposición es gratuita.
+el concierto || El concierto empieza a las nueve. || Fuimos a un concierto de jazz.
+la música || Me gusta la música clásica. || Pon un poco de música.
+el grupo de rock || Mi hijo toca en un grupo de rock. || Es mi grupo de rock favorito.
+la canción || Esta canción me encanta. || Cantamos una canción juntos.
+cantar || Mi hija canta en un coro. || Canta muy bien.
+el cantante, la cantante || Es un cantante muy famoso. || La cantante dio un concierto en Murcia.
+bailar || ¿Bailamos? || Me encanta bailar salsa.
+la discoteca || Los jóvenes van a la discoteca. || La discoteca abre a medianoche.
+tocar un instrumento || ¿Sabes tocar algún instrumento? || Mi hijo aprende a tocar un instrumento.
+el piano || Toco el piano desde niño. || Hay un piano en el salón.
+el violín || Mi hija toca el violín. || El violín suena muy bonito.
+la guitarra || Aprendo a tocar la guitarra. || Esta guitarra es española.
+la ópera || Fuimos a la ópera en Valencia. || No me gusta mucho la ópera.
+el musical || Vimos un musical en Madrid. || El musical tiene canciones muy bonitas.
+el circo || Los niños quieren ir al circo. || El circo llega a la ciudad.
+el parque de atracciones || El parque de atracciones está abierto en verano. || Llevamos a los niños al parque de atracciones.
+el zoo || Fuimos al zoo a ver los elefantes. || El zoo está cerca del parque.
+leer || Me gusta leer en la playa. || Mi hijo lee muy bien.
+la novela || Estoy leyendo una novela policíaca. || Es una novela muy larga.
+la poesía || Me gusta la poesía de Lorca. || Escribe poesía.
+la literatura || La literatura española es muy rica. || Estudió literatura en la universidad.
+el director, la directora || El director de la película es español. || La directora del colegio es muy simpática.
+el deporte || ¿Qué deporte practicas? || El deporte es bueno para la salud.
+hacer deporte || Intento hacer deporte cada día. || Hacer deporte me relaja.
+practicar || Practico natación dos veces por semana. || Practica español con sus vecinos.
+el deportista, la deportista || Es un deportista profesional. || Mi hija es muy deportista.
+estar en forma || Corro para estar en forma. || Mi padre está en forma.
+el ejercicio físico || El ejercicio físico es muy importante. || Hago ejercicio físico por la mañana.
+entrenar || El equipo entrena los martes. || Entreno en el gimnasio.
+el polideportivo || Juego al tenis en el polideportivo. || El polideportivo tiene piscina.
+jugar || Los niños juegan en el parque. || ¿Jugamos al fútbol?
+el jugador, la jugadora || Es el mejor jugador del equipo. || La jugadora marcó dos goles.
+ganar || Nuestro equipo ganó el partido. || ¿Quién ha ganado?
+perder || Perdimos el partido tres a uno. || No me gusta perder.
+el fútbol || El fútbol es muy popular en España. || Mi hijo juega al fútbol.
+el futbolista, la futbolista || Quiere ser futbolista. || Es una futbolista muy famosa.
+el campo de fútbol || El campo de fútbol está detrás del colegio. || Hay un campo de fútbol en el barrio.
+la portería || El balón entró en la portería. || El portero defiende la portería.
+el balón || Pásame el balón. || El balón es nuevo.
+la pelota || Los niños juegan con la pelota. || La pelota cayó al agua.
+el baloncesto || Mi hija juega al baloncesto. || El baloncesto es mi deporte favorito.
+la canasta || Metió una canasta desde lejos. || La canasta está muy alta.
+la cancha || Jugamos en la cancha del colegio. || La cancha de tenis está ocupada.
+el tenis || Juego al tenis los sábados. || Nadal es un campeón de tenis.
+el tenista, la tenista || Es un tenista muy bueno. || La tenista ganó el torneo.
+la raqueta || Necesito una raqueta nueva. || La raqueta está rota.
+la natación || La natación es un deporte muy completo. || Mi hijo va a clases de natación.
+nadar || Nado en el mar todas las mañanas. || ¿Sabes nadar?
+el nadador, la nadadora || Es un nadador olímpico. || La nadadora ganó una medalla.
+la piscina || Nadamos en la piscina municipal. || La piscina está muy fría.
+el ciclismo || El ciclismo es muy popular en España. || Veo el ciclismo en la tele.
+el ciclista, la ciclista || Hay muchos ciclistas en la carretera. || La ciclista ganó la etapa.
+montar en bici || Me gusta montar en bici por el campo. || Mi hijo aprendió a montar en bici.
+correr || Corro cinco kilómetros cada día. || No corras, hay tiempo.
+caminar || Caminamos una hora por la playa. || Caminar es bueno para la salud.
+el senderismo || El senderismo es mi afición. || Hacemos senderismo los domingos.
+hacer senderismo || Me encanta hacer senderismo por la montaña. || Vamos a hacer senderismo en Sierra Nevada.
+el atletismo || Mi hijo hace atletismo. || El atletismo es un deporte olímpico.
+el esquí || El esquí es un deporte caro. || Practico esquí en invierno.
+esquiar || Aprendimos a esquiar en Sierra Nevada. || ¿Sabes esquiar?
+el béisbol || El béisbol es muy popular en Cuba. || Nunca he jugado al béisbol.
+navegar || Navego por internet todos los días.
+la página web || La página web de la empresa es nueva. || Busca la información en la página web.
+la dirección de correo electrónico || ¿Me das tu dirección de correo electrónico? || He cambiado mi dirección de correo electrónico.
+la arroba || La arroba se escribe con Alt Gr y 2. || Mi correo es alexey arroba gmail punto com.
+el punto || Escribe punto com al final. || Pon un punto al final de la frase.
+el guion bajo || Mi usuario lleva un guion bajo. || Escribe guion bajo entre las palabras.
+el mensaje || Te he mandado un mensaje. || Tienes un mensaje nuevo.
+enviar un mensaje || Envíame un mensaje cuando llegues. || Voy a enviar un mensaje a mi madre.
+recibir un mensaje || He recibido un mensaje del banco. || ¿Has recibido mi mensaje?
+chatear || Mi hijo chatea con sus amigos. || Chateamos por la noche.
+el foro || Pregunté en un foro de internet. || Hay un foro para estudiantes de español.
+la red || No hay red en el pueblo. || Las redes sociales son muy populares.
+el virus || El ordenador tiene un virus. || Hay un virus de gripe.
+el antivirus || Instala un antivirus. || El antivirus encontró un problema.
+el teléfono móvil || Apaga el teléfono móvil en el cine. || Me he dejado el teléfono móvil en casa.
+el teléfono fijo || Ya no tenemos teléfono fijo. || Llámame al teléfono fijo.
+llamar por teléfono || Te llamo por teléfono esta noche. || Llama por teléfono al restaurante.
+la llamada || Tienes una llamada perdida. || La llamada se cortó.
+hacer una llamada || Tengo que hacer una llamada. || ¿Puedo hacer una llamada desde aquí?
+marcar un número || Marca el número sin el prefijo. || Marqué un número equivocado.
+el número equivocado || Perdone, se ha equivocado de número... es un número equivocado.
+descolgar || Descuelga el teléfono, está sonando. || Nadie descuelga.
+colgar || Cuelga el abrigo en el perchero.
+comunicar || Llamé a la tienda, pero comunicaba.
+la línea ocupada || La línea está ocupada. || Siempre da línea ocupada.
+dejar un mensaje || Puede dejar un mensaje después de la señal. || Le dejé un mensaje en el contestador.
+el teléfono estropeado || No puedo llamar, tengo el teléfono estropeado. || Llevo el teléfono estropeado a arreglar.
+el teléfono público || Ya casi no hay teléfonos públicos. || Llamé desde un teléfono público.
+alojarse || Nos alojamos en casa de unos amigos.

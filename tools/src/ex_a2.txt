@@ -1,0 +1,364 @@
+la casa || Mañana estoy todo el día en casa.
+el piso || El piso tiene dos dormitorios y un baño.
+el apartamento || El apartamento está a cinco minutos de la playa.
+el chalé || Queremos comprar un chalé con piscina.
+el ático || Vivimos en un ático con mucha luz.
+el dúplex || El dúplex tiene dos plantas. || Compraron un dúplex en las afueras.
+vivir || ¿Dónde vives?
+alquilar || ¿Se alquila este piso?
+el alquiler || Pagamos el alquiler el día uno.
+compartir piso || Es más barato compartir piso.
+mudarse de casa || Nos mudamos de casa el mes que viene.
+amueblado, -a || Busco un apartamento amueblado.
+exterior || Prefiero una habitación exterior.
+el ascensor || El ascensor no funciona, sube por la escalera.
+la calefacción || La calefacción está muy alta.
+la puerta || Llaman a la puerta.
+la ventana || Desde la ventana se ve el mar.
+la pared || Vamos a pintar las paredes de azul.
+el pasillo || Los niños corren por el pasillo.
+el recibidor || El recibidor es pequeño.
+el salón comedor || Comemos en el salón comedor.
+el comedor || El comedor tiene una mesa grande.
+la cocina || Me gusta desayunar en la cocina.
+el dormitorio || El dormitorio da al jardín.
+el cuarto de baño || El cuarto de baño está ocupado.
+el baño || El baño está al final del pasillo.
+el despacho || Mi marido trabaja en el despacho.
+el trastero || Guarda las maletas en el trastero.
+el garaje || El garaje está lleno de cajas.
+la plaza de garaje || Alquilo una plaza de garaje cerca de casa.
+la terraza || En verano cenamos en la terraza.
+el porche || Tomamos café en el porche. || La casa tiene un porche grande.
+el jardín || Los niños juegan en el jardín.
+la piscina || En verano me baño en la piscina.
+la chimenea || La chimenea calienta toda la casa.
+las vistas al mar || Pagamos más por las vistas al mar.
+el sofá || El gato duerme en el sofá.
+el sillón || Mi padre lee en su sillón.
+el cojín || Pon el cojín en el sofá.
+la alfombra || La alfombra está sucia.
+el cuadro || Hay un cuadro en la pared del salón.
+la estantería || La estantería está llena de libros.
+el mueble || Necesitamos muebles para el salón.
+la lámpara || La lámpara está encima de la mesa.
+la luz || No hay luz en el pasillo.
+encender la luz || Enciende la luz, por favor.
+apagar la luz || No olvides apagar la luz.
+la televisión || ¿Qué hay en la televisión esta noche?
+el televisor || El televisor está en el salón.
+el equipo de música || El equipo de música es muy viejo. || Pon música en el equipo de música.
+la radio || Pon la radio, hay noticias.
+el suelo || No dejes la ropa en el suelo.
+el techo || Hay una mancha en el techo.
+sentarse || ¿Dónde me siento?
+la cama || Los niños ya están en la cama.
+el colchón || Este colchón es muy duro.
+la almohada || Necesito otra almohada.
+la sábana || Las sábanas están en el armario.
+cambiar las sábanas || Cambio las sábanas cada semana. || Hoy toca cambiar las sábanas.
+la manta || Dame una manta, tengo frío.
+el edredón || El edredón es muy calentito.
+el armario || Mi armario está lleno de ropa.
+la cómoda || Los calcetines están en la cómoda. || Compramos una cómoda antigua.
+el cajón || Busca las tijeras en el cajón.
+la mesilla de noche || Dejo el libro en la mesilla de noche.
+el despertador || El despertador suena a las siete.
+poner el despertador || Pon el despertador a las seis. || Olvidé poner el despertador.
+la cortina || Las cortinas son nuevas.
+correr las cortinas || Corre las cortinas, que entra mucho sol. || Corre las cortinas, es de día.
+la persiana || Sube la persiana, por favor.
+dormir || ¿Has dormido bien?
+cocinar || Mi marido cocina muy bien.
+calentar || Voy a calentar la sopa.
+la nevera || La nevera está vacía.
+el frigorífico || Guarda la leche en el frigorífico.
+el horno || Pon la pizza en el horno.
+el microondas || Calienta la leche en el microondas. || El microondas está roto.
+el fregadero || Deja los vasos en el fregadero.
+el grifo || El grifo gotea.
+fregar || ¿Quién friega hoy los platos?
+el lavavajillas || El lavavajillas está lleno.
+el lavaplatos || Mete los vasos en el lavaplatos. || El lavaplatos hace mucho ruido.
+la lavadora || La lavadora no funciona.
+poner la lavadora || Voy a poner la lavadora. || Pon la lavadora con agua fría.
+lavar || Lava la fruta antes de comerla.
+conservar || Conserve el producto en la nevera.
+la ducha || Me doy una ducha y salimos.
+la bañera || La bañera está llena de agua.
+el lavabo || El lavabo está atascado.
+el espejo || Hay un espejo grande en el baño.
+el inodoro || El inodoro está roto. || Limpia el inodoro, por favor.
+el váter || ¿Dónde está el váter? || El váter está al fondo.
+tirar de la cadena || No olvides tirar de la cadena. || Tira de la cadena, por favor.
+el papel higiénico || Compra papel higiénico, por favor.
+la toalla || Las toallas limpias están en el armario.
+la cortina de baño || La cortina de baño es azul. || Hay que cambiar la cortina de baño.
+la báscula || La báscula está en el baño.
+pesarse || No me gusta pesarme.
+lavarse || Lávate las manos antes de comer.
+secarse || Sécate bien el pelo.
+el pan || Este pan está muy rico.
+la barra de pan || Compra dos barras de pan.
+la leche || No queda leche.
+la botella de leche || Una botella de leche, por favor. || La botella de leche está en la nevera.
+el huevo || Quiero dos huevos fritos.
+la docena de huevos || Media docena de huevos, por favor.
+el queso || Un bocadillo de queso, por favor.
+el queso fresco || Me gusta el queso fresco con miel. || Compra queso fresco para la ensalada.
+el jamón serrano || Un bocadillo de jamón serrano.
+la loncha || Pon dos lonchas de queso en el pan.
+la salchicha || Hoy cenamos salchichas con patatas.
+el paquete || Compra un paquete de arroz.
+la carne || Esta carne está muy buena.
+la ternera || Hoy comemos ternera con verduras.
+el filete || Quiero el filete muy hecho.
+el cerdo || No como cerdo.
+el cordero || El cordero asado es típico de Castilla.
+el pollo || Hoy hay pollo para comer.
+el pescado || Prefiero el pescado a la carne.
+la merluza || La merluza está muy fresca.
+el atún || Una ensalada con atún, por favor.
+la sardina || Las sardinas a la plancha están riquísimas.
+el salmón || El salmón tiene mucho omega 3.
+la gamba || Pedimos una ración de gambas.
+la fruta || De postre, fruta.
+la manzana || Me como una manzana cada día.
+la naranja || Un zumo de naranja, por favor.
+el plátano || Los plátanos de Canarias son muy dulces.
+la pera || Me gusta la pera madura. || Un kilo de peras, por favor.
+la fresa || Las fresas de Huelva son famosas.
+el melón || ¿Este melón está maduro?
+la sandía || La sandía es muy refrescante.
+la piña || La piña está muy dulce. || De postre hay piña.
+la verdura || Los niños no quieren comer verdura.
+la patata || Quiero patatas fritas.
+el tomate || Pan con tomate y aceite.
+la lechuga || Lava bien la lechuga. || Una ensalada de lechuga y tomate.
+la cebolla || La tortilla con cebolla está más rica.
+el ajo || Las gambas al ajillo llevan mucho ajo.
+la zanahoria || Pela las zanahorias. || La zanahoria es buena para la vista.
+el perejil || Echa un poco de perejil. || El pescado lleva ajo y perejil.
+el aceite || Fríe las patatas en aceite de oliva.
+la aceituna || De aperitivo, unas aceitunas.
+el azúcar || ¿Tomas el café con azúcar?
+la mantequilla || Las tostadas con mantequilla, por favor.
+la mermelada || Me gusta la mermelada de fresa.
+el tarro || El tarro de miel está vacío.
+la lata || Abre una lata de atún.
+el refresco || ¿Quieres un refresco? || Los niños beben demasiados refrescos.
+el yogur || Desayuno un yogur con fruta.
+la pasta || Hoy cenamos pasta. || La pasta italiana es muy buena.
+los espaguetis || Los espaguetis con tomate son mi plato favorito. || Cuece los espaguetis diez minutos.
+los macarrones || Mi hijo quiere macarrones con queso. || Los macarrones están listos.
+los cereales || Mi hijo desayuna cereales con chocolate.
+la galleta || ¿Quieres una galleta? || Las galletas son para el café.
+el chocolate || Me encanta el chocolate negro. || Un chocolate con churros, por favor.
+el helado || Un helado de vainilla, por favor.
+los congelados || Los congelados están al fondo del supermercado. || Compro verduras en congelados.
+el kilo || Medio kilo de fresas, por favor.
+el litro || Bebo dos litros de agua al día.
+la compra || Hoy hago yo la compra.
+ir a la compra || Voy a la compra, ¿necesitas algo? || Los sábados vamos a la compra juntos.
+comprar || ¿Dónde compras el pan?
+el mercado || En el mercado la fruta es más barata.
+la panadería || La panadería abre a las siete. || Compro el pan en la panadería de la esquina.
+la carnicería || En la carnicería hay buena carne. || La carnicería está cerrada los lunes.
+la pescadería || El pescado de esta pescadería es muy fresco. || Voy a la pescadería a por sardinas.
+la frutería || La frutería tiene fresas muy buenas. || Compro naranjas en la frutería.
+la verdulería || En la verdulería venden verduras del pueblo. || La verdulería está al lado del mercado.
+la heladería || Vamos a la heladería después de cenar. || La heladería abre solo en verano.
+los ultramarinos || La tienda de ultramarinos es muy antigua. || Compro el aceite en los ultramarinos del barrio.
+el carnicero, la carnicera || El carnicero me prepara los filetes. || La carnicera es muy simpática.
+el panadero, la panadera || El panadero empieza a trabajar a las cuatro. || La panadera me guarda el pan.
+vegetariano, -a || ¿Tienen platos vegetarianos?
+el bar || Quedamos en el bar de siempre.
+la barra || Nos sentamos en la barra.
+el camarero, la camarera || El camarero nos trae la carta.
+la carta || ¿Me trae la carta, por favor?
+el menú del día || ¿Qué hay hoy en el menú del día?
+el primer plato || De primer plato tomo ensalada.
+el segundo plato || De segundo plato, pescado.
+el plato combinado || Un plato combinado con huevo y patatas. || El plato combinado número tres, por favor.
+el postre || De postre quiero flan.
+reservar una mesa || Voy a reservar una mesa para el sábado.
+pedir || ¿Ya habéis pedido?
+tomar nota || Cuando quieran, les tomo nota.
+la cuenta || ¿Nos trae la cuenta, por favor?
+pedir la cuenta || Vamos a pedir la cuenta. || Pide la cuenta, que es tarde.
+la propina || Dejamos dos euros de propina.
+dejar propina || En España no es obligatorio dejar propina. || ¿Dejamos propina?
+tomar algo || ¿Tomamos algo después del trabajo?
+picar algo || ¿Picamos algo antes de comer?
+el aperitivo || Tomamos el aperitivo antes de comer. || De aperitivo hay aceitunas y patatas.
+el pincho de tortilla || El pincho de tortilla de este bar es el mejor.
+la tortilla || ¿Te gusta la tortilla con cebolla?
+la ensalada || La ensalada lleva atún y huevo.
+la sopa || La sopa está muy caliente.
+la menestra de verduras || De primero, menestra de verduras. || La menestra de verduras es típica de Navarra.
+el arroz || El arroz con pollo es muy fácil de hacer.
+a la plancha || Quiero el pollo a la plancha.
+asado, -a || Las patatas asadas están muy ricas.
+el huevo frito || Un huevo frito con patatas.
+la salsa de tomate || Los macarrones llevan salsa de tomate. || Esta salsa de tomate es casera.
+la mayonesa || Patatas con mayonesa, por favor. || La mayonesa casera está buenísima.
+la tarta || Mi madre hace una tarta de queso riquísima.
+la bebida || Las bebidas no están incluidas.
+beber || No bebo alcohol.
+el agua mineral || Una botella de agua mineral con gas.
+el zumo || El zumo es natural.
+el café solo || Un café solo, por favor. || Después de comer tomo un café solo.
+el café con leche || Desayuno un café con leche y una tostada. || Dos cafés con leche, por favor.
+el té || ¿Prefieres té o café?
+la infusión || Por la noche tomo una infusión. || ¿Qué infusiones tienen?
+la cerveza || Una cerveza sin alcohol, por favor.
+el vino blanco || El vino blanco va bien con el pescado. || Una copa de vino blanco, por favor.
+el vino tinto || Una botella de vino tinto de la casa. || El vino tinto de Rioja es famoso.
+tener hambre || Los niños siempre tienen hambre.
+tener sed || Con este calor tengo mucha sed.
+el desayuno || El desayuno está incluido en el precio. || El desayuno es la comida más importante.
+poner la mesa || Los niños ponen la mesa.
+quitar la mesa || Yo quito la mesa y tú friegas.
+recoger la mesa || Ayúdame a recoger la mesa. || Después de cenar recogemos la mesa.
+el mantel || El mantel está manchado de vino.
+la servilleta || ¿Me das una servilleta?
+los cubiertos || Los cubiertos están en el cajón. || Faltan cubiertos en la mesa.
+la cuchara || La sopa se come con cuchara.
+el tenedor || Me falta el tenedor. || Come con tenedor y cuchillo.
+el cuchillo || Ten cuidado, el cuchillo corta mucho.
+el plato || El plato está muy caliente.
+el plato hondo || La sopa se sirve en plato hondo. || Pon los platos hondos en la mesa.
+el plato llano || Para la carne, el plato llano. || Rompí un plato llano.
+el vaso || ¿Me das un vaso de agua?
+la copa || Brindamos con una copa de cava.
+la taza || ¿Quieres una taza de café?
+la jarra || Una jarra de sangría, por favor.
+la botella || Abre la botella de vino.
+la bandeja || El camarero lleva una bandeja. || Pon los vasos en la bandeja.
+la cafetera || La cafetera está en el fuego. || Hemos comprado una cafetera nueva.
+el salero || ¿Me pasas el salero? || El salero está vacío.
+el azucarero || El azucarero está en la mesa. || Llena el azucarero, por favor.
+la aceitera || La aceitera está al lado del pan. || Pásame la aceitera.
+la vinagrera || La vinagrera está vacía. || ¿Dónde está la vinagrera?
+el vinagre || La ensalada lleva aceite y vinagre. || No me gusta el vinagre.
+pasar || ¿Me pasas el pan, por favor?
+la ropa || Tengo que planchar la ropa.
+la ropa interior || Guardo la ropa interior en el cajón. || Compré ropa interior nueva.
+la camisa || Esta camisa es de algodón.
+la camiseta || Llevo una camiseta del Real Madrid.
+la blusa || Lleva una blusa de seda. || Esta blusa no combina con la falda.
+el jersey || Este jersey es de lana.
+la chaqueta || Me he dejado la chaqueta en el restaurante.
+el abrigo || Ponte el abrigo, hace frío.
+los pantalones || Estos pantalones me quedan grandes.
+los vaqueros || Los vaqueros son cómodos para viajar.
+la falda || La falda es demasiado corta. || Lleva una falda negra.
+el vestido || Me compré un vestido para la boda.
+el traje || Mi marido lleva traje y corbata.
+el pijama || Ponte el pijama, es hora de dormir. || Los niños están en pijama.
+el bañador || Me pongo el bañador y voy a la piscina.
+el biquini || Lleva un biquini rojo. || Me he comprado un biquini nuevo.
+los calcetines || Estos calcetines son de lana. || No encuentro mis calcetines.
+las medias || Se me han roto las medias. || Lleva medias negras.
+el sujetador || Busco un sujetador deportivo. || ¿De qué talla es el sujetador?
+los calzoncillos || Compré tres pares de calzoncillos. || Los calzoncillos están en el cajón.
+las bragas || Las bragas están en el cajón de arriba. || Compré bragas de algodón.
+llevar || ¿Qué vas a llevar a la fiesta?
+ponerse || Ponte la chaqueta, vamos a salir.
+quitarse || Quítate el abrigo y siéntate.
+probarse || Me pruebo estos zapatos.
+el probador || Los probadores están ocupados.
+vestir || Mi hija se viste sola.
+la talla || Necesito una talla más pequeña.
+los zapatos || Estos zapatos me hacen daño.
+las zapatillas || En casa llevo zapatillas.
+las deportivas || Ponte las deportivas para correr. || Mis deportivas están sucias.
+las botas || Me compré unas botas de montaña.
+la zapatería || En esta zapatería hay rebajas. || La zapatería está al lado del banco.
+el bolso || He perdido mi bolso.
+la mochila || Mi hijo lleva una mochila muy pesada.
+el cinturón || Este cinturón es de piel. || Necesito un cinturón para estos pantalones.
+la corbata || Le regalé una corbata a mi padre. || No me gusta llevar corbata.
+la bufanda || Mi abuela me hizo una bufanda.
+los guantes || Ponte los guantes, hace frío. || He perdido un guante.
+el sombrero || Llevo sombrero para el sol. || ¡Qué sombrero tan bonito!
+la gorra || Mi hijo siempre lleva gorra.
+el pañuelo || Lleva un pañuelo de seda al cuello. || ¿Tienes un pañuelo de papel?
+el paraguas || Me he dejado el paraguas en el autobús.
+las gafas de sol || No olvides las gafas de sol. || Estas gafas de sol son muy caras.
+el reloj || Mi reloj va cinco minutos adelantado.
+el anillo || El anillo de boda es de oro.
+el collar || Le regalé un collar de perlas. || El collar es de plata.
+la pulsera || Lleva una pulsera de oro. || Mi hija hace pulseras.
+los pendientes || Me encantan tus pendientes. || Perdí un pendiente.
+la bisutería || Vende bisutería en el mercado. || La bisutería es barata.
+el escaparate || Me gusta ese vestido del escaparate.
+la ciudad || Valencia es una ciudad muy bonita.
+el pueblo || En el pueblo todos se conocen.
+el barrio || Mi barrio tiene muchas tiendas.
+la calle || Vivo en una calle muy tranquila.
+la plaza || Hay un mercado en la plaza.
+la esquina || Hay un bar en la esquina.
+la acera || Los niños juegan en la acera. || No aparques en la acera.
+el parque || Llevo a los niños al parque.
+el edificio || El edificio tiene diez plantas. || Es un edificio antiguo.
+el ayuntamiento || Hay que ir al ayuntamiento para empadronarse.
+el banco || Tengo que ir al banco.
+el cajero automático || El cajero automático no funciona.
+el bar || El bar de la esquina pone buenas tapas. || Tomamos un café en el bar.
+la cafetería || La cafetería del hotel abre a las siete. || Quedamos en una cafetería del centro.
+la peluquería || Tengo cita en la peluquería. || La peluquería cierra los lunes.
+el estanco || Compro sellos en el estanco.
+el quiosco || Compro el periódico en el quiosco. || El quiosco está en la plaza.
+el centro comercial || El centro comercial abre los domingos. || Fuimos al cine del centro comercial.
+el colegio || El colegio está cerca de casa.
+la iglesia || La iglesia del pueblo es muy antigua. || La boda es en la iglesia.
+la mezquita || La mezquita de Córdoba es famosa. || Visitamos una mezquita en Granada.
+la sinagoga || En Toledo hay una sinagoga antigua. || La sinagoga está en el barrio judío.
+la estatua || Hay una estatua en el centro de la plaza. || Nos vemos al lado de la estatua.
+el aparcamiento || El aparcamiento es gratis los domingos.
+la parada de autobús || La parada de autobús está enfrente del banco.
+la parada de taxi || La parada de taxi está en la estación. || ¿Hay una parada de taxi cerca?
+la estación de metro || La estación de metro está a dos minutos. || Nos vemos en la estación de metro.
+la boca de metro || Te espero en la boca de metro. || Hay una boca de metro en la plaza.
+la carretera || La carretera está cortada por obras. || Esta carretera va a Murcia.
+el campo || Mis abuelos viven en el campo.
+el lugar || Este lugar me encanta.
+el establecimiento || Está prohibido fumar en este establecimiento. || El establecimiento cierra a las diez.
+la oficina || Llego a la oficina a las ocho.
+la mesa || Pon los libros en la mesa.
+la silla || Esta silla es muy cómoda. || Coge una silla y siéntate.
+el ordenador || Trabajo todo el día con el ordenador.
+la computadora || En México dicen computadora. || Mi computadora es nueva.
+la pantalla || La pantalla del móvil está rota. || Esta pantalla es muy grande.
+el teclado || El teclado no tiene la letra ñ. || Necesito un teclado nuevo.
+el ratón || Este ratón no tiene cable.
+la alfombrilla || La alfombrilla del ratón está sucia. || Compré una alfombrilla nueva.
+la impresora || La impresora no imprime en color.
+la fotocopia || Necesito una fotocopia del pasaporte.
+el papel || No queda papel en la impresora. || Dame un trozo de papel.
+la papelera || Tira el papel a la papelera. || La papelera está llena.
+la grapadora || ¿Me dejas la grapadora? || La grapadora no tiene grapas.
+la grapa || Se han acabado las grapas. || Quita la grapa del documento.
+grapar || Grapa las hojas, por favor. || ¿Grapo el informe?
+el rotulador || Escribe con rotulador rojo. || El rotulador no pinta.
+el flexo || Enciende el flexo para leer. || El flexo está en la mesa.
+el perchero || Cuelga el abrigo en el perchero. || El perchero está en la entrada.
+la agenda || Tengo la agenda llena esta semana.
+el calendario || Marca la fecha en el calendario. || El calendario está en la pared.
+la reunión || La reunión empieza a las diez.
+el cliente, la clienta || El cliente siempre tiene razón. || Tengo una reunión con una clienta.
+la factura || La factura incluye el IVA.
+el sobre || Mete la carta en el sobre. || Escribe la dirección en el sobre.
+encima de || Deja las llaves encima de la mesa.
+debajo de || Mis zapatillas están debajo de la cama.
+dentro de || El regalo está dentro de la caja.
+al lado de || Siéntate al lado de mí.
+junto a || El hotel está junto al puerto.
+enfrente de || Vivo enfrente de un parque.
+a la derecha de || El baño está a la derecha de la cocina.
+a la izquierda de || La farmacia está a la izquierda del banco. || Gira a la izquierda en la próxima calle.
+en el centro de || El hotel está en el centro de la ciudad.
+entre || La farmacia está entre el bar y el banco.
+sobre || Hablamos sobre el viaje.
+el estanco || El estanco abre a las nueve. || En el estanco venden sellos y tabaco.

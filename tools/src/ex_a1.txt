@@ -1,0 +1,297 @@
+hola || ¡Hola a todos!
+adiós || Me voy, ¡adiós!
+buenos días || Buenos días, ¿un café, por favor?
+buenas tardes || Buenas tardes, tengo una cita a las cinco.
+buenas noches || Buenas noches, niños, a la cama.
+¿cómo estás? || ¿Cómo estás? Hace mucho que no te veo.
+muy bien, gracias || —¿Y tus padres? —Muy bien, gracias.
+muchas gracias || Muchas gracias por la ayuda.
+de nada || —Gracias por el regalo. —¡De nada!
+por favor || ¿Me ayudas, por favor?
+perdón || Perdón, no te he visto.
+disculpe || Disculpe, ¿está libre este asiento?
+encantado de conocerle || Encantada de conocerle, señora Ruiz.
+mucho gusto || Mucho gusto, me llamo Alexey.
+el gusto es mío || —Encantado de conocerte. —El gusto es mío.
+dar la mano || Al llegar, le doy la mano a mi jefe.
+dar un beso || Dale un beso a la abuela.
+dar un abrazo || Te doy un abrazo muy fuerte.
+hasta luego || Hasta luego, ¡que vaya bien!
+presentar || Os presento a mi familia.
+España || España tiene diecisiete comunidades autónomas.
+español, -a || Estudio español en una academia.
+México || Este verano viajamos a México.
+mexicano, -a || Mi compañero de trabajo es mexicano.
+Argentina || En Argentina se come mucha carne.
+argentino, -a || El tango es argentino.
+Colombia || Mi amiga vive en Colombia.
+colombiano, -a || El café colombiano es muy bueno.
+Venezuela || Caracas es la capital de Venezuela. || Tengo familia en Venezuela.
+venezolano, -a || Mi vecino es venezolano. || La arepa es un plato venezolano.
+Perú || Lima es la capital de Perú.
+peruano, -a || El ceviche es un plato peruano.
+Chile || Santiago es la capital de Chile.
+chileno, -a || El vino chileno es famoso. || Mi profesora es chilena.
+Cuba || La Habana es la capital de Cuba.
+cubano, -a || Mi mujer baila salsa cubana.
+Bolivia || Bolivia no tiene mar. || La Paz está en Bolivia.
+boliviano, -a || Conozco a un chico boliviano. || La música boliviana es muy bonita.
+Ecuador || Las islas Galápagos son de Ecuador.
+ecuatoriano, -a || Mi compañera es ecuatoriana. || Hay muchos ecuatorianos en Madrid.
+Uruguay || Montevideo es la capital de Uruguay. || Uruguay es un país pequeño.
+uruguayo, -a || El mate es muy uruguayo. || Mi jefe es uruguayo.
+Paraguay || Asunción es la capital de Paraguay. || En Paraguay se habla guaraní.
+paraguayo, -a || Tengo un amigo paraguayo. || Es una empresa paraguaya.
+Guatemala || Guatemala está en Centroamérica. || Viajamos a Guatemala en marzo.
+guatemalteco, -a || Mi vecina es guatemalteca. || El café guatemalteco es excelente.
+Honduras || Honduras está en Centroamérica. || Tegucigalpa es la capital de Honduras.
+hondureño, -a || Conozco a una chica hondureña. || Es un escritor hondureño.
+El Salvador || San Salvador es la capital de El Salvador. || El Salvador es el país más pequeño de Centroamérica.
+salvadoreño, -a || Las pupusas son salvadoreñas. || Mi compañero es salvadoreño.
+Nicaragua || Managua es la capital de Nicaragua. || Nicaragua tiene muchos volcanes.
+nicaragüense || Mi profesor es nicaragüense. || Es un poeta nicaragüense.
+Costa Rica || Costa Rica es famosa por su naturaleza. || San José es la capital de Costa Rica.
+costarricense || Mi amiga es costarricense. || La comida costarricense es sencilla.
+Panamá || El canal de Panamá es muy famoso. || Viajo a Panamá por trabajo.
+panameño, -a || Es una empresa panameña. || Mi cuñado es panameño.
+la República Dominicana || Santo Domingo está en la República Dominicana. || Fuimos de vacaciones a la República Dominicana.
+dominicano, -a || El merengue es dominicano. || Mi peluquera es dominicana.
+Puerto Rico || San Juan es la capital de Puerto Rico. || En Puerto Rico se habla español e inglés.
+puertorriqueño, -a || Es un cantante puertorriqueño. || Mi vecino es puertorriqueño.
+Guinea Ecuatorial || Guinea Ecuatorial está en África.
+guineano, -a || Conocí a un estudiante guineano. || Es una escritora guineana.
+Rusia || Rusia es el país más grande del mundo.
+ruso, -a || Mi hijo habla ruso y español.
+cero || Estamos a cero grados.
+uno || Uno más uno son dos.
+dos || Somos dos personas.
+tres || Tengo tres hermanos.
+cuatro || Una mesa para cuatro, por favor. || Vivo en el piso cuatro.
+cinco || Tengo cinco minutos.
+seis || Me levanto a las seis. || Son seis euros.
+siete || La semana tiene siete días. || Mi hijo tiene siete años.
+ocho || Trabajo ocho horas al día.
+nueve || La tienda abre a las nueve. || Son las nueve y media.
+diez || Diez euros, por favor.
+once || Llegamos a las once. || Mi sobrina tiene once años.
+doce || El año tiene doce meses. || Comemos a las doce.
+trece || Hoy es martes trece. || Vivo en el número trece.
+catorce || Tiene catorce años. || El catorce de febrero es San Valentín.
+quince || Te espero quince minutos.
+dieciséis || Mi hija tiene dieciséis años. || Son las dieciséis horas.
+veinte || Hay veinte alumnos en la clase.
+veintiuno || Tiene veintiún años. || Hoy es veintiuno de junio.
+treinta || El mes tiene treinta días. || Tengo treinta y cinco años.
+cuarenta || Mi jefe tiene cuarenta años. || Son cuarenta euros.
+cincuenta || El billete cuesta cincuenta euros. || Mi padre tiene cincuenta años.
+sesenta || Una hora tiene sesenta minutos. || Mi madre tiene sesenta años.
+setenta || Mi abuelo tiene setenta años. || Son setenta kilómetros.
+ochenta || Pesa ochenta kilos. || Cuesta ochenta euros.
+noventa || Mi abuela tiene noventa años. || Son noventa minutos de partido.
+cien || Hay cien personas en la sala.
+quinientos || El alquiler es de quinientos euros. || Quinientos gramos de queso, por favor.
+mil || El ordenador cuesta mil euros.
+un millón || Ganó un millón de euros en la lotería.
+primero, -a || Es la primera vez que vengo.
+segundo, -a || Es mi segundo año en España.
+tercero, -a || Vivo en el tercer piso.
+cuarto, -a || Es el cuarto día de lluvia. || Mi oficina está en la cuarta planta.
+quinto, -a || Vivo en el quinto piso. || Llegó en quinto lugar.
+décimo, -a || Es su décimo cumpleaños. || Compro un décimo de lotería.
+la mitad || Te doy la mitad del bocadillo.
+el número || Vivo en el número 25.
+el lunes || El lunes tengo una reunión.
+el martes || El martes voy al médico. || Los martes tengo clase de español.
+el miércoles || El miércoles es mi cumpleaños. || Nos vemos el miércoles.
+el jueves || El jueves salgo con amigos. || Los jueves trabajo en casa.
+el viernes || El viernes vamos al cine.
+el sábado || El sábado hago la compra. || Los sábados no trabajo.
+el domingo || El domingo descanso.
+el fin de semana || Este fin de semana vamos a la playa.
+enero || En enero empiezan las rebajas.
+febrero || Febrero es el mes más corto. || En febrero hace frío.
+marzo || La primavera empieza en marzo. || Nací en marzo.
+abril || En abril llueve mucho. || Volvemos en abril.
+mayo || El uno de mayo es fiesta. || En mayo hace buen tiempo.
+junio || En junio terminan las clases. || Me caso en junio.
+julio || En julio hace mucho calor. || Mis vacaciones son en julio.
+agosto || En agosto muchas tiendas cierran.
+septiembre || Los niños vuelven al colegio en septiembre. || En septiembre empiezo un curso.
+octubre || En octubre llueve más. || Mi cumpleaños es en octubre.
+noviembre || En noviembre hace fresco. || Viajamos en noviembre.
+diciembre || En diciembre celebramos la Navidad.
+la hora || No tengo hora, lo siento.
+¿qué hora es? || ¿Qué hora es? Tengo que irme.
+el reloj || El reloj de la cocina no funciona.
+de día || Prefiero conducir de día.
+de noche || De noche hace frío en el desierto.
+la zona horaria || ¿En qué zona horaria vives?
+el huso horario || España tiene el mismo huso horario que París.
+la fiesta || Hacemos una fiesta en casa el sábado.
+el día de fiesta || Mañana es día de fiesta y no trabajo.
+celebrar || ¿Cómo vas a celebrar tu cumpleaños?
+el cumpleaños || Hoy es el cumpleaños de mi hijo.
+la semana || La semana que viene estoy de vacaciones.
+el mes || El mes pasado fuimos a Madrid.
+el año || Este año quiero aprender español.
+la academia || La academia está en el centro.
+la clase || Hoy no hay clase.
+el alumno, la alumna || Es una alumna muy buena.
+el profesor, la profesora || El profesor nos pone muchos deberes.
+el compañero, la compañera || Mis compañeros de trabajo son muy simpáticos.
+aprender || Quiero aprender a conducir.
+estudiar || Mi hija estudia medicina.
+entender || ¿Entiendes lo que digo?
+comprender || No comprendo esta palabra.
+preguntar || ¿Puedo preguntarte una cosa?
+escuchar || Escucha bien lo que te digo.
+escribir || ¿Cómo se escribe tu nombre?
+dibujar || Me gusta dibujar animales.
+memorizar || Es difícil memorizar tantas palabras.
+practicar || Necesito practicar más la conversación.
+repasar || Repaso la lección antes de clase.
+saber || ¿Sabes dónde está la estación?
+el ejercicio || El ejercicio es muy fácil.
+la actividad || Esta actividad es para hacer en casa.
+los deberes || ¿Has terminado los deberes?
+hacer los deberes || Primero hago los deberes y luego juego.
+el examen || El examen es el viernes.
+la prueba || Mañana tenemos una prueba de vocabulario.
+aprobar un examen || Para aprobar el examen hay que estudiar.
+suspender un examen || Si no estudias, vas a suspender el examen.
+la nota || ¿Qué nota has sacado?
+el error || Corrige los errores.
+cometer un error || No tengas miedo de cometer errores.
+trabajar en grupo || Me gusta trabajar en grupo.
+el libro || Estoy leyendo un libro muy interesante.
+el cuaderno || Necesito un cuaderno nuevo.
+el diccionario || Este diccionario es muy útil.
+el bolígrafo || Escribe con bolígrafo azul.
+el lápiz || El lápiz no tiene punta.
+la goma de borrar || Préstame la goma de borrar.
+el sacapuntas || El sacapuntas está en el estuche.
+la hoja de papel || Escribe tu nombre en la hoja de papel.
+la pizarra || Mira la pizarra, por favor.
+la tiza || La profesora escribe con tiza. || No queda tiza.
+el borrador || Primero escribo un borrador de la carta.
+borrar || He borrado el archivo sin querer.
+el mapa || Busca Torrevieja en el mapa.
+la familia || Mi familia vive en Rusia.
+el padre || Mi padre se llama Iván.
+la madre || Mi madre cocina muy bien.
+los padres || Mis padres están jubilados.
+papá || Papá, ¿me llevas al colegio?
+mamá || Mamá, tengo hambre.
+el hijo, la hija || Mi hija estudia en la universidad.
+el hijo único, la hija única || Es hija única y está muy mimada.
+el hermano, la hermana || Mi hermano vive en Moscú.
+el abuelo, la abuela || Mi abuela tiene ochenta años.
+el nieto, la nieta || Mis abuelos tienen cinco nietos.
+el tío, la tía || Mi tía vive en el campo.
+el primo, la prima || Mi primo trabaja conmigo.
+el sobrino, la sobrina || Le compro un regalo a mi sobrino.
+el cuñado, la cuñada || Mi cuñada es muy simpática.
+el yerno || Mi yerno es ingeniero. || Mis padres quieren mucho a su yerno.
+la nuera || Mi suegra se lleva bien con su nuera. || Su nuera es médica.
+el marido || Mi marido cocina los domingos.
+la mujer || Mi mujer trabaja en un hotel.
+el esposo, la esposa || Vino con su esposa.
+el matrimonio || El matrimonio vive en el segundo piso.
+el ex marido || Se lleva bien con su ex marido. || Su ex marido vive en Valencia.
+la ex mujer || Habla a menudo con su ex mujer. || Su ex mujer es abogada.
+casado, -a || ¿Estás casado?
+soltero, -a || Soy soltera y vivo sola.
+divorciado, -a || Está divorciado y tiene dos hijos.
+separado, -a || Mis tíos están separados.
+alto, -a || Mi marido es alto y delgado.
+bajo, -a || El techo es muy bajo.
+bajito, -a || Es bajita pero muy fuerte.
+delgado, -a || Mi hermano es muy delgado.
+gordo, -a || Estoy un poco gordo.
+gordito, -a || De niño era gordito.
+fuerte || Hace un viento muy fuerte.
+guapo, -a || Tu hijo es muy guapo.
+lindo, -a || Es un lugar muy lindo.
+joven || Mis padres son jóvenes.
+viejo, -a || Vivimos en un edificio viejo.
+moreno, -a || Volvió de la playa muy moreno.
+rubio, -a || Mi hija es rubia como su madre.
+calvo, -a || Mi abuelo se quedó calvo muy joven.
+la barba || Mi hermano se ha dejado barba.
+el bigote || Ese señor tiene un bigote enorme.
+llevar gafas || Desde niño llevo gafas.
+el pelo largo || Mi hija tiene el pelo largo y rubio.
+el pelo corto || Prefiero llevar el pelo corto. || Con el pelo corto estás muy guapa.
+el pelo liso || Tiene el pelo liso y negro. || Me gusta el pelo liso.
+el pelo rizado || Mi hijo tiene el pelo rizado como yo.
+la peca || En verano me salen pecas.
+blanco, -a || Las paredes son blancas.
+negro, -a || Me gusta el café negro.
+rojo, -a || El semáforo está en rojo.
+amarillo, -a || Los taxis de Madrid son blancos, no amarillos.
+azul || Tiene los ojos azules.
+verde || El semáforo está verde, puedes pasar.
+naranja || Me encanta el color naranja.
+violeta || Lleva un vestido violeta. || Las flores son violetas.
+gris || Tengo un abrigo gris.
+marrón || Mi perro es marrón.
+rosa || Mi hija quiere una bici rosa.
+simpático, -a || Tus amigos son muy simpáticos.
+antipático, -a || El vecino de arriba es un poco antipático.
+amable || La recepcionista fue muy amable.
+agradable || Hace una tarde muy agradable.
+alegre || Mi madre siempre está alegre.
+abierto, -a || Es una persona muy abierta.
+sociable || Mi hijo es muy sociable, tiene muchos amigos.
+tímido, -a || Es un poco tímida con la gente nueva.
+reservado, -a || Mi padre es reservado, no habla de sus problemas.
+serio, -a || Es un problema muy serio.
+inteligente || Es un perro muy inteligente.
+trabajador, -a || Los empleados son muy trabajadores.
+ordenado, -a || Tengo la mesa muy ordenada.
+puntual || El tren es muy puntual.
+generoso, -a || Gracias, eres muy generoso.
+egoísta || No seas egoísta y comparte.
+optimista || Soy optimista sobre el futuro.
+pesimista || No seas tan pesimista. || Mi padre es muy pesimista.
+tranquilo, -a || Vivo en un barrio tranquilo.
+nervioso, -a || Antes del examen me pongo nervioso.
+sensible || Tengo la piel muy sensible.
+prudente || Hay que ser prudente en la carretera.
+tolerante || Mis padres son muy tolerantes.
+maduro, -a || El plátano está maduro.
+equilibrado, -a || Llevo una dieta equilibrada.
+capaz || No soy capaz de levantarme temprano.
+humano, -a || Errar es humano.
+contento, -a || Mis hijos están contentos con el colegio.
+triste || Es una historia muy triste.
+preocupado, -a || Te veo preocupado, ¿qué pasa?
+enfadado, -a || ¿Estás enfadada conmigo?
+tener buen humor || Hoy tienes buen humor, ¿no?
+tener mal humor || Cuando tengo hambre, tengo mal humor.
+levantarse || Los domingos me levanto tarde.
+ducharse || Prefiero ducharme por la noche.
+desayunar || ¿Qué desayunas normalmente?
+ir a trabajar || Hoy no voy a trabajar, estoy enfermo.
+trabajar || Mi mujer trabaja desde casa.
+comer || ¿Dónde comemos hoy?
+estudiar || Estudio español todos los días.
+salir || Esta noche salimos a cenar.
+reunirse || La familia se reúne en Navidad.
+ir al gimnasio || Después del trabajo voy al gimnasio.
+el gimnasio || El gimnasio abre a las siete. || Me he apuntado a un gimnasio.
+hacer la compra || ¿Quién hace la compra esta semana?
+hacer la cama || Los niños hacen la cama solos.
+sacar al perro || Mi hijo saca al perro por la mañana.
+preparar la cena || Esta noche preparo yo la cena.
+cenar || ¿Qué cenamos hoy?
+la cena || La cena es a las nueve.
+ver la televisión || Mis padres ven la televisión por la tarde.
+escuchar música || Me gusta escuchar música mientras cocino.
+escuchar la radio || Escucho la radio en el coche. || Mi abuela escucha la radio todo el día.
+leer un libro || Antes de dormir, leo un libro.
+leer una revista || En la peluquería leo una revista. || Me gusta leer revistas de viajes.
+acostarse || Los niños se acuestan a las nueve.
+por la mañana || Por la mañana tomo un café.
+por la tarde || Por la tarde damos un paseo.
+por la noche || Por la noche no tomo café.

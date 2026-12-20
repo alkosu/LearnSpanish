@@ -1,0 +1,230 @@
+el dinero en efectivo || Llevo poco dinero en efectivo. || Algunos bares solo aceptan dinero en efectivo.
+el dinero en metálico || Pagué en dinero en metálico. || No guardes mucho dinero en metálico en casa.
+tener suelto || No tengo suelto, solo un billete de cincuenta.
+el cambio || ¿Tiene cambio de veinte euros?
+el billete || Tengo un billete de cien euros. || El billete de avión es caro.
+la moneda || Necesito monedas para el parking. || ¿Qué moneda se usa en Rusia?
+el cajero automático || Saco dinero del cajero automático. || El cajero automático se tragó mi tarjeta.
+la tarjeta de crédito || Pagué el hotel con tarjeta de crédito. || La tarjeta de crédito ha caducado.
+el cheque || Me dieron un cheque regalo. || Cobré el cheque en el banco.
+cobrar || ¿Cuánto cobra un fontanero por hora?
+la comisión || ¿Esta transferencia tiene comisión?
+la cuenta de ahorro || Abrí una cuenta de ahorro para mi hijo. || La cuenta de ahorro da poco interés.
+la cuenta vivienda || Abrimos una cuenta vivienda para comprar un piso. || La cuenta vivienda tiene ventajas fiscales.
+el préstamo || El banco nos concedió el préstamo.
+la hipoteca || Tenemos una hipoteca a veinticinco años. || La hipoteca se come la mitad del sueldo.
+pedir una hipoteca || Fuimos al banco a pedir una hipoteca. || Para pedir una hipoteca necesitas ahorros.
+la entrada || Hemos ahorrado para la entrada del piso.
+la cuota || La cuota del gimnasio es de treinta euros. || Pago una cuota mensual.
+mensual || Tengo un abono mensual de transporte.
+el plazo || Pago la tele en doce plazos. || El plazo termina el viernes.
+el tipo de interés || El tipo de interés ha subido. || Buscamos un préstamo con un tipo de interés bajo.
+el interés fijo || Prefiero una hipoteca con interés fijo. || Con interés fijo, la cuota no cambia.
+el interés variable || El interés variable depende del euríbor. || Tenemos la hipoteca a interés variable.
+subir el interés || El banco va a subir el interés. || Si sube el interés, pagaremos más.
+bajar el interés || Han bajado el interés de los préstamos. || Negocié con el banco para bajar el interés.
+cancelar || Hemos cancelado la hipoteca. || Cancelaron el vuelo por la niebla.
+el seguro de vida || El banco me obliga a tener un seguro de vida. || Contraté un seguro de vida.
+el capital || La empresa necesita más capital. || Ya he devuelto la mitad del capital.
+el economista, la economista || El economista habló de la crisis. || La economista trabaja en un banco.
+rico, -a || Es un hombre muy rico. || Es un país rico en petróleo.
+la riqueza || La riqueza está mal repartida. || El turismo trae riqueza a la región.
+pobre || Es un barrio pobre. || ¡Pobre perro, tiene frío!
+la pobreza || La pobreza ha bajado en el país. || Luchan contra la pobreza.
+el país en vías de desarrollo || Ayudan a los países en vías de desarrollo. || Es un país en vías de desarrollo.
+los recursos naturales || Rusia tiene muchos recursos naturales. || Hay que proteger los recursos naturales.
+el especialista, la especialista || El médico me mandó al especialista. || Es una especialista en alergias.
+el cirujano, la cirujana || El cirujano me operó la rodilla. || La cirujana es muy famosa.
+el traumatólogo, la traumatóloga || El traumatólogo me vio el tobillo. || Tengo cita con la traumatóloga.
+el oftalmólogo, la oftalmóloga || El oftalmólogo me revisó la vista. || La oftalmóloga me recetó gafas.
+el oculista, la oculista || Voy al oculista una vez al año. || La oculista dice que necesito gafas.
+el ginecólogo, la ginecóloga || Tengo revisión con el ginecólogo. || La ginecóloga es muy amable.
+el neurólogo, la neuróloga || El neurólogo le hizo varias pruebas. || La neuróloga estudió su caso.
+el dentista, la dentista || Mañana voy al dentista. || La dentista me arregló una muela.
+la cardiología || Lo atendieron en cardiología. || Es especialista en cardiología.
+la dermatología || Tengo cita en dermatología. || La dermatología trata los problemas de la piel.
+la revisión || Llevo el coche a la revisión.
+el análisis de orina || Me pidieron un análisis de orina. || El análisis de orina salió bien.
+la operación || La operación duró tres horas. || La operación fue un éxito.
+la recuperación || La recuperación será lenta. || Le deseo una pronta recuperación.
+dar el alta || El médico me dio el alta ayer.
+estar de baja || Mi compañero está de baja por gripe.
+la herida || Limpia la herida con agua. || La herida ya está curada.
+mareado, -a || En el barco me pongo mareado.
+sentirse débil || Me siento débil después de la gripe. || Si te sientes débil, siéntate.
+la vacuna || Me pusieron la vacuna de la gripe. || Los niños tienen todas las vacunas.
+el botiquín || El botiquín está en el baño. || Lleva un botiquín en el coche.
+la tirita || Ponte una tirita en el dedo. || ¿Tienes una tirita?
+el algodón || Limpia la herida con algodón. || La camiseta es de algodón.
+el agua oxigenada || Desinfecta la herida con agua oxigenada. || El agua oxigenada está en el botiquín.
+la pomada || Ponte esta pomada dos veces al día. || La pomada es para la picadura.
+el calmante || Tómate un calmante para el dolor. || El dentista me recetó un calmante.
+la aspirina || Tomo una aspirina para el dolor de cabeza. || ¿Tienes una aspirina?
+las gotas || Ponte las gotas en los ojos. || Estas gotas son para el oído.
+el servicio postal || El servicio postal funciona bien. || El servicio postal no reparte los domingos.
+mandar una carta || Hoy en día pocas personas mandan cartas. || Tengo que mandar una carta a Rusia.
+enviar un paquete || Quiero enviar un paquete a Moscú. || ¿Cuánto cuesta enviar un paquete?
+el correo ordinario || Te lo mando por correo ordinario. || El correo ordinario es más lento.
+el correo certificado || Envía los documentos por correo certificado. || El correo certificado es más seguro.
+enviar una carta certificada || Envié una carta certificada al ayuntamiento. || Para reclamar hay que enviar una carta certificada.
+el acuse de recibo || Pide el acuse de recibo. || El acuse de recibo confirma la entrega.
+urgente || Es un envío urgente. || Llámame, es urgente.
+el remitente || Escribe el remitente en el sobre. || La carta no tiene remitente.
+el destinatario || El destinatario no estaba en casa. || Escribe la dirección del destinatario.
+los gastos de envío || ¿Cuánto son los gastos de envío?
+la empresa de mensajería || Una empresa de mensajería trae el paquete. || Trabaja en una empresa de mensajería.
+el mensajero, la mensajera || El mensajero llegó a las diez. || La mensajera dejó el paquete en portería.
+el reparto del correo || El reparto del correo es por la mañana. || Hoy no hay reparto del correo.
+conectarse || Me conecto a internet desde el móvil. || No puedo conectarme al wifi.
+estar conectado, -a || ¿Estás conectado? || Mi hijo está siempre conectado.
+la banda ancha || Tenemos banda ancha en casa. || La banda ancha llega al pueblo.
+el navegador || Actualiza el navegador. || ¿Qué navegador usas?
+el buscador || Busca la dirección en el buscador. || Google es el buscador más usado.
+acceder || No puedo acceder a mi cuenta. || Accede con tu usuario y contraseña.
+abrir una cuenta || Quiero abrir una cuenta en el banco. || Abrí una cuenta de correo.
+la contraseña || He olvidado la contraseña.
+el correo electrónico || Te envío los datos por correo electrónico. || Revisa tu correo electrónico.
+adjuntar || Adjunta el currículum al correo.
+reenviar || Te reenvío el mensaje. || Reenvíame el correo, por favor.
+la copia oculta || Puse a mi jefe en copia oculta. || Usa la copia oculta para muchos destinatarios.
+el archivo || El archivo es muy grande. || Abre el archivo adjunto.
+guardar un archivo || No olvides guardar el archivo. || ¿Dónde guardo el archivo?
+el documento || Firma el documento, por favor. || El documento está en la carpeta.
+descargar || Descarga la aplicación del banco. || La descarga tarda mucho.
+instalar un programa || Necesito instalar un programa nuevo. || Me ayudó a instalar el programa.
+el programa || Este programa no funciona. || El programa de televisión empieza a las diez.
+la base de datos || Los clientes están en la base de datos. || Diseño bases de datos.
+colgar una foto || Colgó una foto de la playa en Instagram. || No cuelgues fotos de los niños.
+la conversación en línea || Tenemos una conversación en línea cada semana. || La conversación en línea se cortó.
+intercambiar || Intercambiamos números de teléfono. || Intercambio clases de ruso por clases de español.
+consultar || Consulta el horario en la web. || Voy a consultar con el médico.
+el móvil || Se me ha roto la pantalla del móvil. || Apaga el móvil en el cine.
+el teléfono fijo || Llámame al teléfono fijo. || Casi nadie usa el teléfono fijo.
+la batería || Se me ha acabado la batería. || La batería dura todo el día.
+el cargador || ¿Me dejas el cargador? || Olvidé el cargador en el hotel.
+cargar la batería || Carga la batería antes de salir.
+la cobertura || En el garaje no hay cobertura.
+el saldo || No tengo saldo en el móvil. || Consulta el saldo de la cuenta.
+la tarifa plana || Tengo tarifa plana de llamadas. || La tarifa plana incluye internet.
+la tarjeta SIM || Compré una tarjeta SIM española. || Mete la tarjeta SIM en el móvil.
+el prefijo || ¿Cuál es el prefijo de España?
+la extensión || Llame a la extensión 205. || Mi extensión es la 31.
+coger el teléfono || Coge el teléfono, por favor. || No cogió el teléfono.
+recibir una llamada || Recibí una llamada del banco. || Estoy esperando recibir una llamada.
+devolver una llamada || Te devuelvo la llamada en cinco minutos.
+el buzón de voz || Me saltó el buzón de voz. || Deja un mensaje en el buzón de voz.
+el contestador automático || Le dejé un mensaje en el contestador automático. || El contestador automático está lleno.
+el mensaje de texto || Te mando un mensaje de texto con la dirección. || Recibí un mensaje de texto del banco.
+la guía telefónica || Busca el número en la guía telefónica. || Ya no usamos la guía telefónica.
+el juzgado || Tengo que ir al juzgado como testigo. || El juzgado está cerca del ayuntamiento.
+el juicio || El juicio empieza el lunes. || Ganó el juicio.
+el juez, la jueza || El juez escuchó a los testigos. || La jueza dictó sentencia.
+el fiscal, la fiscal || El fiscal pide cinco años de cárcel. || La fiscal presentó las pruebas.
+el abogado defensor || El abogado defensor habló con el acusado. || Necesitas un buen abogado defensor.
+el acusado, la acusada || El acusado no dijo nada. || La acusada es inocente.
+acusar || Lo acusan de robo. || No me acuses sin pruebas.
+el testigo, la testigo || Hubo dos testigos del accidente. || La testigo vio al ladrón.
+testificar || Tuvo que testificar en el juicio. || Me llamaron a testificar.
+declarar || El testigo declaró ante el juez. || Hay que declarar los ingresos.
+declarar culpable / inocente || El jurado lo declaró culpable. || Fue declarada inocente.
+juzgar || No juzgues a la gente por su aspecto. || Lo juzgarán el mes que viene.
+la sentencia || La sentencia se conocerá en enero. || Recurrieron la sentencia.
+condenar || Lo condenaron a dos años de cárcel. || Condenamos la violencia.
+ser condenado, -a || Fue condenado por fraude. || Fue condenada a pagar una multa.
+la cárcel || El ladrón está en la cárcel. || Salió de la cárcel después de cinco años.
+la comisaría || Fui a la comisaría a poner una denuncia. || La comisaría está abierta toda la noche.
+la denuncia || Puse una denuncia por el robo del móvil. || La denuncia se puede hacer por internet.
+denunciar || Denuncié el robo en la comisaría. || Hay que denunciar estos casos.
+cometer un delito || Cometer un delito tiene consecuencias. || Cometió un delito grave.
+el delincuente, la delincuente || La policía detuvo al delincuente. || Es una delincuente buscada.
+el ladrón, la ladrona || El ladrón entró por la ventana. || Detuvieron a la ladrona.
+el robo || Hubo un robo en la joyería.
+el hurto || El hurto de móviles es común en el metro. || Lo detuvieron por hurto.
+atracar || Atracaron un banco en el centro. || Me atracaron en la calle.
+el atraco || El atraco duró cinco minutos. || Hubo un atraco en la gasolinera.
+secuestrar || Secuestraron un avión. || Intentaron secuestrar al empresario.
+el secuestro || El secuestro terminó sin heridos. || La película trata de un secuestro.
+sospechar || Sospecho que miente. || La policía sospecha del vecino.
+sospechoso, -a || Hay un coche sospechoso en la calle. || El sospechoso fue detenido.
+vigilar || Vigila a los niños en la piscina. || Hay cámaras que vigilan la entrada.
+el vigilante, la vigilante || El vigilante de seguridad está en la puerta. || La vigilante pidió mi carné.
+la violencia || Hay que luchar contra la violencia. || No justifica la violencia.
+insultar || No insultes a nadie. || Me insultó en la calle.
+el insulto || Eso es un insulto. || Recibió insultos en las redes.
+ilegal || Es ilegal aparcar aquí. || Venden copias ilegales.
+la corrupción || La corrupción es un problema grave. || Lucha contra la corrupción.
+los derechos || Hay que defender los derechos humanos. || Conoce tus derechos.
+la Constitución || La Constitución española es de 1978. || La Constitución garantiza la libertad.
+garantizar || El hotel garantiza la limpieza. || Te garantizo que funciona.
+multar || Me multaron por exceso de velocidad. || Multan a quien tira basura.
+el medio ambiente || Hay que proteger el medio ambiente. || El plástico daña el medio ambiente.
+la ecología || Le interesa mucho la ecología. || La ecología es una ciencia.
+el ecologista, la ecologista || Los ecologistas protestan contra el hotel. || Es una ecologista muy activa.
+el ecosistema || El ecosistema del Mar Menor está en peligro. || Cada ecosistema es único.
+la contaminación || La contaminación del aire es alta en Madrid. || La contaminación afecta a la salud.
+la polución || La polución es un problema en las ciudades. || Hay mucha polución por el tráfico.
+contaminar || Las fábricas contaminan el río. || El coche eléctrico contamina menos.
+el cambio climático || El cambio climático es un problema global. || Los veranos son más calurosos por el cambio climático.
+el calentamiento global || El calentamiento global derrite el hielo. || Hay que frenar el calentamiento global.
+el efecto invernadero || El CO2 produce el efecto invernadero. || El efecto invernadero calienta el planeta.
+la capa de ozono || La capa de ozono nos protege del sol. || La capa de ozono se está recuperando.
+el agujero || Hay un agujero en la capa de ozono. || Mi calcetín tiene un agujero.
+la lluvia ácida || La lluvia ácida daña los bosques. || La lluvia ácida es por la contaminación.
+las radiaciones ultravioletas || Las radiaciones ultravioletas dañan la piel. || Usa crema contra las radiaciones ultravioletas.
+el humo || El humo de los coches contamina. || Sale humo de la cocina.
+la energía || La energía solar es limpia. || Hay que ahorrar energía.
+el desarrollo sostenible || El desarrollo sostenible protege el futuro. || La empresa apuesta por el desarrollo sostenible.
+el ahorro || El ahorro de agua es muy importante. || Tengo algunos ahorros.
+reducir || Hay que reducir el consumo de plástico. || Reduce la velocidad.
+reutilizar || Reutilizo las bolsas del súper. || Se pueden reutilizar los botes de cristal.
+reciclar || En casa reciclamos el vidrio y el papel.
+reciclado, -a || El papel reciclado es más barato. || La bolsa es de plástico reciclado.
+los contenedores de reciclaje || Los contenedores de reciclaje están en la esquina. || Hay contenedores de reciclaje de colores.
+el residuo || Los residuos orgánicos van al contenedor marrón. || Hay que reducir los residuos.
+el envase || Los envases van al contenedor amarillo. || Lava el envase antes de reciclarlo.
+el vidrio || Las botellas de vidrio se reciclan. || El vidrio va al contenedor verde.
+el cartón || Dobla las cajas de cartón. || El cartón va al contenedor azul.
+el plástico || Hay mucho plástico en el mar. || Evita las bolsas de plástico.
+la lata || Las latas van al contenedor amarillo. || Una lata de refresco.
+el desastre natural || El terremoto fue un desastre natural terrible. || Los desastres naturales son cada vez más frecuentes.
+el terremoto || Hubo un terremoto en Murcia en 2011. || El terremoto destruyó muchas casas.
+el epicentro || El epicentro estaba en el mar. || El epicentro del terremoto fue cerca de Lorca.
+el maremoto || El maremoto provocó olas enormes. || Hubo un maremoto en el Pacífico.
+el tsunami || El tsunami llegó a la costa. || Hay alerta de tsunami.
+el volcán || El volcán de La Palma entró en erupción. || Subimos al volcán.
+la erupción volcánica || La erupción volcánica duró tres meses. || Vimos la erupción volcánica en la tele.
+la lava || La lava destruyó casas. || La lava está muy caliente.
+el cráter || Nos asomamos al cráter. || El cráter del volcán es enorme.
+el huracán || El huracán causó muchos daños. || Se acerca un huracán al Caribe.
+la inundación || Las inundaciones cortaron las carreteras. || La DANA provocó inundaciones.
+la sequía || La sequía afecta a la agricultura. || Hay sequía en el sur de España.
+el incendio forestal || El incendio forestal quemó mil hectáreas. || En verano hay riesgo de incendio forestal.
+el fuego || Los bomberos apagaron el fuego. || Está prohibido hacer fuego en el bosque.
+el círculo || Dibuja un círculo. || Nos sentamos en círculo.
+el cuadrado || Un cuadrado tiene cuatro lados iguales. || La mesa es un cuadrado.
+el rectángulo || La puerta es un rectángulo. || Dibuja un rectángulo.
+rectangular || La mesa es rectangular. || El salón es rectangular.
+el triángulo || Dibuja un triángulo. || El triángulo tiene tres lados.
+triangular || La señal es triangular. || Es una plaza triangular.
+el cubo || El dado es un cubo. || Llena el cubo de agua.
+el lado || El cuadrado tiene cuatro lados. || Siéntate a mi lado.
+la cara || El cubo tiene seis caras. || Lávate la cara.
+la diagonal || Traza la diagonal del cuadrado. || La calle cruza en diagonal.
+alto || La puerta mide dos metros de alto.
+ancho || La mesa mide un metro de ancho. || ¿Cuánto mide de ancho?
+largo || La piscina mide 25 metros de largo. || El sofá tiene dos metros de largo.
+el fondo || El armario tiene sesenta centímetros de fondo. || La cocina está al fondo.
+la superficie || La superficie del piso es de 90 metros. || La superficie está mojada.
+la capacidad || El estadio tiene capacidad para 50.000 personas. || La botella tiene capacidad de un litro.
+la distancia || ¿Qué distancia hay hasta Alicante? || Mantén la distancia de seguridad.
+el peso || El peso máximo es de 23 kilos. || He perdido peso.
+el metro || El sofá mide dos metros. || Voy en metro.
+el centímetro || Mide ciento ochenta centímetros. || Corta dos centímetros.
+el milímetro || La pieza mide cinco milímetros. || Ha llovido diez milímetros.
+el kilómetro || Corro diez kilómetros. || Estamos a cien kilómetros de Murcia.
+el metro cuadrado || El metro cuadrado en Madrid es muy caro.
+el metro cúbico || La piscina tiene cien metros cúbicos. || Pagamos el agua por metro cúbico.
+el gramo || Doscientos gramos de jamón, por favor. || Pesa cincuenta gramos.
+el kilogramo || El paquete pesa dos kilogramos. || El precio es por kilogramo.
+el miligramo || La pastilla tiene 500 miligramos. || Tome diez miligramos al día.
+el litro || Compra dos litros de leche. || El depósito tiene cincuenta litros.
