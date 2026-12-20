@@ -1,6 +1,6 @@
 // Офлайн-кэш. Приложение и course.json: сначала сеть, при отсутствии — кэш.
 // Файлы тем (data/vocab, data/lessons) меняются только с новой версией: отдаём из кэша сразу и тихо обновляем.
-const C = 'esp-v12';
+const C = 'esp-v13';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('esp-') && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())
