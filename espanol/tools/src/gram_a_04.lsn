@@ -1,0 +1,339 @@
+@id g-a-25
+@level A2
+@title Pretérito indefinido regular e irregular
+@ru Прошедшее завершённое время (indefinido)
+= conj indef: hablar comer vivir
+@drill indef: hablar trabajar llegar buscar empezar comer vivir escribir leer ser ir tener estar hacer poder poner decir venir querer saber dar ver pedir dormir
+# Употребление
+Законченное действие в **завершённом** периоде прошлого: *ayer, anoche, el lunes pasado, la semana pasada, en 2020, hace dos años*.
+> Ayer trabajé diez horas. | Вчера я работал десять часов.
+> En 2022 nos mudamos a España. | В 2022 году мы переехали в Испанию.
+# Неправильные с особой основой
+Окончания без ударения: *-e, -iste, -o, -imos, -isteis, -ieron*.
+| tener → tuv- | estar → estuv- | poder → pud- | poner → pus- |
+| saber → sup- | querer → quis- | hacer → hic- (hizo) | venir → vin- |
+| decir → dij- (dijeron) | traer → traj- | conducir → conduj- | andar → anduv- |
+= conj indef: ser tener hacer decir
+! *Ser* и *ir* имеют одинаковые формы: *fui, fuiste, fue…* Значение понятно из контекста: *Fui a Madrid* / *Fue un día fantástico*.
+*dar → di, diste, dio*; *ver → vi, viste, vio* (без ударения).
+# Изменения в 3-м лице
+- *-ir* с чередованием: *pedir → pidió, pidieron*; *dormir → durmió, durmieron*; *sentir → sintió*.
+- гласная + *-er/-ir*: *leer → leyó, leyeron*; *oír → oyó*; *construir → construyó*.
+- орфография в *yo*: *buscar → busqué, llegar → llegué, empezar → empecé*.
+== EX
+i: Ayer yo ___ con mi madre. {hablar} = hablé
+i: ¿Tú ___ la película? {ver} = viste
+i: Nosotros ___ en un restaurante. {comer} = comimos
+i: Ellos ___ a Rusia en verano. {ir} = fueron
+i: El año pasado ___ (yo) a conducir. {aprender} = aprendí
+i: Yo ___ a las nueve. {llegar} = llegué
+i: ¿Qué ___ (tú) el sábado? {hacer} = hiciste
+i: Mi hermana no ___ venir. {poder} = pudo
+i: Ellos me ___ la verdad. {decir} = dijeron
+i: Anoche el niño ___ muy mal. {dormir} = durmió
+i: ¿Dónde ___ (vosotros) las llaves? {poner} = pusisteis
+c: Ayer ___ un día fantástico. | fui | *fue | estuvo
+c: El camarero ___ la cuenta. Nosotros la ___ . | pidió / pedimos | *trajo / pedimos | trajo / pidimos
+c: Yo ___ el libro en dos días. | leyí | *leí | leió
+g: El verano pasado [estuvimos] en Granada y [vimos] la Alhambra.
+t: Вчера я купил новый телефон. = Ayer compré un móvil nuevo. / Ayer compré un teléfono nuevo.
+t: Где ты был в субботу? = ¿Dónde estuviste el sábado?
+== TEST
+i: Yo ___ ayer a las seis. {empezar} = empecé
+i: Ella ___ a Madrid en tren. {ir} = fue
+i: Nosotros ___ mucho. {trabajar} = trabajamos
+i: Ellos ___ en casa todo el día. {estar} = estuvieron
+i: ¿Quién ___ eso? {decir} = dijo
+i: Yo no ___ nada. {hacer} = hice
+c: Hace dos años ___ a España. | venimos | *vinimos | veníamos
+t: Мы приехали в 2022 году. = Llegamos en 2022. / Llegamos en el 2022. / Vinimos en 2022.
+
+@id g-a-26
+@level A2
+@title Futuro simple de indicativo
+@ru Простое будущее время
+= conj fut: hablar comer vivir
+@drill fut: hablar comer vivir estar ir tener poner salir venir poder saber hacer decir querer haber
+# Образование
+Окончания **добавляются к инфинитиву**: *-é, -ás, -á, -emos, -éis, -án* (одинаковы для всех спряжений).
+# Неправильные основы
+| tener → tendr- | poner → pondr- | salir → saldr- | venir → vendr- |
+| poder → podr- | saber → sabr- | haber → habr- | querer → querr- |
+| hacer → har- | decir → dir- | valer → valdr- | caber → cabr- |
+# Употребление
+- Будущие действия, прогнозы: *Mañana lloverá en el norte.*
+- Обещания: *Te llamaré esta noche.*
+- Предположение о настоящем: *¿Dónde está Ana? — Estará en casa* (наверное, дома).
+- Условие с *si* + настоящее: *Si tengo tiempo, iré.*
+> El año que viene hablaré mejor español. | В следующем году я буду говорить по-испански лучше.
+> ¿Qué hora es? — Serán las diez. | Который час? — Наверное, около десяти.
+! *Ir a* + инф. — план, намерение; *futuro* — прогноз, обещание, более нейтрально.
+== EX
+i: Mañana yo ___ temprano. {levantarse} = me levantaré
+i: ¿___ (tú) a la fiesta? {venir} = Vendrás
+i: Nosotros ___ en julio. {viajar} = viajaremos
+i: El tren ___ a las ocho. {salir} = saldrá
+i: No te preocupes, lo ___ (yo) mañana. {hacer} = haré
+i: ¿Qué ___ tu madre? {decir} = dirá
+i: Vosotros ___ hacerlo. {poder} = podréis
+i: En el futuro ___ (haber) coches sin conductor. = habrá
+c: ¿Dónde está Juan? — No sé, ___ en la oficina. | está | *estará | estuvo || Предположение о настоящем.
+c: Si tengo tiempo, ___ al gimnasio. | voy a ir | *iré | fui
+c: Te lo ___ mañana. | dicé | *diré | deciré
+g: El año que viene [tendré] más tiempo y [aprenderé] a tocar la guitarra.
+t: Я позвоню тебе вечером. = Te llamaré esta noche. / Te llamaré por la noche.
+t: Завтра будет дождь. = Mañana lloverá.
+== TEST
+i: Ellos ___ mañana. {volver} = volverán
+i: Yo ___ la respuesta pronto. {saber} = sabré
+i: ¿Dónde ___ (tú) las maletas? {poner} = pondrás
+c: ¿Cuántos años tiene? — ___ unos cuarenta. | Tiene | *Tendrá
+i: Nosotros ___ que esperar. {tener} = tendremos
+t: Мы будем жить у моря. = Viviremos cerca del mar. / Viviremos junto al mar.
+
+@id g-a-27
+@level A2
+@title Pretérito perfecto de indicativo
+@ru Прошедшее совершённое (perfecto): he hablado
+@drill perf: hablar comer vivir hacer ver escribir decir poner volver abrir romper estar ir ser
+# Образование
+*haber* в настоящем + причастие.
+| he | hemos |
+| has | habéis |
+| ha | han + hablado / comido / vivido |
+Причастие: *-ar → -ado*, *-er/-ir → -ido*. Неправильные: *abrir → abierto, decir → dicho, escribir → escrito, hacer → hecho, morir → muerto, poner → puesto, romper → roto, ver → visto, volver → vuelto, descubrir → descubierto*.
+# Употребление
+Действие в **незавершённом** периоде, связанном с настоящим: *hoy, esta mañana, esta semana, este año, últimamente*; опыт в жизни: *alguna vez, nunca, ya, todavía no*.
+> Hoy he trabajado mucho. | Сегодня я много работал.
+> ¿Has estado alguna vez en Rusia? | Ты когда-нибудь был в России?
+> Todavía no he terminado. | Я ещё не закончил.
+# Perfecto или indefinido
+- *Esta mañana he desayunado* (сегодня) — *Ayer desayuné* (вчера).
+- *He ido a Italia tres veces* (опыт) — *En 2019 fui a Italia* (конкретная дата).
+! Части *haber* + причастие не разделяются: *Lo he visto* (не «he lo visto»), *Ya he comido*.
+== EX
+i: Hoy yo ___ mucho. {trabajar} = he trabajado
+i: ¿___ (tú) la nueva película? {ver} = Has visto
+i: Nosotros todavía no ___ . {comer} = hemos comido
+i: Mi hijo ___ el vaso. {romper} = ha roto
+i: ¿Quién ___ la ventana? {abrir} = ha abierto
+i: Ellos ___ una carta. {escribir} = han escrito
+i: ¿Qué ___ (vosotros) este fin de semana? {hacer} = habéis hecho
+i: Ya ___ (yo) de vacaciones. {volver} = he vuelto
+c: Esta semana ___ dos veces al cine. | fui | *he ido | iba
+c: El año pasado ___ a Roma. | he ido | *fui
+c: ¿___ alguna vez paella? | Comiste | *Has comido
+c: Lo ___ dicho mil veces. | he lo | *te lo he || Порядок: местоимения перед *haber*.
+c: Todavía no ___ el libro. | leí | *he leído | leo
+g: Este año [he aprendido] mucho español, pero el año pasado [aprendí] poco.
+t: Ты когда-нибудь был в Мадриде? = ¿Has estado alguna vez en Madrid?
+t: Я уже позавтракал. = Ya he desayunado.
+== TEST
+i: Hoy ___ (yo) temprano. {levantarse} = me he levantado
+i: ¿Dónde ___ (tú) mis gafas? {poner} = has puesto
+i: Ella nunca ___ la verdad. {decir} = ha dicho
+c: Ayer ___ a mis padres. | he llamado | *llamé
+c: Esta mañana ___ a mis padres. | *he llamado | llamé
+i: Nosotros ___ el problema. {resolver} = hemos resuelto
+t: Я ещё не видел этот фильм. = Todavía no he visto esta película. / Aún no he visto esta película. / No he visto esta película todavía.
+
+@id g-a-28
+@level A2
+@title Los pronombres de objeto directo
+@ru Местоимения прямого дополнения: lo, la, los, las
+# Формы
+| me | меня |
+| te | тебя |
+| lo / la | его, её, Вас (usted); его (предмет) |
+| nos | нас |
+| os | вас |
+| los / las | их, Вас (ustedes) |
+> ¿Tienes el libro? — Sí, lo tengo. | Книга у тебя? — Да, у меня.
+> ¿Conoces a María? — Sí, la conozco. | Ты знаешь Марию? — Да, знаю её.
+> Las llaves... no las encuentro. | Ключи... не могу их найти.
+# Позиция
+- Перед спрягаемым глаголом: *Lo compro. No lo sé.*
+- После инфинитива, герундия, утвердительного императива — слитно: *Voy a comprarlo / Lo voy a comprar. Estoy leyéndolo / Lo estoy leyendo. Cómpralo.*
+- С отрицательным императивом — перед глаголом: *No lo compres.*
+! *Lo* также заменяет целое высказывание: *¿Sabes que Ana se casa? — Sí, lo sé.*
+В Испании для мужчин часто используется *le* вместо *lo* (*leísmo*): *Le veo* — допустимо.
+== EX
+c: ¿Compras el pan? — Sí, ___ compro. | la | *lo | le
+c: ¿Ves a tus padres a menudo? — Sí, ___ veo cada domingo. | les | *los | las
+c: ¿Dónde está la revista? — No ___ encuentro. | lo | *la | le
+c: ¿Me quieres? — Sí, ___ quiero. | me | *te | lo
+c: ¿Sabes dónde vive? — No, no ___ sé. | la | *lo | le || *Lo* — заменяет всё высказывание.
+i: Voy a llamar a Ana. → Voy a ___ . = llamarla
+i: Estoy leyendo el periódico. → ___ estoy leyendo. = Lo
+i: Compra las entradas. → ___ . (imperativo) = Cómpralas
+c: Las gafas... ¿___ has visto? | les | *las | los
+i: ¿Os ayudo? — Sí, ayúda___ , por favor. = nos || *Ayúdanos* — «помоги нам».
+g: — ¿Has hecho los deberes? — Sí, [los] he hecho. — ¿Y la cama? — No, no [la] he hecho.
+t: Я его не знаю. = No lo conozco. / No le conozco. / Yo no lo conozco.
+t: Ты видел мои ключи? — Нет, не видел их. = ¿Has visto mis llaves? — No, no las he visto.
+== TEST
+c: ¿Tienes el pasaporte? — Sí, ___ tengo. | la | *lo
+c: ¿Conoces a mis hermanas? — No, no ___ conozco. | los | *las | les
+i: Quiero ver la película. → Quiero ___ . = verla
+c: No ___ compres, es muy caro. | compres lo | *lo || *No lo compres*.
+c: ¿Nos llamas mañana? — Sí, ___ llamo. | nos | *os | los
+t: Купи его! (хлеб) = ¡Cómpralo!
+
+@id g-a-29
+@level A2
+@title Pretérito imperfecto de indicativo
+@ru Прошедшее незавершённое (imperfecto)
+= conj imperf: hablar comer vivir
+@drill imperf: hablar trabajar estar jugar comer tener vivir querer ser ir ver hacer poder
+# Образование
+- *-ar*: *-aba, -abas, -aba, -ábamos, -abais, -aban*
+- *-er/-ir*: *-ía, -ías, -ía, -íamos, -íais, -ían*
+Всего три неправильных глагола:
+= conj imperf: ser ir ver
+# Употребление
+- Привычка в прошлом («раньше…»): *De niño jugaba al fútbol todos los días.*
+- Описание людей, мест, обстановки: *La casa era grande y tenía un jardín.*
+- Фон, на котором происходит событие (*indefinido*): *Llovía cuando salí de casa.*
+- Время и возраст в прошлом: *Eran las diez. Tenía veinte años.*
+> Antes vivíamos en Moscú. | Раньше мы жили в Москве.
+> Cuando era pequeño, me encantaba el chocolate. | В детстве я обожал шоколад.
+Маркеры: *antes, de niño, cuando era joven, siempre, normalmente, todos los días, a menudo*.
+! *Imperfecto* — «каким было, что обычно происходило»; *indefinido* — «что произошло, одно событие».
+== EX
+i: De niño yo ___ en el campo. {vivir} = vivía
+i: Antes nosotros ___ mucho. {viajar} = viajábamos
+i: Mi abuelo ___ muy alto. {ser} = era
+i: Cada verano ___ (nosotros) a la playa. {ir} = íbamos
+i: ¿Qué ___ (tú) de pequeño? {querer} = querías
+i: La casa ___ un jardín precioso. {tener} = tenía
+i: Ellos ___ la tele todas las noches. {ver} = veían
+c: Cuando ___ diez años, aprendí a nadar. | tuve | *tenía | tengo
+c: ___ las once cuando llegó. | Fueron | *Eran | Son
+c: Mientras yo ___ , sonó el teléfono. | cocinó | *cocinaba | cocino
+c: Ayer ___ a Juan en la calle. | veía | *vi || Одно событие — *indefinido*.
+g: Cuando [era] joven, [trabajaba] en una fábrica y [vivía] con mis padres.
+t: Раньше я курил. = Antes fumaba. / Antes yo fumaba.
+t: В детстве я жил в Москве. = De niño vivía en Moscú. / Cuando era niño vivía en Moscú. / De pequeño vivía en Moscú.
+== TEST
+i: Antes ellos ___ en Valencia. {vivir} = vivían
+i: Nosotros ___ al colegio a pie. {ir} = íbamos
+i: El hotel ___ muy bonito. {ser} = era
+c: Llovía cuando ___ de casa. | salía | *salí
+c: De pequeña ___ mucho. | leí | *leía
+t: Было восемь часов. = Eran las ocho.
+
+@id g-a-30
+@level A2
+@title Los pronombres de objeto indirecto
+@ru Местоимения косвенного дополнения: le, les; двойные местоимения
+# Формы
+*me, te, le, nos, os, les* — «кому?»: *Te doy el libro. Le escribo a mi madre.*
+! Часто дублируются с существительным: *Le doy el regalo a Juan. Les digo a mis hijos…*
+# Порядок двух местоимений
+Сначала косвенное, потом прямое: *Me lo das. Te la compro.*
+*Le / les* + *lo, la, los, las* → **se**: *Le doy el libro → Se lo doy.* (не «le lo»)
+> ¿Le has dado las llaves a Ana? — Sí, se las he dado. | Ты дал Ане ключи? — Да, дал.
+> ¿Me lo explicas? | Объяснишь мне это?
+> Dímelo. / No me lo digas. | Скажи мне это. / Не говори мне.
+Позиция — как у прямого: перед спрягаемым глаголом, после инфинитива/герундия/императива: *Voy a dártelo. Estoy escribiéndole.*
+== EX
+c: ___ escribo una carta a mi abuela. | La | *Le | Se
+c: ¿___ das tu número? (мне) | Te | *Me | Le
+c: A mis padres ___ regalo un viaje. | le | *les | los
+c: Le doy el libro a Juan. → ___ doy. | Le lo | *Se lo | Lo le
+c: ¿Me compras el pan? — Sí, ___ compro. | me lo | *te lo | se lo
+c: Les envío las fotos. → ___ envío. | Les las | *Se las | Las les
+c: ¿Puedes dar___ ? (дать мне его) | lome | *melo | mele
+i: Explica la regla a los alumnos. → Explíca___ . (им её) = sela
+i: Dame la sal. → Dá___ . (мне её) = mela
+g: — ¿Le has dicho la verdad a tu jefe? — No, todavía no [se la] he dicho.
+t: Я ему звоню каждый день. = Le llamo todos los días. / Lo llamo todos los días.
+t: Дай мне это! = ¡Dámelo!
+== TEST
+c: ___ digo a ella. | La | *Le
+c: Le traigo un café. → ___ traigo. | Le lo | *Se lo
+c: ¿Os doy las llaves? — Sí, ___ . | dánoslos | *dánoslas | dáoslas
+i: Le compro flores a mi mujer. → ___ compro. = Se las
+c: Nos lo ha dicho. ≈ «Он сказал ___ это». | им | *нам | вам
+t: Не говори мне этого. = No me lo digas.
+
+@id g-a-31
+@level A2
+@title Comparativos: tan, tanto como / más, menos que
+@ru Сравнение: tan… como, tanto… como, más/menos… que
+# Неравенство
+*más / menos* + прилаг./сущ./наречие + *que*: *Madrid es más grande que Valencia. Tengo menos tiempo que tú.*
+С глаголом: *Trabajo más que tú.* С числом — *de*: *más de cien euros*.
+# Равенство
+- *tan* + прилаг./наречие + *como*: *Es tan alto como su padre.*
+- *tanto, tanta, tantos, tantas* + сущ. + *como*: *Tengo tantos libros como tú. No hay tanta gente como ayer.*
+- глагол + *tanto como*: *Come tanto como yo.*
+# Неправильные формы
+*bueno → mejor, malo → peor, grande → mayor (о возрасте), pequeño → menor (о возрасте)*; *bien → mejor, mal → peor*.
+> Mi hermano es mayor que yo. | Мой брат старше меня.
+> Este restaurante es mejor que el otro. | Этот ресторан лучше того.
+# Превосходная степень
+*el/la/los/las + más/menos + прилаг. + de*: *Es la ciudad más bonita de España. Es el mejor de la clase.*
+Абсолютная: *-ísimo*: *guapísimo, carísimo, rapidísimo*.
+== EX
+c: Ana es ___ alta ___ María. | más / de | *más / que | tan / que
+c: Mi coche es ___ rápido ___ el tuyo. | tanto / como | *tan / como | tan / que
+c: Tengo ___ amigos ___ tú. | tan / como | *tantos / como | tantas / como
+c: No hay ___ gente ___ ayer. | tanto / como | *tanta / como | tan / como
+c: Este vino es ___ que aquel. | más bueno | *mejor | buenísimo
+c: Mi hermana es ___ que yo: tiene 30 años y yo 35. | mayor | *menor | peor
+c: Cuesta más ___ cien euros. | que | *de
+c: Es el edificio más alto ___ la ciudad. | que | *de | en
+i: caro → (очень дорогой) ___ = carísimo
+i: Hoy hace ___ frío ___ ayer (меньше). = menos / que
+g: Mi piso es [más] pequeño [que] el tuyo, pero tiene [mejores] vistas.
+t: Мой брат старше меня. = Mi hermano es mayor que yo.
+t: Я работаю столько же, сколько ты. = Trabajo tanto como tú.
+== TEST
+c: Es ___ inteligente ___ su madre. | tanto / como | *tan / como
+c: Hay ___ coches ___ antes. | más / de | *más / que
+c: Juan canta ___ que yo. | más bien | *mejor
+c: Es la playa más bonita ___ Alicante. | que | *de
+i: guapo → (очень красивый) ___ = guapísimo
+t: Сегодня холоднее, чем вчера. = Hoy hace más frío que ayer.
+
+@id g-a-32
+@level A2
+@title Algunas funciones de que
+@ru Функции que
+# Que как союз
+Вводит придаточное после глаголов речи и мысли: *Dice que viene. Creo que tienes razón. Sé que es difícil.*
+! В испанском *que* не опускают: *Creo que sí* (не «creo sí»).
+# Que как относительное местоимение
+«который», для людей и предметов: *El chico que vive aquí es médico. El libro que leo es interesante.*
+С предлогом и артиклем: *la casa en la que vivo, el amigo con el que viajo*.
+# Lo que
+«то, что»: *Lo que dices es verdad. No entiendo lo que pasa.*
+# Сравнение и выражения
+- *más… que, menos… que*
+- *tener que, hay que* + инф.
+- *¡Que + subjuntivo!* (пожелание): *¡Que aproveche! ¡Que te vaya bien!*
+- *Es que…* (дело в том, что): *No puedo ir, es que estoy enfermo.*
+> Mi madre dice que la llame. | Мама просит, чтобы я ей позвонил.
+> El piso que hemos alquilado tiene terraza. | В квартире, которую мы сняли, есть терраса.
+> ¡Que tengas un buen día! | Хорошего дня!
+== EX
+c: Creo ___ va a llover. | — | *que | lo que
+c: El hombre ___ habla es mi jefe. | quien | *que | lo que
+c: No entiendo ___ dices. | que | *lo que | el que
+c: Es la casa en ___ nací. | que | *la que | lo que
+c: ¿Vienes? — No puedo, ___ tengo mucho trabajo. | por qué | *es que | lo que
+c: ¡___ aproveche! | Lo que | *Que | Qué
+i: El coche ___ compré es rojo. = que
+i: ___ más me gusta es el mar. (то, что) = Lo que
+g: Mi amigo me ha dicho [que] el restaurante [que] está en la plaza es muy bueno.
+t: Я думаю, что ты прав. = Creo que tienes razón.
+t: То, что ты говоришь, — неправда. = Lo que dices no es verdad.
+t: Хорошего дня! = ¡Que tengas un buen día! / ¡Que tenga un buen día!
+== TEST
+c: Dice ___ está cansado. | lo que | *que
+c: La chica ___ conocí ayer es rusa. | lo que | *que
+c: Haz ___ quieras. | que | *lo que
+c: El amigo con ___ vivo es italiano. | que | *el que | lo que
+t: Я знаю, что это трудно. = Sé que es difícil.
+c: ¡___ te mejores! | Qué | *Que

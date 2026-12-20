@@ -1,0 +1,358 @@
+@id g-a-01
+@level A1
+@title Los artículos y los sustantivos: género y número
+@ru Артикли и существительные: род и число
+# Род существительных
+В испанском два рода: мужской и женский. Среднего рода у существительных нет.
+- Обычно мужской род: на *-o* (*el libro*), на *-or* (*el color*), на *-aje* (*el viaje*).
+- Обычно женский род: на *-a* (*la casa*), на *-ción/-sión* (*la canción*), на *-dad/-tad* (*la ciudad*), на *-umbre* (*la costumbre*).
+! Исключения нужно запомнить: *el día, el mapa, el problema, el idioma, el sofá* — мужской род; *la mano, la radio, la foto, la moto* — женский.
+Слова на *-e* и на согласную бывают обоих родов: *el coche, la noche; el árbol, la sal*. Учите их сразу с артиклем.
+# Артикли
+| | ед. ч. муж. | ед. ч. жен. | мн. ч. муж. | мн. ч. жен. |
+| определённый | el | la | los | las |
+| неопределённый | un | una | unos | unas |
+*Un/una* — «какой-то, один»: о предмете говорят впервые. *El/la* — конкретный, уже известный предмет.
+> Tengo un perro. El perro se llama Rex. | У меня есть собака. Собаку зовут Рекс.
+! Перед ударным *a-/ha-* у слов женского рода в единственном числе ставится *el*: *el agua, el aula, el hambre*. Но во множественном числе: *las aguas, las aulas*.
+Слияния: *a + el = al*, *de + el = del*: *Voy al cine. Vengo del trabajo.*
+# Множественное число
+- На гласную: + *-s*: *casa → casas*, *café → cafés*.
+- На согласную: + *-es*: *ciudad → ciudades*, *profesor → profesores*.
+- *-z → -ces*: *lápiz → lápices*, *vez → veces*.
+- Слова на безударный слог с *-s* не меняются: *el lunes → los lunes*, *la crisis → las crisis*.
+! Ударение может появиться или исчезнуть: *joven → jóvenes*, *canción → canciones*.
+Мужской род во множественном числе может обозначать смешанную группу: *los padres* — «родители», *los hermanos* — «братья и сёстры».
+== EX
+c: ___ problema es difícil. | La | *El | Los || *Problema* — мужской род, хотя оканчивается на -a.
+c: ___ canción es muy bonita. | El | *La | Un || Слова на *-ción* — женского рода.
+c: Tengo ___ hermanos: Ana y Luis. | *dos | dos los | las dos || *Hermanos* = брат и сестра вместе.
+c: ___ agua está fría. | La | *El | Lo || Перед ударным *a-* в ед. ч.: *el agua*, но она остаётся женского рода (*fría*).
+i: Un lápiz, dos ___ . = lápices || *-z → -ces*.
+i: Una ciudad, tres ___ . = ciudades
+i: Un lunes, dos ___ . = lunes || Безударный конечный слог на -s — форма не меняется.
+i: Un joven, muchos ___ . = jóvenes || Во множественном числе появляется знак ударения.
+i: Una canción, dos ___ . = canciones || Знак ударения исчезает.
+g: Vamos [al] cine y luego volvemos [del] centro en metro. || *a + el = al*, *de + el = del*.
+c: ¿Tienes ___ bolígrafo? — Sí, toma. | *un | el | uno || Спрашиваем о любом, неконкретном предмете.
+c: ___ mano | *la | el | lo || *La mano* — исключение, женский род.
+m: el día = день ; la mano = рука ; el mapa = карта ; la foto = фото ; el idioma = язык
+t: У меня есть машина. Машина красная. = Tengo un coche. El coche es rojo. / Tengo un coche, el coche es rojo.
+== TEST
+c: ___ ciudad | el | *la | los
+c: ___ sofá | *el | la | las
+i: El profesor, los ___ . = profesores
+i: La vez, las ___ . = veces
+c: Necesito ___ aspirina. | *una | la | un
+c: ___ aula 3 está cerrada. | La | *El | Las
+c: los ___ (родители) | *padres | padre | madres
+g: Hoy vamos [a la] playa y mañana [al] museo.
+
+@id g-a-02
+@level A1
+@title El verbo ser
+@ru Глагол ser
+= conj pres: ser
+# Когда используется ser
+- Имя и личность: *Soy Alexey.*
+- Национальность и происхождение: *Soy ruso. Somos de Moscú.*
+- Профессия: *Ella es médica.* (без артикля!)
+- Описание, характер, постоянные черты: *Es alto y simpático.*
+- Материал: *La mesa es de madera.*
+- Принадлежность: *El libro es de Ana.*
+- Время и дата: *Son las tres. Hoy es lunes.*
+- Цена (общая сумма): *¿Cuánto es? — Son diez euros.*
+- Место события: *La fiesta es en mi casa.*
+> ¿De dónde eres? — Soy de Rusia, pero vivo en España. | Откуда ты? — Я из России, но живу в Испании.
+> Mi hermana es profesora. | Моя сестра — учительница.
+! В испанском местоимение часто опускают: *Soy estudiante* = «Я студент». Форма глагола уже показывает лицо.
+# Отрицание и вопрос
+Отрицание: *no* перед глаголом: *No soy francés.* Вопрос — интонацией и знаками *¿ ?*: *¿Eres de aquí?*
+Время: *Es la una* (ед. ч.!), но *Son las dos, son las tres y media.*
+== EX
+c: Yo ___ de Rusia. | *soy | es | eres
+c: ¿Vosotros ___ estudiantes? | somos | *sois | son
+c: Ella ___ médica. | *es | está | son || Профессия — *ser*, без артикля.
+c: ___ la una y cuarto. | Son | *Es | Está || *La una* — единственное число.
+c: ___ las cinco. | Es | *Son | Están
+i: Nosotros ___ de Torrevieja. {ser} = somos
+i: ¿Tú ___ española? {ser} = eres
+i: Ellos ___ muy simpáticos. {ser} = son
+i: La mesa ___ de madera. {ser} = es
+c: El coche ___ de mi padre. | *es | son | está || Принадлежность — *ser de*.
+c: Juan ___ profesor. | es un | *es | está || Профессию называем без артикля.
+o: ¿De dónde sois vosotros? = Откуда вы?
+t: Я не испанец, я русский. = No soy español, soy ruso. / Yo no soy español, soy ruso.
+t: Сегодня понедельник. = Hoy es lunes.
+== TEST
+i: Yo ___ Alexey. {ser} = soy
+i: Vosotros ___ de Valencia. {ser} = sois
+c: ¿Qué hora es? — ___ las ocho. | Es | *Son | Están
+c: Mi madre ___ enfermera. | *es | es una | está
+c: La fiesta ___ en casa de Marta. | está | *es | son || Место события — *ser*.
+t: Сколько с меня? — Двадцать евро. = ¿Cuánto es? — Son veinte euros.
+c: Nosotros no ___ franceses. | son | *somos | sois
+o: Mi hermano es alto y moreno. = Мой брат высокий и смуглый.
+
+@id g-a-03
+@level A1
+@title Los adjetivos
+@ru Прилагательные
+# Согласование
+Прилагательное согласуется с существительным в роде и числе и обычно стоит **после** него: *una casa grande, unos chicos simpáticos.*
+| окончание | муж. | жен. | мн. ч. |
+| -o / -a | alto | alta | altos, altas |
+| -e | grande | grande | grandes |
+| согласная | azul, fácil | azul, fácil | azules, fáciles |
+| -or, национальность на согласную | trabajador, español | trabajadora, española | trabajadores, españolas |
+! Прилагательные на *-ista* одинаковы для обоих родов: *un chico optimista, una chica optimista*.
+Если существительные разного рода — прилагательное в мужском роде мн. ч.: *el padre y la madre son altos*.
+# Позиция
+Некоторые прилагательные перед существительным сокращаются: *bueno → buen*, *malo → mal* (перед м. р. ед. ч.): *un buen amigo, un mal día*. *Grande → gran* перед любым ед. ч. и значит «великий»: *un gran escritor* — «великий писатель», *un escritor grande* — «крупный, большой».
+# Цвета
+*rojo, amarillo, blanco, negro* изменяются по родам; *azul, verde, gris, marrón* — только по числам; *naranja, rosa, violeta* часто не изменяются: *camisas naranja*.
+== EX
+c: Una casa ___ . | *bonita | bonito | bonitas
+c: Unos libros ___ . | interesante | *interesantes | interesantos
+c: Mi hermana es muy ___ . | trabajador | *trabajadora | trabajadores
+c: Es un chico muy ___ . | *optimista | optimisto | optimistas
+i: Las chicas son ___ . {alemán} = alemanas
+i: Los coches son ___ . {azul} = azules
+i: Es una lección ___ . {fácil} = fácil
+c: Pedro es un ___ amigo. | bueno | *buen | buena || Перед м. р. ед. ч. *bueno → buen*.
+c: Hoy es un ___ día. | malo | *mal | mala
+c: Cervantes es un ___ escritor. | grande | *gran | grandes || *Gran* перед существительным — «великий».
+i: Mis padres son muy ___ . {simpático} = simpáticos || Смешанная группа — мужской род мн. ч.
+g: Tengo una camisa [blanca] y unos pantalones [negros]. || *blanco, negro* согласуются в роде и числе.
+t: У меня большая квартира. = Tengo un piso grande. / Tengo una casa grande.
+t: Это очень интересные книги. = Son unos libros muy interesantes. / Son libros muy interesantes.
+== TEST
+c: Unas mesas ___ . | redondo | *redondas | redondos
+i: Una ciudad ___ . {español} = española
+i: Unos pantalones ___ . {gris} = grises
+c: Es una ___ idea. | buen | *buena | bueno
+c: Ana y Luis son ___ . | altas | *altos | alto
+c: Un hombre ___ . | *pesimista | pesimisto | pesimistas
+o: Tengo un coche rojo y nuevo. = У меня новая красная машина.
+c: Picasso es un ___ pintor. | *gran | grande | grandes
+
+@id g-a-04
+@level A1
+@title Hay / estar para localizar
+@ru Hay и estar: где что находится
+# Hay — «есть, имеется»
+*Hay* (от *haber*) — одна форма для ед. и мн. ч. Говорит о **существовании**: что-то есть, где-то есть. Используется с *un/una/unos*, числами, *mucho*, без артикля, но **не** с *el/la*.
+> En mi calle hay una farmacia. | На моей улице есть аптека.
+> Hay muchos turistas en verano. | Летом много туристов.
+> ¿Hay un banco por aquí? | Здесь поблизости есть банк?
+# Estar — «находиться»
+*Estar* говорит, **где** находится известный, конкретный предмет: с *el/la*, именами собственными, *mi/tu*.
+= conj pres: estar
+> La farmacia está al lado del banco. | Аптека рядом с банком.
+> ¿Dónde está Juan? — Está en casa. | Где Хуан? — Дома.
+# Предлоги места
+- *encima de / debajo de* — на / под
+- *delante de / detrás de* — перед / за
+- *al lado de, junto a* — рядом с
+- *a la derecha de / a la izquierda de* — справа / слева от
+- *enfrente de* — напротив
+- *dentro de / fuera de* — внутри / снаружи
+- *cerca de / lejos de* — близко / далеко от
+- *entre … y …* — между
+! *De + el = del*: *al lado del cine*.
+== EX
+c: En mi barrio ___ dos supermercados. | están | *hay | son
+c: El supermercado ___ en la plaza. | hay | *está | es
+c: ¿Dónde ___ las llaves? | hay | *están | es
+c: ¿___ una farmacia cerca? | Está | *Hay | Es
+c: Madrid ___ en el centro de España. | hay | *está | es
+c: En la mesa ___ un libro y dos cuadernos. | *hay | están | está
+c: Mis padres ___ en Moscú. | hay | *están | son
+i: El gato está ___ la mesa (под столом). = debajo de
+i: El banco está ___ del hotel (напротив). = enfrente
+i: La parada está ___ la farmacia y el bar (между). = entre
+g: El cine está al lado [del] museo y [hay] un restaurante enfrente.
+t: Где вокзал? = ¿Dónde está la estación?
+t: Здесь есть туалет? = ¿Hay un baño aquí? / ¿Hay baño aquí? / ¿Hay un servicio aquí?
+o: La biblioteca está detrás del ayuntamiento. = Библиотека находится за мэрией.
+== TEST
+c: ¿Dónde ___ el baño? | hay | *está | es
+c: En el centro ___ muchas tiendas. | *hay | están | son
+c: ___ un parque cerca de mi casa. | Está | *Hay | Es
+c: El parque ___ cerca de mi casa. | hay | *está | es
+i: La lámpara está ___ la mesa (на столе). = encima de / sobre
+i: Mi casa está ___ la playa (близко от). = cerca de
+t: На столе есть хлеб? = ¿Hay pan en la mesa?
+c: Las llaves ___ en el bolso. | hay | *están | es
+
+@id g-a-05
+@level A1
+@title Estar + adjetivos y adverbios
+@ru Estar + прилагательные и наречия (состояния)
+# Состояние, а не сущность
+*Estar* + прилагательное — **временное состояние** или результат изменения: *estoy cansado, la sopa está fría, la tienda está cerrada.*
+> Hoy estoy muy cansado. | Сегодня я очень устал.
+> El café está frío. | Кофе остыл (холодный).
+> ¿Cómo estás? — Estoy bien, gracias. | Как ты? — Хорошо, спасибо.
+С наречиями *bien, mal, regular* — только *estar*: *Estoy bien* (не *soy bien*).
+# Типичные прилагательные с estar
+*cansado, enfermo, contento, triste, nervioso, preocupado, enfadado, aburrido (скучающий), lleno, vacío, abierto, cerrado, roto, sucio, limpio, solo, casado, muerto, embarazada*.
+! Значение меняется: *ser aburrido* — быть скучным (характер); *estar aburrido* — скучать. *Ser listo* — умный; *estar listo* — готов. *Ser rico* — богатый; *estar rico* — вкусный.
+# Ser или estar
+- *ser* — что это / какой по сути: *Es alto. Es inteligente. Es de cristal.*
+- *estar* — как сейчас / где: *Está enfermo. Está en Madrid. Está roto.*
+== EX
+c: Hoy ___ muy cansada. | soy | *estoy | es
+c: La puerta ___ abierta. | es | *está | hay
+c: Mi hermano ___ alto y delgado. | *es | está | están || Постоянная черта — *ser*.
+c: ¿Cómo ___ tus padres? — Bien. | son | *están | es
+c: La sopa ___ muy rica. | es | *está || *Estar rico* — быть вкусным.
+c: Esta película ___ muy aburrida. | *es | está || Фильм скучный по сути — *ser*.
+c: Los niños ___ aburridos: no tienen nada que hacer. | son | *están || *Estar aburrido* — скучать.
+c: ¿___ listos? ¡Nos vamos! | Sois | *Estáis || *Estar listo* — быть готовым.
+i: El vaso ___ vacío. {estar} = está
+i: Nosotros ___ muy contentos. {estar} = estamos
+i: Mi abuela ___ muy simpática. {ser} = es
+g: Ana [está] enferma, por eso [está] en casa. Su marido [es] médico.
+t: Магазин закрыт. = La tienda está cerrada.
+t: Я сегодня грустный. = Hoy estoy triste. / Estoy triste hoy.
+== TEST
+c: El coche ___ roto. | es | *está
+c: Pablo ___ muy inteligente. | *es | está
+c: ¿___ bien? Pareces nervioso. | Eres | *Estás
+c: Mi tío ___ rico: tiene tres casas. | *es | está
+c: Este pescado ___ muy rico. | es | *está
+i: Las ventanas ___ sucias. {estar} = están
+i: Yo ___ preocupado por el examen. {estar} = estoy
+t: Мы женаты. = Estamos casados.
+
+@id g-a-06
+@level A1
+@title Presente de indicativo regular
+@ru Настоящее время: правильные глаголы
+= conj pres: hablar comer vivir
+@drill pres: hablar trabajar estudiar comprar escuchar llamar tomar comer beber leer aprender vender vivir escribir abrir recibir subir
+# Три спряжения
+Глаголы делятся по окончанию инфинитива: *-ar* (*hablar*), *-er* (*comer*), *-ir* (*vivir*). Отбрасываем окончание и добавляем личные окончания.
+! *-er* и *-ir* различаются только в формах *nosotros* и *vosotros*: *comemos / vivimos, coméis / vivís*.
+# Употребление
+- Действие сейчас и в настоящий период: *Trabajo en una empresa de transporte.*
+- Привычки: *Los sábados como con mis padres.*
+- Общие истины: *El agua hierve a 100 grados.*
+- Ближайшее будущее с указанием времени: *Mañana trabajo en casa.*
+> ¿Hablas español? — Sí, un poco. | Ты говоришь по-испански? — Да, немного.
+> Vivimos en Torrevieja desde 2022. | Мы живём в Торревьехе с 2022 года.
+Частотность: *siempre, normalmente, a menudo, a veces, nunca*. *Nunca* перед глаголом — без *no*: *Nunca bebo café*; после — с *no*: *No bebo nunca café*.
+== EX
+i: Yo ___ en una oficina. {trabajar} = trabajo
+i: ¿Tú ___ carne? {comer} = comes
+i: Nosotros ___ cerca del mar. {vivir} = vivimos
+i: Vosotros ___ muy bien. {cantar} = cantáis
+i: Ellos ___ muchos libros. {leer} = leen
+i: Mi madre ___ cartas a mano. {escribir} = escribe
+i: ¿Vosotros ___ la puerta? {abrir} = abrís
+c: Nosotros ___ español en la escuela. | aprendimos | *aprendemos | aprenden
+c: Juan nunca ___ café. | no bebe | *bebe | beben
+c: Mi hermana y yo ___ en la misma empresa. | trabajan | *trabajamos | trabajáis || *Mi hermana y yo* = *nosotros*.
+g: Normalmente [desayuno] a las ocho y [salgo|voy] de casa a las nueve. || *salir* — неправильный: *salgo*; подойдёт и *voy*.
+o: Los sábados comemos en casa de mis padres. = По субботам мы обедаем у моих родителей.
+t: Ты живёшь в Испании? = ¿Vives en España? / ¿Tú vives en España?
+t: Они много работают. = Ellos trabajan mucho. / Trabajan mucho.
+== TEST
+i: Yo ___ inglés y español. {hablar} = hablo
+i: Nosotros ___ en un restaurante. {comer} = comemos
+i: Vosotros ___ en Valencia. {vivir} = vivís
+i: Ella ___ el periódico. {leer} = lee
+i: Ellos ___ muchas cartas. {recibir} = reciben
+c: Mis hijos ___ mucho. | estudia | *estudian | estudiamos
+t: Я никогда не пью пиво. = Nunca bebo cerveza. / No bebo nunca cerveza. / Yo nunca bebo cerveza.
+i: ¿Tú ___ por teléfono a tu madre? {llamar} = llamas
+
+@id g-a-07
+@level A1
+@title Presente irregular I: cambio vocálico
+@ru Настоящее время: чередование гласных в корне
+@drill pres: pensar querer empezar cerrar entender preferir perder poder volver dormir contar encontrar recordar pedir repetir servir seguir jugar
+# Чередования
+В ударном корне гласная меняется. Формы *nosotros* и *vosotros* — **без** изменений (корень не ударный).
+= conj pres: pensar volver pedir jugar
+- **e → ie**: *pensar, querer, empezar, cerrar, entender, perder, preferir, sentir*.
+- **o → ue**: *poder, volver, dormir, contar, encontrar, recordar, costar, soler, morir*.
+- **e → i** (только на *-ir*): *pedir, repetir, servir, seguir, vestir*.
+- **u → ue**: только *jugar*.
+> ¿Puedes ayudarme? — Sí, claro. | Можешь мне помочь? — Да, конечно.
+> Las clases empiezan a las nueve. | Занятия начинаются в девять.
+> Siempre pido paella. | Я всегда заказываю паэлью.
+! *Seguir*: *sigo, sigues…* (u исчезает в *sigo*). *Soler* + инфинитив = «обычно делать»: *Suelo comer a las dos.*
+== EX
+i: Yo ___ ir al cine. {querer} = quiero
+i: ¿Tú ___ bien? {dormir} = duermes
+i: Nosotros ___ mañana. {volver} = volvemos || У *nosotros* чередования нет.
+i: La película ___ a las diez. {empezar} = empieza
+i: ¿Cuánto ___ este libro? {costar} = cuesta
+i: Ellos ___ al fútbol los sábados. {jugar} = juegan
+i: El profesor ___ la pregunta. {repetir} = repite
+i: Yo siempre ___ un café con leche. {pedir} = pido
+i: ¿Vosotros ___ venir? {poder} = podéis
+c: Yo no ___ la pregunta. | entendo | *entiendo | entiende
+c: Nosotros ___ ir en tren. | *preferimos | prefierimos | prefieren
+c: ¿A qué hora ___ la tienda? | cerra | *cierra | cierran
+g: Normalmente [suelo] cenar a las nueve, pero hoy [vuelvo] tarde del trabajo.
+t: Я не помню его имени. = No recuerdo su nombre. / No me acuerdo de su nombre.
+t: Мы хотим пойти на пляж. = Queremos ir a la playa.
+== TEST
+i: Yo no ___ las llaves. {encontrar} = encuentro
+i: Mi hijo ___ al tenis. {jugar} = juega
+i: ¿Qué ___ tú? {pensar} = piensas
+i: Nosotros ___ ocho horas. {dormir} = dormimos
+i: Ellos ___ la cuenta. {pedir} = piden
+c: El concierto ___ a las ocho. | empeza | *empieza | empiezan
+c: Yo ___ por esta calle. | sego | *sigo | sigue
+t: Ты можешь закрыть окно? = ¿Puedes cerrar la ventana?
+
+@id g-a-08
+@level A1
+@title Presente irregular II
+@ru Настоящее время: неправильная 1-я форма и полностью неправильные
+@drill pres: hacer tener decir oír poner salir traer conocer conducir traducir construir saber ver ir dar venir estar
+# Неправильная форма «yo»
+- *-go*: *hacer → hago, poner → pongo, salir → salgo, traer → traigo, caer → caigo*.
+- *-zco* (глаголы на гласная + *-cer/-cir*): *conocer → conozco, conducir → conduzco, traducir → traduzco, parecer → parezco*.
+- *saber → sé, ver → veo, dar → doy, estar → estoy*.
+# Двойная неправильность
+*tener, venir, decir* — *-go* в *yo* + чередование в корне; *oír* — *oigo, oyes…*
+= conj pres: tener venir decir oír
+# Ir и -uir
+= conj pres: ir construir
+Глаголы на *-uir* (*construir, destruir, incluir, huir*) получают *y*: *construyo, construyes…*
+! Орфографические изменения — не неправильность: *coger → cojo, elegir → elijo* (сохраняем звук [х]).
+> ¿Qué haces esta tarde? — Salgo con unos amigos. | Что делаешь вечером? — Иду гулять с друзьями.
+> No conozco a tu hermano. | Я не знаком с твоим братом.
+> No sé dónde está. | Не знаю, где это.
+# Saber или conocer
+*Saber* — знать факт или уметь: *Sé nadar. ¿Sabes dónde vive?* *Conocer* — быть знакомым с человеком, местом: *Conozco Madrid. Conozco a Ana* (перед человеком — *a*).
+== EX
+i: Yo ___ la cena. {hacer} = hago
+i: Yo ___ de casa a las ocho. {salir} = salgo
+i: Yo no ___ a nadie aquí. {conocer} = conozco
+i: ¿Qué ___ tú? {decir} = dices
+i: Ella ___ dos hijos. {tener} = tiene
+i: ¿Vosotros ___ mañana? {venir} = venís
+i: Yo ___ al trabajo en coche. {ir} = voy
+i: ¿Me ___ (tú)? Te llamo desde el tren. {oír} = oyes
+i: Yo ___ la televisión por la noche. {ver} = veo
+i: Ellos ___ una casa nueva. {construir} = construyen
+c: Yo no ___ nadar. | conozco | *sé | sabo
+c: ¿___ a mi hermana? | Sabes | *Conoces
+c: Yo ___ las gafas en la mesa. | pono | *pongo | pone
+t: Я не знаю, где он живёт. = No sé dónde vive. / Yo no sé dónde vive.
+t: Я вожу машину очень хорошо. = Conduzco muy bien. / Yo conduzco muy bien.
+== TEST
+i: Yo ___ dinero en el banco. {tener} = tengo
+i: Yo ___ el vino. {traer} = traigo
+i: Nosotros ___ al cine. {ir} = vamos
+i: Yo ___ textos del ruso al español. {traducir} = traduzco
+i: Ella siempre ___ la verdad. {decir} = dice
+c: ¿___ dónde está la estación? | Conoces | *Sabes
+c: Yo ___ Barcelona muy bien. | sé | *conozco
+i: Yo te ___ un regalo. {dar} = doy

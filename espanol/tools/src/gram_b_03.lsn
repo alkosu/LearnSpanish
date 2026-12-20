@@ -1,0 +1,329 @@
+@id g-b-19
+@level B1
+@title Oraciones coordinadas: copulativas, adversativas y disyuntivas
+@ru Сочинительные предложения: y, ni, pero, sino, o
+# Соединительные: y, e, ni
+- *y* → *e* перед *i-/hi-*: *padre e hijo, español e inglés* (но *agua y hielo* — дифтонг *hie*).
+- *ni … ni* — ни… ни: *No tengo ni tiempo ni dinero. Ni lo sé ni me importa.*
+# Противительные: pero, sino, sin embargo, aunque
+- *pero* — но, однако: *Es caro, pero me gusta.*
+- *sino* — «а» после отрицания (исправление): *No es ruso, sino ucraniano.* С глаголом — *sino que*: *No lo compró, sino que lo alquiló.*
+- *sin embargo, no obstante* — тем не менее (часто после точки): *Estudió mucho. Sin embargo, suspendió.*
+- *aunque* + индикатив (известный факт) — хотя: *Aunque llueve, salimos.*
+! *No … pero* ≠ *no … sino*: *No es caro, pero es bueno* (не дорогой, но хороший) / *No es caro, sino barato* (не дорогой, а дешёвый).
+# Разделительные: o, u
+*o* → *u* перед *o-/ho-*: *siete u ocho, mujer u hombre*. Между цифрами *o* без ударения: *3 o 4*.
+*o … o* — либо… либо: *O vienes ahora o me voy.*
+== EX
+c: Hablo ruso ___ inglés. | y | *e
+c: ¿Quieres siete ___ ocho? | o | *u
+c: No es mi hermano, ___ mi primo. | pero | *sino
+c: Es un piso pequeño, ___ muy luminoso. | sino | *pero
+c: No tengo ___ hermanos ___ hermanas. | o / o | *ni / ni | no / ni
+c: No lo vendió, ___ lo regaló. | sino | *sino que
+c: Estudió mucho. ___ , no aprobó. | Sino | *Sin embargo | Pero que
+c: ___ te gusta, no te lo compro. | Pero | *Aunque
+c: Agua ___ hielo. | e | *y || Перед *hie-* (дифтонг) — *y*.
+i: madre ___ hija = e
+i: uno ___ otro = u
+g: No vivimos en el centro, [sino] en las afueras; es lejos, [pero] tranquilo.
+t: У меня нет ни времени, ни денег. = No tengo ni tiempo ni dinero.
+t: Это не его машина, а его брата. = No es su coche, sino el de su hermano.
+== TEST
+c: Geografía ___ historia. | y | *e
+c: ¿Mujer ___ hombre? | o | *u
+c: No quiero té, ___ café. | pero | *sino
+c: Es caro, ___ vale la pena. | sino | *pero
+c: ___ come ___ deja comer. | No / no | *Ni / ni
+t: Либо ты учишься, либо работаешь. = O estudias o trabajas.
+
+@id g-b-20
+@level B1
+@title Oraciones temporales con indicativo e infinitivo
+@ru Придаточные времени с индикативом и инфинитивом
+# Союзы
+*cuando* (когда), *mientras* (пока), *antes de* (до), *después de* (после), *al* + инф. (при, когда), *siempre que* (каждый раз, когда), *desde que* (с тех пор как), *hasta que* (пока не), *en cuanto / tan pronto como* (как только).
+# Индикатив
+Действие в настоящем (привычка) или прошлом — индикатив:
+> Cuando llego a casa, me ducho. | Когда прихожу домой, принимаю душ.
+> Cuando era niño, vivía en Moscú. | Когда я был ребёнком, жил в Москве.
+> Desde que vivo aquí, estoy más tranquilo. | С тех пор как живу здесь, я спокойнее.
+! О будущем после *cuando* — **субхунтив**, не футуро: *Cuando llegue, te llamo* (подробно — в уроке 27). Нельзя «cuando llegaré».
+# Инфинитив
+При одинаковом подлежащем — *antes de / después de / hasta / al* + инфинитив:
+> Antes de salir, cierra la ventana. | Перед уходом закрой окно.
+> Después de comer, siempre duermo la siesta. | После обеда всегда сплю.
+> Al llegar, vi que la puerta estaba abierta. | Придя, я увидел, что дверь открыта.
+*Mientras* + индикатив: *Mientras cocino, escucho música.*
+*Hace … que* / *desde hace*: *Hace dos años que vivo aquí = Vivo aquí desde hace dos años.*
+== EX
+c: ___ salir, apaga la luz. | Antes que | *Antes de | Antes
+c: ___ comer, damos un paseo. | Después | *Después de | Desde
+c: ___ entrar, saludó a todos. | En | *Al | Cuando
+c: Cuando ___ joven, jugaba al fútbol. | fui | *era
+c: Cuando ___ a casa, ceno. (обычно) | llegaré | *llego | llegue
+c: ___ vivo en España, hablo mejor español. | Hasta que | *Desde que | Antes de
+c: Esperé ___ terminó la película. | hasta | *hasta que | antes de
+c: ___ trabajo, escucho la radio. | Al | *Mientras | Hasta
+i: Vivo aquí desde ___ tres años. = hace
+i: ___ dos años que estudio español. = Hace
+c: Siempre que ___ a Madrid, visito el Prado. | iré | *voy
+g: [Antes de] acostarme leo un poco, y [cuando] me despierto tomo café.
+t: Перед сном я читаю. = Antes de dormir, leo. / Antes de acostarme, leo. / Leo antes de dormir.
+t: Я живу здесь уже три года. = Vivo aquí desde hace tres años. / Hace tres años que vivo aquí. / Llevo tres años viviendo aquí.
+== TEST
+c: Después ___ trabajar, voy al gimnasio. | que | *de
+c: ___ abrir la puerta, vi a mi hermano. | En | *Al
+c: Desde que ___ aquí, soy feliz. | viva | *vivo
+c: Mientras ___ , mi hijo hacía los deberes. | cociné | *cocinaba
+c: No me fui hasta que ___ el jefe. | llegue | *llegó
+t: Когда я был молодым, я много путешествовал. = Cuando era joven, viajaba mucho.
+
+@id g-b-21
+@level B1
+@title Oraciones causales
+@ru Придаточные причины: porque, como, ya que, es que…
+# Союзы
+- *porque* — потому что (после главного): *No voy porque estoy enfermo.*
+- *como* — так как (в начале предложения!): *Como estoy enfermo, no voy.*
+- *ya que, puesto que, dado que* — поскольку (книжн.): *Ya que estás aquí, ayúdame.*
+- *es que* — дело в том, что (оправдание): *No puedo ir. Es que tengo trabajo.*
+- *por* + инф./сущ.: *Lo multaron por aparcar mal. Por el tráfico, llegué tarde.*
+- *a causa de, debido a* + сущ.: *Cerraron la playa a causa del temporal.*
+- *gracias a* (позитивно) / *por culpa de* (негативно): *Gracias a ti, lo conseguí. Por culpa de la lluvia, no salimos.*
+> Como no tenía dinero, no compré nada. | Поскольку у меня не было денег, я ничего не купил.
+> ¿Por qué no viniste? — Porque estaba cansado. | Почему ты не пришёл? — Потому что устал.
+! *Como* (причина) — всегда в начале: *Como llueve, no salimos.* В середине — *porque*.
+*Por qué* (вопрос), *porque* (ответ), *el porqué* (причина, сущ.), *por que* (= по которому — редко).
+== EX
+c: ___ hace frío, me quedo en casa. | Porque | *Como
+c: Me quedo en casa ___ hace frío. | como | *porque
+c: ¿Por qué no comes? — ___ no tengo hambre. | Por qué | *Porque | Como
+c: No puedo quedar, ___ tengo un examen mañana. | como | *es que
+c: Lo despidieron ___ llegar siempre tarde. | porque | *por
+c: Cancelaron el vuelo ___ la niebla. | porque | *a causa de
+c: ___ mi vecino, encontré trabajo. | Por culpa de | *Gracias a
+c: Perdimos el tren ___ tráfico. | gracias al | *por culpa del
+c: ___ estás en la cocina, prepara café. | Porque | *Ya que
+i: No entiendo el ___ de su decisión. (причину) = porqué
+g: [Como] no había autobuses, fuimos andando, y llegamos tarde [por culpa de] la lluvia.
+t: Поскольку у меня нет машины, я езжу на автобусе. = Como no tengo coche, voy en autobús.
+t: Почему ты не позвонил? = ¿Por qué no llamaste? / ¿Por qué no me llamaste? / ¿Por qué no has llamado?
+== TEST
+c: ___ no sabía la dirección, llamé a Juan. | Porque | *Como
+c: Llegué tarde ___ el tráfico. | porque | *por
+c: No te lo dije ___ no quería preocuparte. | como | *porque
+c: ___ ti, he aprobado el examen. | Por culpa de | *Gracias a
+c: — ¿No vienes? — No... ___ estoy muy cansado. | como | *es que
+t: Благодаря тебе я нашёл квартиру. = Gracias a ti, encontré piso. / Gracias a ti he encontrado piso. / Gracias a ti encontré un piso.
+
+@id g-b-22
+@level B1
+@title Oraciones condicionales con si
+@ru Условные предложения с si (реальное условие)
+# Si + настоящее
+| условие (si +) | результат |
+| presente | presente: *Si llueve, no salgo.* |
+| presente | futuro: *Si tengo tiempo, iré.* |
+| presente | imperativo: *Si ves a Ana, salúdala.* |
+| presente | ir a + inf.: *Si no estudias, vas a suspender.* |
+> Si quieres, te llevo al aeropuerto. | Если хочешь, отвезу тебя в аэропорт.
+> Si llegas antes, llámame. | Если приедешь раньше, позвони мне.
+! После *si* (условие) **нельзя** будущее время и презенте субхунтиво: *Si tendré…*, *Si tenga…* — ошибка. Правильно: *Si tengo…*
+# Si + прошедшее (реальное прошлое)
+*Si ayer no viniste, fue porque no quisiste.* — индикатив, говорим о фактах.
+# Другие значения si
+*si* без ударения — «если, ли»: *No sé si viene.* *sí* с ударением — «да», «себя»: *Dijo que sí. Habla de sí mismo.*
+Условие с *en caso de (que)*, *siempre que*, *a no ser que* требует субхунтива — B2.
+== EX
+c: Si ___ tiempo, iré al cine. | tendré | *tengo | tenga
+c: Si llueve, no ___ a la playa. | iríamos | *iremos | fuéramos
+c: Si ves a Pedro, ___ recuerdos. | le das | *dale | darle
+c: Si no comes, ___ hambre. | tienes que | *vas a tener | tendrías
+c: No sé ___ puedo ir. | sí | *si
+c: Me dijo que ___ . (что да) | si | *sí
+i: Si (tú) ___ cansado, descansa. {estar} = estás
+i: Si (nosotros) ___ el tren de las ocho, llegaremos a tiempo. {coger} = cogemos
+i: Si me ___ (tú) mañana, te lo cuento. {llamar} = llamas
+i: Si no ___ (vosotros) prisa, quedaos a cenar. {tener} = tenéis
+g: Si [quieres], mañana te [ayudo] con la mudanza.
+t: Если пойдёт дождь, мы останемся дома. = Si llueve, nos quedaremos en casa. / Si llueve, nos quedamos en casa.
+t: Если увидишь Анну, скажи ей позвонить мне. = Si ves a Ana, dile que me llame.
+== TEST
+c: Si ___ el autobús, llegaré tarde. | perderé | *pierdo | pierda
+c: Si tienes frío, ___ la ventana. | cerrarías | *cierra | cierras que
+i: Si (yo) ___ dinero, compraré un coche. {ahorrar} = ahorro
+c: Si no ___ , no aprobarás. | estudiarás | *estudias
+c: Pregúntale ___ quiere venir. | sí | *si
+t: Если хочешь, я тебя отвезу. = Si quieres, te llevo. / Si quieres, te llevaré.
+
+@id g-b-23
+@level B1
+@title La expresión de la consecuencia
+@ru Выражение следствия: así que, por eso, tan… que
+# Союзы и выражения
+- *así que* — так что: *Estaba cansado, así que me acosté pronto.*
+- *por eso / por lo tanto / por consiguiente / en consecuencia* — поэтому (последние два — книжные): *No tenía coche; por eso iba en bici.*
+- *entonces* — тогда, значит: *¿No vienes? Entonces voy solo.*
+- *de modo que, de manera que* — так что.
+- *tan* + прилаг./нареч. + *que*: *Estaba tan cansado que me dormí en el sofá.*
+- *tanto, -a, -os, -as* + сущ. + *que*: *Había tanta gente que no pudimos entrar.*
+- глагол + *tanto que*: *Comió tanto que le dolía el estómago.*
+- *tal(es)* + сущ. + *que*: *Hacía tal calor que no podíamos dormir.*
+- *pues* (= значит, так что, в начале реплики): *Pues vamos.*
+> Llovía muchísimo, así que nos quedamos en el hotel. | Шёл сильный дождь, так что мы остались в отеле.
+> El piso era tan caro que no lo compramos. | Квартира была такой дорогой, что мы её не купили.
+! *Tan* — перед прилагательным/наречием; *tanto* — перед существительным (согласуется) или после глагола.
+== EX
+c: No tenía hambre, ___ no cené. | porque | *así que
+c: Estaba ___ cansado que me dormí. | tanto | *tan
+c: Había ___ gente que no cabíamos. | tan | *tanta | tanto
+c: Habló ___ que se quedó sin voz. | tan | *tanto
+c: Hacía ___ frío que no salimos. | tan | *tanto
+c: Se ha roto el coche; ___ iré en autobús. | porque | *por eso
+c: ¿No te gusta? ___ no lo compres. | Porque | *Entonces
+c: Hacía ___ calor que no dormimos. | tan | *tal
+i: Corría ___ rápido que nadie lo alcanzaba. = tan
+i: Tengo ___ trabajo que no puedo salir. = tanto
+g: Era [tan] tarde que no había metro, [así que] cogimos un taxi.
+t: Я устал, поэтому иду спать. = Estoy cansado, por eso me voy a dormir. / Estoy cansado, así que me voy a dormir.
+t: Было так жарко, что мы не могли спать. = Hacía tanto calor que no podíamos dormir. / Hacía tal calor que no podíamos dormir.
+== TEST
+c: Es ___ simpático que todos lo quieren. | tanto | *tan
+c: Comí ___ que me dolía la barriga. | tan | *tanto
+c: Tiene ___ libros que no le caben en casa. | tan | *tantos
+c: No hay leche, ___ compra cuando salgas. | porque | *así que
+c: Había ___ ruido que no oíamos nada. | tan | *tanto
+t: Было так много людей, что мы ушли. = Había tanta gente que nos fuimos.
+
+@id g-b-24
+@level B1
+@title Presente de subjuntivo I: verbos regulares. Deseo y sentimiento
+@ru Субхунтиво I: правильные глаголы. Желание и чувства
+= conj subj: hablar comer vivir
+@drill subj: hablar trabajar estudiar llamar comer beber leer aprender vivir escribir abrir recibir llegar buscar empezar
+# Образование
+От формы *yo* настоящего без *-o* + «обратные» окончания:
+- *-ar* → *-e, -es, -e, -emos, -éis, -en*
+- *-er/-ir* → *-a, -as, -a, -amos, -áis, -an*
+Орфография: *buscar → busque, llegar → llegue, empezar → empiece, coger → coja*.
+# Желание: querer, desear, esperar, preferir + que
+- одно подлежащее → инфинитив: *Quiero viajar.*
+- разные подлежащие → *que* + субхунтиво: *Quiero que viajes conmigo.*
+> Espero que te guste el regalo. | Надеюсь, тебе понравится подарок.
+> Prefiero que me llames por la tarde. | Предпочитаю, чтобы ты звонил мне вечером.
+# Пожелания
+*¡Que + subj.!*: *¡Que aproveche! ¡Que lo pases bien! ¡Que te mejores!* — *Ojalá (que)* + subj.: *¡Ojalá llueva!*
+# Чувства: me gusta / me molesta / me alegra / me da miedo / siento + que
+*Me alegra que estés aquí. Me molesta que hables tan alto. Siento que no puedas venir.*
+! Одно лицо — инфинитив: *Me alegra verte* (меня радует, что я тебя вижу).
+== EX
+i: Quiero que (tú) ___ conmigo. {hablar} = hables
+i: Espero que (vosotros) ___ bien. {comer} = comáis
+i: Mis padres quieren que (yo) ___ con ellos. {vivir} = viva
+i: Ojalá ___ (nosotros) el partido. {ganar} = ganemos
+i: Me molesta que la gente ___ basura en la playa. {tirar} = tire
+i: Prefiero que me lo ___ (tú) por correo. {mandar} = mandes
+i: Siento que no te ___ el trabajo. {gustar} = guste
+i: ¡Que ___ (tú) buen viaje! {disfrutar} = disfrutes
+c: Quiero ___ un piso con terraza. | que alquile | *alquilar || Одно подлежащее — инфинитив.
+c: Quiero que mi hijo ___ música. | estudia | *estudie | estudiar
+c: Me alegra que ___ aquí. | estás | *estés
+c: Espero que me ___ pronto. | escribes | *escribas | escribirás
+c: Necesito que me ___ . (помочь) | ayudas | *ayudes
+g: Mi madre quiere que [llamemos] más a menudo y espera que [visitemos] pronto Moscú.
+t: Надеюсь, тебе понравится. = Espero que te guste.
+t: Хочу, чтобы ты учил испанский. = Quiero que estudies español. / Quiero que aprendas español.
+== TEST
+i: Deseo que (tú) ___ mucha suerte. {encontrar} = encuentres
+i: Ojalá no ___ mañana. {llover} = llueva
+i: Me encanta que mis hijos ___ juntos. {jugar} = jueguen
+c: Prefiero ___ en casa. | que me quede | *quedarme
+c: No quiero que ___ tarde. | llegas | *llegues
+c: Me alegro de que ___ bien. | estás | *estés
+t: Хорошего тебе отдыха! = ¡Que descanses! / ¡Que pases unas buenas vacaciones! / ¡Que tengas buenas vacaciones!
+
+@id g-b-25
+@level B1
+@title Presente de subjuntivo II: irregulares. La duda
+@ru Субхунтиво II: неправильные глаголы. Сомнение
+= conj subj: tener hacer ir ser
+@drill subj: tener hacer poner salir decir venir traer conocer conducir ser ir estar dar saber haber ver caber pensar volver poder pedir dormir sentir seguir jugar
+# Неправильные
+- от неправильной формы *yo*: *tengo → tenga, hago → haga, pongo → ponga, salgo → salga, digo → diga, vengo → venga, traigo → traiga, conozco → conozca, conduzco → conduzca, veo → vea*.
+- полностью неправильные: *ser → sea, ir → vaya, estar → esté, dar → dé, saber → sepa, haber → haya*.
+- чередование: *-ar/-er* как в презенте (*piense, vuelva, pensemos, volvamos*); *-ir* — особое в *nosotros/vosotros*: *pedir → pidamos, dormir → durmamos, sentir → sintamos*.
+# Сомнение и вероятность
+- *no creo / no pienso / no me parece / dudo que* + **субхунтиво**: *No creo que venga.*
+- *creo / pienso / me parece / estoy seguro de que* + **индикатив**: *Creo que viene.*
+- *quizá(s), tal vez, probablemente, posiblemente* — индикатив или субхунтиво (сомнение сильнее с субхунтивом): *Quizás llueva / Quizás llueve.*
+- *a lo mejor* — только индикатив: *A lo mejor llueve.*
+> No creo que sea tan difícil. | Не думаю, что это так трудно.
+> Creo que es verdad. | Думаю, это правда.
+> Dudo que lleguen a tiempo. | Сомневаюсь, что они успеют.
+== EX
+i: Espero que (tú) ___ razón. {tener} = tengas
+i: No creo que ___ (él) la verdad. {decir} = diga
+i: Dudo que (ellos) ___ a tiempo. {venir} = vengan
+i: Ojalá (tú) ___ feliz. {ser} = seas
+i: Quiero que (vosotros) ___ al médico. {ir} = vayáis
+i: No creo que ___ (haber) problemas. = haya
+i: Espero que (nosotros) ___ bien esta noche. {dormir} = durmamos
+i: Es posible que no lo ___ (él). {saber} = sepa
+c: Creo que ___ razón. | tengas | *tienes
+c: No creo que ___ razón. | tienes | *tengas
+c: A lo mejor ___ mañana. | venga | *viene
+c: Estoy seguro de que ___ bien. | salga | *saldrá
+c: No me parece que ___ una buena idea. | es | *sea
+g: No pienso que [sea] caro; creo que [es] un buen precio.
+t: Не думаю, что он придёт. = No creo que venga.
+t: Сомневаюсь, что это правда. = Dudo que sea verdad.
+== TEST
+i: No creo que (tú) ___ hacerlo solo. {poder} = puedas
+i: Espero que ___ (vosotros) cuidado. {tener} = tengáis
+i: Dudo que ___ en casa. (él, estar) = esté
+c: Pienso que ___ un error. | sea | *es
+c: No pienso que ___ un error. | es | *sea
+c: A lo mejor ___ al cine. | vayamos | *vamos
+t: Надеюсь, ты знаешь, что делаешь. = Espero que sepas lo que haces.
+
+@id g-b-26
+@level B1
+@title Presente de subjuntivo III: construcciones impersonales
+@ru Субхунтиво III: безличные конструкции (es importante que…)
+@drill subj: tener hacer poner salir decir venir ser ir estar dar saber haber ver llegar buscar empezar pensar volver poder pedir dormir
+# Оценка + que + субхунтиво
+*Es + прилагательное/сущ. + que* + субхунтиво: *es importante, necesario, mejor, normal, lógico, posible, imposible, probable, raro, una pena, una lástima…*
+> Es importante que llegues a tiempo. | Важно, чтобы ты пришёл вовремя.
+> Es una pena que no puedas venir. | Жаль, что ты не можешь прийти.
+> Es normal que estés nervioso. | Нормально, что ты нервничаешь.
+Без конкретного лица — инфинитив: *Es importante llegar a tiempo.*
+# Истинность + que + индикатив
+*Es verdad / cierto / evidente / obvio / está claro que* + **индикатив**: *Es verdad que hace frío.*
+В отрицании — субхунтиво: *No es verdad que haga frío.*
+! *Es obvio que* → индикатив; *No es obvio que* → субхунтиво.
+# Другие безличные
+*hace falta que, conviene que, vale la pena que, basta con que* + субхунтиво: *Hace falta que me ayudes.*
+== EX
+i: Es importante que (tú) ___ mucha agua. {beber} = bebas
+i: Es necesario que (nosotros) ___ antes. {salir} = salgamos
+i: Es una pena que no ___ (vosotros) venir. {poder} = podáis
+i: Es posible que ___ (llover) mañana. = llueva
+i: Hace falta que me ___ (tú) con la mudanza. {ayudar} = ayudes
+i: Es mejor que ___ (usted) un taxi. {coger} = coja
+c: Es verdad que ___ caro. | sea | *es
+c: No es verdad que ___ caro. | es | *sea
+c: Es evidente que ___ cansado. | estés | *estás
+c: Es importante ___ los dientes cada día. | que lavas | *lavarse || Без конкретного лица — инфинитив.
+c: Es normal que los niños ___ miedo. | tienen | *tengan
+c: Está claro que no ___ venir. | quiera | *quiere
+g: Es lógico que [estés] cansado, pero es necesario que [termines] hoy.
+t: Важно, чтобы ты пришёл вовремя. = Es importante que llegues a tiempo. / Es importante que vengas a tiempo.
+t: Жаль, что ты не можешь прийти. = Es una pena que no puedas venir. / Es una lástima que no puedas venir.
+== TEST
+i: Es raro que no ___ (él) llamado. (haber) = haya
+i: Es imposible que (ellos) ___ a tiempo. {llegar} = lleguen
+c: Es cierto que ___ mucho. | trabaje | *trabaja
+c: No es cierto que ___ mucho. | trabaja | *trabaje
+c: Es necesario ___ el pasaporte. | que llevas | *llevar
+t: Нужно, чтобы ты мне помог. = Hace falta que me ayudes. / Es necesario que me ayudes. / Necesito que me ayudes.

@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Build vocab JSON from .voc sources and assemble data/course.json.
+.voc format:
+  @id v-b1-25 / @level B1 / @title ... / @ru ...
+  es | ru | example (optional) | note (optional)
+Adjectives can be written as 'nuevo, -a' ; alternatives 'aceituna / oliva'.
+"""
+import json, re, sys, pathlib
+
+APP = pathlib.Path(sys.argv[1])
+SRC = pathlib.Path(sys.argv[2])
+
+def parse_voc(text, src):
+    units = []; cur = None
+    for ln, raw in enumerate(text.split('\n'), 1):
+        line = raw.strip()
+        if not line or line.startswith('//'): continue
+        if line.startswith('@id '):
+            cur = {'id': line[4:].strip(), 'words': []}; units.append(cur); continue
+        if line.startswith('@'):
+            k, v = line[1:].split(' ', 1); cur['titleRu' if k == 'ru' else k] = v.strip(); continue
+        parts = [p.strip() for p in line.split(' | ')]
+        if len(parts) < 2 or not parts[0] or not parts[1]:
+            raise ValueError(f'{src}:{ln}: bad word line: {line}')
+        w = {'es': parts[0], 'ru': parts[1]}
+        if len(parts) > 2 and parts[2]: w['ex'] = parts[2]
+        if len(parts) > 3 and parts[3]: w['note'] = parts[3]
+        alt = []
+        if re.match(r'^(el|la|los|las) .+, (el|la|los|las) .+$', w['es']):  # el casero, la casera
+            for part in w['es'].split(', '):
+                alt += [part, re.sub(r'^(el|la|los|las)\s+', '', part)]
+        base = re.sub(r'^(el|la|los|las)\s+', '', w['es'])
+        m = None if alt else re.match(r'^(.+?),\s*-?([a-záéíóú]+)$', base)
+        if m:  # nuevo, -a  /  trabajador, -a / actor, actriz
+            masc = m.group(1); suf = m.group(2)
+            fem = suf if len(suf) > 3 else (masc[:-1] + suf if masc.endswith('o') else masc + suf)
+            alt += [masc, fem]
+        if ' / ' in base:
+            alt += [a.strip() for a in base.split(' / ')]
+        if alt: w['alt'] = alt
+        cur['words'].append(w)
+    return units
+
+course_units = []
+vocab_units = {}
+for f in sorted(SRC.glob('*.voc')):
+    for u in parse_voc(f.read_text(encoding='utf-8'), f):
+        ids = [w['es'] for w in u['words']]
+        dup = {x for x in ids if ids.count(x) > 1}
+        if dup: print('WARN duplicate words in', u['id'], dup)
+        (APP / 'data/vocab' / (u['id'] + '.json')).write_text(json.dumps(u, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        vocab_units[u['id']] = u
+
+lessons = json.load(open(APP / 'data/lessons/_index.json'))
+order = json.load(open(SRC / 'order.json'))  # list of unit ids in course order
+L = {l['id']: l for l in lessons}
+for uid in order:
+    if uid in L:
+        l = L[uid]; course_units.append({'id': uid, 'kind': 'grammar', 'level': l['level'], 'title': l['title'], 'titleRu': l.get('titleRu', ''), 'file': 'lessons/' + uid + '.json'})
+    elif uid in vocab_units:
+        v = vocab_units[uid]; course_units.append({'id': uid, 'kind': 'vocab', 'level': v['level'], 'title': v['title'], 'titleRu': v.get('titleRu', ''), 'file': 'vocab/' + uid + '.json', 'n': len(v['words'])})
+    else:
+        print('WARN missing unit', uid)
+missing = (set(L) | set(vocab_units)) - set(order)
+if missing: print('WARN not in order:', sorted(missing))
+
+verb_sets = json.load(open(SRC / 'verbsets.json'))
+course = {'version': 1, 'units': course_units, 'verbSets': verb_sets['sets'], 'verbSetNames': verb_sets['names']}
+(APP / 'data/course.json').write_text(json.dumps(course, ensure_ascii=False, indent=0), encoding='utf-8')
+g = sum(1 for u in course_units if u['kind'] == 'grammar'); v = sum(1 for u in course_units if u['kind'] == 'vocab')
+nw = sum(len(vocab_units[u['id']]['words']) for u in course_units if u['kind'] == 'vocab')
+print(f'course: {len(course_units)} units ({g} grammar, {v} vocab, {nw} words)')

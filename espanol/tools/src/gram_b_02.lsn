@@ -1,0 +1,391 @@
+@id g-b-10
+@level B1
+@title Los adverbios
+@ru Наречия: место, время, образ действия, отрицание, сомнение
+# Место
+*aquí / ahí / allí*; *cerca, lejos, arriba, abajo, dentro, fuera, delante, detrás, enfrente, alrededor, encima, debajo*.
+! *Adelante / atrás* — с глаголами движения: *Ve adelante. Da un paso atrás.* *Delante / detrás* — местоположение.
+# Время
+*ya, todavía / aún, enseguida, pronto, tarde, temprano, entonces, luego, mientras, antes, después, últimamente, recientemente, a menudo, de repente*.
+*Ya no* — больше не: *Ya no vivo allí.* *Todavía no* — ещё не: *Todavía no he terminado.*
+*Aún* (= todavía) с ударением; *aun* (= даже) без: *Aun así, iré.*
+# Образ действия
+*-mente*: *rápidamente, perfectamente, claramente*; *así, bien, mal, despacio, deprisa, de prisa, a gusto, a propósito, sin querer*.
+# Утверждение, отрицание, сомнение
+*sí, también, claro, por supuesto, desde luego*; *no, tampoco, nunca, jamás*; *quizá(s), tal vez, a lo mejor, probablemente, posiblemente*.
+! *A lo mejor* + индикатив: *A lo mejor viene.* *Quizás / tal vez* — с индикативом или субхунтивом (B1: *quizás venga*).
+# Количество
+*muy, mucho, poco, bastante, demasiado, casi, apenas, más, menos, tan, tanto, medio*: *Estoy medio dormido.*
+== EX
+c: ¿Has comido ___ ? — Sí, hace un rato. | todavía | *ya
+c: ___ no fumo: lo dejé hace un año. | Todavía | *Ya
+c: ¿Vives ___ con tus padres? — Sí, todavía. | ya | *aún
+c: El ascensor no funciona, sube por la escalera ___ . | delante | *arriba | encima
+c: Lo hizo ___ : no quería romperlo. | a propósito | *sin querer
+c: No me gusta el fútbol. — A mí ___ . | también | *tampoco
+c: ___ llueve mañana. | Quizá llovería | *A lo mejor | Tal vez lloverá mucho
+c: Habla ___ , no te entiendo. | deprisa | *despacio
+i: perfecto → ___ = perfectamente
+i: Estoy ___ dormido. (наполовину) = medio
+i: No lo he visto ___ . (никогда в жизни, jamás) = jamás / nunca
+g: [Últimamente] trabajo mucho; [apenas] tengo tiempo para descansar.
+t: Я больше не живу в Москве. = Ya no vivo en Moscú.
+t: Возможно, он придёт завтра. = A lo mejor viene mañana. / Quizás venga mañana. / Tal vez venga mañana.
+== TEST
+c: ___ no he terminado el informe. | Ya | *Todavía
+c: Lo siento, lo hice ___ . | a propósito | *sin querer
+c: Tampoco me gusta. — A mí ___ . | también | *tampoco
+i: claro → ___ = claramente
+c: Da un paso ___ , por favor. | detrás | *atrás
+t: Я почти закончил. = Casi he terminado. / Casi termino. / Ya casi he terminado.
+
+@id g-b-11
+@level B1
+@title Las preposiciones
+@ru Предлоги: por и para, a, en, de, desde, hasta, entre, sobre…
+# Por
+- причина: *Lo hago por ti. Gracias por venir. Por el tráfico llegué tarde.*
+- место «по, через»: *Paseo por la playa. Pasamos por Valencia.*
+- приблизительное время: *por la mañana, por Navidad, por aquí*.
+- средство: *por teléfono, por correo*.
+- обмен, цена: *Lo compré por 50 euros.*
+- агент в пассиве: *escrito por Cervantes*.
+- *por + инф.* — ещё не сделано: *la casa está por limpiar*.
+# Para
+- цель: *Estudio para aprobar. Ahorro para comprar un piso.*
+- адресат: *Es para ti.*
+- направление: *Salgo para Madrid.*
+- срок: *Para el lunes.*
+- мнение: *Para mí, es caro.*
+- сравнение: *Para ser extranjero, habla muy bien.*
+# Другие
+- *a*: направление, время, способ (*a mano, a pie*), расстояние (*a 5 km*), цена за единицу (*a 2 euros el kilo*).
+- *en*: место, транспорт, время (*en verano*), длительность (*Lo hago en una hora* — за час).
+- *desde … hasta*, *de … a*: *desde las nueve hasta las cinco*.
+- *hacia*: направление, приблизительное время (*hacia las ocho*).
+- *sobre*: на, о (тема), около (*sobre las tres*).
+- *entre*: между, среди; *entre todos* (совместно).
+- *según*: согласно; *según tú* — по-твоему.
+- *sin, contra, tras, mediante, durante*.
+== EX
+c: Gracias ___ todo. | para | *por
+c: Este regalo es ___ tu madre. | por | *para
+c: Ahorro ___ comprar una casa. | por | *para
+c: Paseamos ___ el puerto. | para | *por
+c: Compré el coche ___ 3.000 euros. | para | *por
+c: Tengo que terminarlo ___ el viernes. | por | *para
+c: ___ ser ruso, hablas muy bien español. | Por | *Para
+c: La novela fue escrita ___ Cervantes. | para | *por
+c: Lo hice ___ ti, porque te quiero. | para | *por
+c: Las naranjas están ___ un euro el kilo. | por | *a
+c: Torrevieja está ___ 50 km de Alicante. | en | *a
+c: Llegaré ___ las ocho, más o menos. | hasta | *hacia
+c: Hago el ejercicio ___ diez minutos. | por | *en
+i: El libro trata ___ la Guerra Civil. (о) = sobre / de
+g: Trabajo [desde] las nueve [hasta] las seis, y vuelvo a casa [por] la playa.
+t: По-моему, это слишком дорого. = Para mí, es demasiado caro. / Para mí es demasiado caro.
+t: Я поговорю с ним по телефону. = Hablaré con él por teléfono.
+== TEST
+c: Salimos ___ Valencia a las nueve. | por | *para
+c: Te llamo ___ teléfono. | para | *por
+c: Estudio español ___ trabajar aquí. | por | *para
+c: Me castigaron ___ llegar tarde. | para | *por
+c: Lo terminamos ___ dos horas. | por | *en
+c: La reunión es ___ las diez, aproximadamente. | a | *sobre
+t: Спасибо за помощь. = Gracias por tu ayuda. / Gracias por la ayuda. / Gracias por su ayuda.
+
+@id g-b-12
+@level B1
+@title Pretérito indefinido irregular
+@ru Indefinido: неправильные глаголы
+@drill indef: tener estar andar poder poner saber caber haber querer hacer venir decir traer conducir traducir producir ser ir dar ver pedir sentir dormir morir leer oír construir caer preferir
+= conj indef: tener hacer decir pedir dormir
+# Сильные основы (без ударения в окончаниях)
+*-e, -iste, -o, -imos, -isteis, -ieron*
+| u | tener → tuve, estar → estuve, andar → anduve, poder → pude, poner → puse, saber → supe, caber → cupe, haber → hubo |
+| i | querer → quise, hacer → hice (hizo), venir → vine |
+| j | decir → dije, traer → traje, conducir → conduje, traducir → traduje, producir → produje — 3 л. мн. ч. *-eron*: *dijeron, trajeron* |
+# Чередование в 3-м лице (-ir)
+- e → i: *pedir → pidió, pidieron; sentir → sintió; preferir → prefirió; repetir, servir, seguir, vestir*
+- o → u: *dormir → durmió, durmieron; morir → murió*
+# Гласная + -er/-ir → y
+*leer → leyó, leyeron; oír → oyó; caer → cayó; creer → creyó; construir → construyó; huir → huyó*
+# Ser / ir, dar, ver
+*fui, fuiste, fue, fuimos, fuisteis, fueron*; *di, diste, dio*; *vi, viste, vio*.
+! Значения: *conocer* в indefinido — «познакомиться»: *Conocí a mi mujer en 2010.* *Saber* — «узнать»: *Lo supe ayer.* *Poder* — «суметь», *no querer* — «отказаться».
+== EX
+i: El año pasado ___ (nosotros) en Granada. {estar} = estuvimos
+i: ¿Dónde ___ (tú) las llaves? {poner} = pusiste
+i: Mis padres ___ un regalo. {traer} = trajeron
+i: Ella no ___ venir a la boda. {querer} = quiso
+i: ¿Qué ___ el médico? {decir} = dijo
+i: Ayer ___ (yo) por la autopista. {conducir} = conduje
+i: El camarero nos ___ la cena. {servir} = sirvió
+i: Mi abuelo ___ en 1995. {morir} = murió
+i: Los niños ___ muy bien anoche. {dormir} = durmieron
+i: Ella ___ el libro en dos días. {leer} = leyó
+i: ¿___ (vosotros) la noticia? {oír} = Oísteis
+c: ___ a mi mujer en una fiesta. | Conocía | *Conocí | Conozco || *Conocer* в indefinido — «познакомиться».
+c: Ayer ___ que vendes el piso. | sabía | *supe | sé || «Узнал».
+c: No ___ hacerlo a tiempo. | podía | *pude | pudí
+g: El sábado [hubo] una fiesta en casa de Juan; [vinieron] muchos amigos y [hicimos] una paella.
+t: Он не захотел прийти. = No quiso venir.
+t: Что вы сделали вчера? = ¿Qué hicisteis ayer? / ¿Qué hicieron ayer?
+== TEST
+i: Yo ___ el texto al ruso. {traducir} = traduje
+i: ¿Quién ___ la carta? {traer} = trajo
+i: Ellos ___ pescado. {pedir} = pidieron
+i: Nosotros ___ toda la noche. {andar} = anduvimos
+i: El edificio se ___ en 1950. {construir} = construyó
+c: El niño se ___ de la bici. | caió | *cayó | cayo
+t: Где ты был вчера? = ¿Dónde estuviste ayer? / ¿Dónde fuiste ayer?
+
+@id g-b-13
+@level B1
+@title Pretérito imperfecto de indicativo
+@ru Imperfecto: описание, привычки, фон; противопоставление с indefinido
+@drill imperf: hablar trabajar estar vivir tener querer poder saber ser ir ver hacer haber
+# Повторение форм
+*-aba, -abas…*; *-ía, -ías…*; неправильные *ser (era), ir (iba), ver (veía)*.
+# Употребление
+- описание в прошлом: *Hacía sol. El hotel era antiguo.*
+- привычки: *Antes iba al trabajo en metro.*
+- действие в процессе (фон): *Cuando llegaste, yo dormía.*
+- вежливость: *Quería pedirle un favor.* (Я хотел бы…)
+- косвенная речь: *Dijo que estaba cansado.*
+# Imperfecto и indefinido вместе
+- *imperfecto* — декорации, что было «в процессе»; *indefinido* — событие, которое произошло.
+> Estaba en la ducha cuando sonó el teléfono. | Я был в душе, когда зазвонил телефон.
+> Mientras cocinaba, escuchaba la radio. | Пока готовил, слушал радио (оба фона).
+> Ayer llovió todo el día. | Вчера весь день шёл дождь (законченный период — indefinido).
+! Длительность в рамках закрытого периода — *indefinido*: *Viví en Moscú diez años.* Привычка без ограничения — *imperfecto*: *Vivía en Moscú y trabajaba en un banco.*
+Глаголы с разным смыслом: *Sabía la verdad* (знал) / *Supe la verdad* (узнал); *Conocía a Ana* (был знаком) / *Conocí a Ana* (познакомился); *Tenía que ir* (должен был — неизвестно, пошёл ли) / *Tuve que ir* (пришлось пойти).
+== EX
+c: Cuando ___ pequeño, vivía en un pueblo. | fui | *era
+c: ___ la cena cuando llegó mi marido. | Preparé | *Preparaba
+c: Ayer ___ al cine con unos amigos. | iba | *fui
+c: De joven ___ al baloncesto todos los sábados. | jugué | *jugaba
+c: ___ diez años en Moscú, luego nos mudamos. | Vivíamos | *Vivimos || Закрытый период — indefinido.
+c: Buenos días, ___ hablar con el director. | quiero que | *quería
+c: No ___ que estabas enfermo. Lo siento. | supe | *sabía
+c: Mientras yo ___ , mi hijo jugaba. | trabajé | *trabajaba
+i: Antes la gente ___ más cartas. {escribir} = escribía
+i: Eran las doce cuando ___ (nosotros) a casa. {llegar} = llegamos
+i: Mi abuela ___ muy guapa de joven. {ser} = era
+g: [Hacía] mucho calor y la playa [estaba] llena, así que [decidimos] volver a casa.
+t: Когда я пришёл, они ужинали. = Cuando llegué, estaban cenando. / Cuando llegué, cenaban.
+t: Я должен был работать, но заболел. = Tenía que trabajar, pero me puse enfermo. / Tenía que trabajar, pero me enfermé.
+== TEST
+c: Cuando ___ el accidente, llovía. | ocurría | *ocurrió
+c: Antes ___ mucho, ahora ya no. | fumé | *fumaba
+c: Ayer ___ tres horas en el gimnasio. | estaba | *estuve
+c: ___ a Ana el año pasado en un curso. | Conocía | *Conocí
+i: La casa ___ un jardín enorme. {tener} = tenía
+t: Пока я спал, позвонил телефон. = Mientras dormía, sonó el teléfono.
+
+@id g-b-14
+@level B1
+@title Pretérito perfecto de indicativo
+@ru Perfecto: употребление и противопоставление с indefinido
+@drill perf: hablar hacer ver escribir decir poner volver abrir romper descubrir resolver morir cubrir
+# Повторение
+*he, has, ha, hemos, habéis, han* + причастие. Неправильные: *abierto, cubierto, dicho, escrito, hecho, muerto, puesto, resuelto, roto, visto, vuelto, descubierto, devuelto, satisfecho*.
+# Когда perfecto
+- период, который ещё не закончился: *hoy, esta semana, este mes, este año, en mi vida*;
+- недавнее прошлое: *hace un rato, hace poco* (в Испании): *Hace un rato he visto a tu hermano*;
+- жизненный опыт без даты: *¿Has estado en Cuba? Nunca he probado el pulpo.*
+- *ya / todavía no / aún no / alguna vez / nunca*.
+# Когда indefinido
+Закрытый период: *ayer, anoche, el año pasado, en 2010, hace dos años, aquel día*.
+> Este año he viajado poco, pero el año pasado viajé mucho. | В этом году я мало путешествовал, а в прошлом — много.
+! В Латинской Америке и на Канарах indefinido часто употребляется и там, где в Испании — perfecto: *Hoy fui al médico.* В Испании: *Hoy he ido al médico.*
+Причастие в perfecto не изменяется: *Las he visto* (не «vistas»). Но как прилагательное согласуется: *La puerta está abierta.*
+== EX
+c: Hoy ___ muy temprano. | me levanté | *me he levantado
+c: El lunes pasado ___ a la playa. | hemos ido | *fuimos
+c: ¿___ alguna vez en Rusia? | Estuviste | *Has estado
+c: Este fin de semana ___ mucho. | descansé | *he descansado
+c: En 2019 ___ mi primer libro. | he publicado | *publiqué
+i: Todavía no ___ (yo) el problema. {resolver} = he resuelto
+i: ¿Quién ___ la tele? {encender} = ha encendido
+i: Los niños ___ el jarrón. {romper} = han roto
+i: Nunca ___ (nosotros) a nadie. {mentir} = hemos mentido
+i: Ya ___ (yo) de mis vacaciones. {volver} = he vuelto
+c: Las cartas, ¿las has ___ ? | escritas | *escrito
+c: Hace un rato ___ a tu hermano en el súper. | *he visto | veía || В Испании — *he visto*; *vi* тоже возможно.
+g: Este mes [he trabajado] mucho; el mes pasado [trabajé] menos.
+t: Ты уже видел новую квартиру? = ¿Ya has visto el piso nuevo? / ¿Has visto ya el piso nuevo?
+t: Я никогда не пробовал осьминога. = Nunca he probado el pulpo.
+== TEST
+c: Esta mañana ___ tarde al trabajo. | llegué | *he llegado
+c: Ayer ___ tarde al trabajo. | he llegado | *llegué
+i: ¿Qué te ___ el médico? (сегодня) {decir} = ha dicho
+i: Ellos ___ la casa de blanco. {pintar} = han pintado
+c: ¿Has ___ el correo? | abrido | *abierto
+t: Я ещё не закончил. = Todavía no he terminado. / Aún no he terminado.
+
+@id g-b-15
+@level B1
+@title Pretérito pluscuamperfecto de indicativo
+@ru Плюсквамперфект: había hecho
+@drill plus: hablar comer salir hacer ver escribir decir poner volver abrir romper ir
+# Образование
+*había, habías, había, habíamos, habíais, habían* + причастие.
+= conj plus: llegar salir
+# Употребление
+Действие, которое произошло **раньше** другого прошлого действия.
+> Cuando llegué a la estación, el tren ya había salido. | Когда я пришёл на вокзал, поезд уже ушёл.
+> Nunca había visto el mar antes de aquel viaje. | До той поездки я никогда не видел моря.
+> Me dijo que había terminado el trabajo. | Он сказал, что закончил работу.
+- с *ya, todavía no, nunca, antes*: *Todavía no había empezado.*
+- в косвенной речи вместо *indefinido/perfecto*: *«He comido» → Dijo que había comido.*
+- вежливое предложение/извинение: *Había pensado que podíamos…*
+! Порядок событий: *indefinido* — позднее событие, *pluscuamperfecto* — более раннее.
+== EX
+i: Cuando llegamos, la película ya ___ . {empezar} = había empezado
+i: Antes de este viaje, yo nunca ___ en avión. {volar} = había volado
+i: Me dijo que ya ___ (él) la cena. {hacer} = había hecho
+i: ¿___ (tú) estado antes en Toledo? {haber} = Habías
+i: Llamé a Ana, pero ya ___ (ella). {salir} = había salido
+i: Nosotros no ___ el examen todavía. {terminar} = habíamos terminado
+c: Cuando llegó la policía, el ladrón ya ___ . | escapó | *se había escapado | se ha escapado
+c: Me di cuenta de que ___ las llaves en casa. | dejé | *había dejado | he dejado
+c: Dijo: «He perdido el tren». → Dijo que ___ el tren. | perdió | *había perdido | perdía
+c: No sabía que ___ casado. (раньше женился) | te casaste | *te habías casado
+g: Cuando [llegué] a casa, mis hijos ya [habían cenado] y se [habían acostado].
+t: Я никогда не видел такого красивого города. = Nunca había visto una ciudad tan bonita.
+t: Когда мы пришли, концерт уже закончился. = Cuando llegamos, el concierto ya había terminado. / Cuando llegamos, el concierto ya había acabado.
+== TEST
+i: Cuando sonó la alarma, yo ya me ___ . {despertar} = había despertado
+i: No pude entrar porque ___ (yo) las llaves. {perder} = había perdido
+c: Dijo que nunca ___ en España. | estuvo | *había estado
+i: Ellos ya ___ cuando llegamos. {irse} = se habían ido
+c: ___ pensado invitarte a cenar. (вежливо) | He | *Había | Hube
+t: Он сказал, что уже поел. = Dijo que ya había comido.
+
+@id g-b-16
+@level B1
+@title Futuro simple: regular e irregular
+@ru Простое будущее: употребление, включая предположение
+@drill fut: hablar comer vivir tener poner salir venir poder saber haber caber querer hacer decir valer
+# Повторение
+Инфинитив + *-é, -ás, -á, -emos, -éis, -án*. Неправильные: *tendr-, pondr-, saldr-, vendr-, valdr-, podr-, sabr-, habr-, cabr-, querr-, har-, dir-*. Производные так же: *mantendré, propondré, deshará*.
+# Употребление
+- будущее действие, прогноз: *El año que viene abriremos otra tienda.*
+- обещание: *Te lo devolveré mañana.*
+- **предположение о настоящем**: *¿Dónde está Juan? — Estará en el trabajo* (наверное). *Tendrá unos 40 años.*
+- условие: *Si me llamas, iré.*
+- приказ (категорично): *Harás los deberes antes de salir.*
+- уступка: *Será muy listo, pero no sabe trabajar en equipo* (может, он и умный, но…).
+# Futuro perfecto (знакомство)
+*habré, habrás… + причастие* — действие закончится к моменту в будущем или предположение о прошлом: *A las ocho ya habré terminado. ¿Habrá llegado ya?*
+> ¿Qué hora es? — No sé, serán las cinco. | Который час? — Не знаю, около пяти.
+== EX
+i: Mañana ___ (nosotros) el contrato. {firmar} = firmaremos
+i: ¿___ (tú) a mi cumpleaños? {venir} = Vendrás
+i: No sé si ___ (yo) tiempo. {tener} = tendré
+i: ¿Cuánto ___ este coche? {valer} = valdrá
+i: Te ___ (yo) un secreto. {decir} = diré
+i: El año que viene ___ (haber) elecciones. = habrá
+i: Mis padres ___ en julio. {salir} = saldrán
+c: Llaman a la puerta. ___ el cartero. | Es | *Será | Fue || Предположение о настоящем.
+c: No contesta. ___ durmiendo. | Está | *Estará
+c: ___ muy rico, pero no es feliz. | Es | *Será || Уступка: «может, он и богат, но…».
+c: A las diez ya ___ el informe. | terminaré | *habré terminado
+c: Si llueve, ___ en casa. | quedaremos | *nos quedaremos | nos quedaríamos
+g: — ¿Cuántos años [tendrá] tu jefe? — No sé, [tendrá] unos cincuenta.
+t: Наверное, он уже дома. = Ya estará en casa. / Estará ya en casa.
+t: Я тебе позвоню, когда приеду. = Te llamaré cuando llegue.
+== TEST
+i: ¿Dónde ___ (tú) el sofá? {poner} = pondrás
+i: Nosotros no ___ en el coche. {caber} = cabremos
+c: ¿Qué hora es? — ___ las tres. | Son seguro | *Serán
+i: El médico ___ a las cinco. {venir} = vendrá
+c: Para el lunes ya ___ la mudanza. | haremos | *habremos hecho
+t: Сколько ему лет? — Наверное, тридцать. = ¿Cuántos años tiene? — Tendrá treinta.
+
+@id g-b-17
+@level B1
+@title Condicional simple: regular e irregular
+@ru Простое условное наклонение
+= conj cond: hablar comer vivir
+@drill cond: hablar comer vivir tener poner salir venir poder saber haber querer hacer decir gustar deber
+# Образование
+Инфинитив (или неправильная основа как у futuro) + *-ía, -ías, -ía, -íamos, -íais, -ían*: *hablaría, tendría, haría, diría, podría*.
+# Употребление
+- вежливая просьба: *¿Podría ayudarme? ¿Te importaría cerrar la ventana?*
+- желание: *Me gustaría vivir junto al mar.*
+- совет: *Yo que tú, hablaría con él. Deberías descansar.*
+- гипотеза: *En tu lugar, no lo haría.*
+- **предположение о прошлом**: *¿Qué hora era? — Serían las diez* (было, наверное, около десяти).
+- будущее в прошлом (косвенная речь): *Dijo que vendría* («Vendré» → *dijo que vendría*).
+> Me encantaría ir, pero no puedo. | С удовольствием пошёл бы, но не могу.
+> Yo que tú, compraría el piso. | На твоём месте я бы купил квартиру.
+== EX
+i: ¿___ (usted) repetir, por favor? {poder} = Podría
+i: Me ___ viajar a Japón. {gustar} = gustaría
+i: Yo que tú, no lo ___ . {hacer} = haría
+i: Dijo que ___ a las ocho. {venir} = vendría
+i: ¿Qué ___ (tú) en mi lugar? {decir} = dirías
+i: Tú ___ ir al médico. {deber} = deberías
+i: Nosotros ___ más tiempo, pero no tenemos dinero. {querer} = querríamos
+c: ¿Te ___ cerrar la puerta? | importa que | *importaría | importarás
+c: Ayer llegó tarde: ___ las once. | serán | *serían || Предположение о прошлом.
+c: Me prometió que me ___ . | llamará | *llamaría | llamaba
+c: Con más dinero, ___ un piso en el centro. | compraré | *compraría
+g: — ¿[Podrías] dejarme tu coche? — Me [gustaría], pero lo necesito hoy.
+t: На твоём месте я бы поговорил с ним. = Yo que tú, hablaría con él. / En tu lugar, hablaría con él.
+t: Мне хотелось бы жить у моря. = Me gustaría vivir cerca del mar. / Me gustaría vivir junto al mar.
+== TEST
+i: Yo no ___ eso. {decir} = diría
+i: ¿___ (vosotros) venir el sábado? {poder} = Podríais
+i: Me dijo que lo ___ (él) pronto. {saber} = sabría
+c: Cuando llegué, ___ las doce. | serán | *serían
+c: ___ mejor salir antes. (было бы лучше) | Será | *Sería
+t: Не могли бы вы мне помочь? = ¿Podría ayudarme? / ¿Podrían ayudarme? / ¿Me podría ayudar?
+
+@id g-b-18
+@level B1
+@title Imperativo afirmativo y negativo
+@ru Императив: утвердительный и отрицательный
+= conj impneg: hablar comer abrir
+@drill imp,impneg: hablar comer abrir cerrar volver pedir hacer poner salir tener venir decir ir ser
+@drill imp: sentarse levantarse ponerse irse callarse
+# Отрицательный императив
+Все формы = презенте субхунтиво: *no hables, no comas, no abras; no hable usted; no habléis; no hablen*.
+| | afirmativo | negativo |
+| tú | habla / come / haz | no hables / no comas / no hagas |
+| vosotros | hablad / comed | no habléis / no comáis |
+| usted | hable / coma | no hable / no coma |
+| ustedes | hablen / coman | no hablen / no coman |
+# Неправильные tú (утверд.)
+*di, haz, ve, pon, sal, sé, ten, ven*. В отрицании — по субхунтиву: *no digas, no hagas, no vayas, no pongas, no salgas, no seas, no tengas, no vengas*.
+# Местоимения
+- утвердительный: в конце, слитно: *dímelo, siéntate, cómpralo*.
+- отрицательный: перед глаголом: *no me lo digas, no te sientes, no lo compres*.
+> No te preocupes, todo saldrá bien. | Не волнуйся, всё будет хорошо.
+> No me lo digas, ya lo sé. | Не говори, я уже знаю.
+! *Vosotros* + *os*: *sentaos, callaos*; *irse* → *idos* (разг. *iros*).
+== EX
+i: (tú, no hablar) ___ tan alto. = No hables
+i: (tú, no hacer) ___ ruido. = No hagas
+i: (tú, no ir) ___ solo. = No vayas
+i: (tú, no decir) ___ nada. = No digas
+i: (vosotros, no comer) ___ tanto. = No comáis
+i: (usted, no preocuparse) ___ . = No se preocupe
+i: (tú, no preocuparse) ___ . = No te preocupes
+c: (tú) Dímelo / ___ (отрицание) | No dímelo | *No me lo digas | No me lo dices
+c: (tú, sentarse) Por favor, ___ . | siéntase | *siéntate | te sientes
+c: (tú) No ___ esa chaqueta, es fea. | compra | *compres | compras
+c: (ustedes) No ___ en esta zona. | aparcan | *aparquen | aparquéis
+c: (vosotros, callarse) ¡___ ya! | Callados | *Callaos | Os calláis
+g: — ¿Abro la ventana? — No, no la [abras]; [ciérrala], hace frío.
+t: Не волнуйся! = ¡No te preocupes!
+t: Не говори мне этого. = No me lo digas.
+== TEST
+i: (tú, no salir) ___ esta noche. = No salgas
+i: (tú, no ser) ___ tonto. = No seas
+i: (usted, no fumar) ___ aquí. = No fume
+c: (tú) Ponte el abrigo / No ___ el abrigo. | ponte | *te pongas | pongas
+c: (vosotros) No ___ tarde. | volvéis | *volváis | volved
+t: Не уходи! = ¡No te vayas!

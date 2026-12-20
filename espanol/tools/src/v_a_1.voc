@@ -1,0 +1,341 @@
+@id v-a-01
+@level A1
+@title Saludos y presentaciones
+@ru Приветствия и знакомство
+hola | привет | Hola, ¿qué tal?
+adiós | до свидания, пока | Adiós, ¡hasta mañana!
+buenos días | доброе утро, добрый день | Buenos días, señora López.
+buenas tardes | добрый день (после обеда) | Buenas tardes, ¿en qué puedo ayudarle?
+buenas noches | добрый вечер; спокойной ночи | Buenas noches, me voy a dormir.
+¿cómo estás? | как дела? | Hola, Ana, ¿cómo estás?
+muy bien, gracias | очень хорошо, спасибо | —¿Qué tal? —Muy bien, gracias.
+muchas gracias | большое спасибо | Muchas gracias por todo.
+de nada | пожалуйста (в ответ на спасибо) | —Gracias. —De nada.
+por favor | пожалуйста (просьба) | Un café, por favor.
+perdón | извините, простите | Perdón, ¿dónde está el baño?
+disculpe | извините (вежливо, usted) | Disculpe, ¿tiene hora?
+encantado de conocerle | очень приятно с Вами познакомиться | Encantado de conocerle, señor Pérez.
+mucho gusto | очень приятно | —Te presento a mi mujer. —Mucho gusto.
+el gusto es mío | мне тоже очень приятно | —Encantada. —El gusto es mío.
+dar la mano | пожать руку | En una entrevista siempre damos la mano.
+dar un beso | поцеловать | En España nos damos dos besos.
+dar un abrazo | обнять | Le doy un abrazo a mi madre.
+hasta luego | до встречи, пока | Hasta luego, nos vemos mañana.
+presentar | представлять (знакомить) | Te presento a mi amigo Juan.
+
+@id v-a-02
+@level A1
+@title Países y nacionalidades
+@ru Страны и национальности
+España | Испания | Vivo en España desde 2022.
+español, -a | испанец, испанка; испанский | Mi vecino es español.
+México | Мексика | La capital de México es muy grande.
+mexicano, -a | мексиканец; мексиканский | La comida mexicana es picante.
+Argentina | Аргентина | Buenos Aires está en Argentina.
+argentino, -a | аргентинец; аргентинский | Messi es argentino.
+Colombia | Колумбия | Colombia produce mucho café.
+colombiano, -a | колумбиец; колумбийский | Mi profesora es colombiana.
+Venezuela | Венесуэла |
+venezolano, -a | венесуэлец; венесуэльский |
+Perú | Перу | Machu Picchu está en Perú.
+peruano, -a | перуанец; перуанский | La cocina peruana es famosa.
+Chile | Чили | Chile es un país muy largo.
+chileno, -a | чилиец; чилийский |
+Cuba | Куба | Cuba es una isla del Caribe.
+cubano, -a | кубинец; кубинский | Me gusta la música cubana.
+Bolivia | Боливия |
+boliviano, -a | боливиец; боливийский |
+Ecuador | Эквадор | Quito es la capital de Ecuador.
+ecuatoriano, -a | эквадорец; эквадорский |
+Uruguay | Уругвай |
+uruguayo, -a | уругваец; уругвайский |
+Paraguay | Парагвай |
+paraguayo, -a | парагваец; парагвайский |
+Guatemala | Гватемала |
+guatemalteco, -a | гватемалец; гватемальский |
+Honduras | Гондурас |
+hondureño, -a | гондурасец; гондурасский |
+El Salvador | Сальвадор |
+salvadoreño, -a | сальвадорец; сальвадорский |
+Nicaragua | Никарагуа |
+nicaragüense | никарагуанец; никарагуанский |
+Costa Rica | Коста-Рика |
+costarricense | костариканец; костариканский |
+Panamá | Панама |
+panameño, -a | панамец; панамский |
+la República Dominicana | Доминиканская Республика |
+dominicano, -a | доминиканец; доминиканский |
+Puerto Rico | Пуэрто-Рико |
+puertorriqueño, -a | пуэрториканец; пуэрториканский |
+Guinea Ecuatorial | Экваториальная Гвинея | En Guinea Ecuatorial se habla español.
+guineano, -a | гвинеец; гвинейский |
+Rusia | Россия | Soy de Rusia.
+ruso, -a | русский, россиянин; русский язык | Hablo ruso y un poco de español.
+
+@id v-a-03
+@level A1
+@title Los números
+@ru Числа
+cero | ноль | El número empieza por cero.
+uno | один | Tengo un hermano.
+dos | два | Tengo dos hijos.
+tres | три | Son las tres.
+cuatro | четыре |
+cinco | пять | Cinco euros, por favor.
+seis | шесть |
+siete | семь |
+ocho | восемь | Me levanto a las ocho.
+nueve | девять |
+diez | десять | Diez minutos más.
+once | одиннадцать |
+doce | двенадцать |
+trece | тринадцать |
+catorce | четырнадцать |
+quince | пятнадцать | Llego en quince minutos.
+dieciséis | шестнадцать |
+veinte | двадцать | Tengo veinte euros.
+veintiuno | двадцать один |
+treinta | тридцать |
+cuarenta | сорок |
+cincuenta | пятьдесят |
+sesenta | шестьдесят |
+setenta | семьдесят |
+ochenta | восемьдесят |
+noventa | девяносто |
+cien | сто | Cien gramos de jamón.
+quinientos | пятьсот |
+mil | тысяча | Mil gracias.
+un millón | миллион | Madrid tiene más de tres millones de habitantes.
+primero, -a | первый | Vivo en el primer piso.
+segundo, -a | второй | Es la segunda calle.
+tercero, -a | третий | El tercer día llovió.
+cuarto, -a | четвёртый |
+quinto, -a | пятый |
+décimo, -a | десятый |
+la mitad | половина | Come la mitad de la pizza.
+el número | номер, число | ¿Cuál es tu número de teléfono?
+
+@id v-a-04
+@level A1
+@title Días, meses y la hora
+@ru Дни недели, месяцы, время
+el lunes | понедельник | El lunes empiezo a trabajar.
+el martes | вторник |
+el miércoles | среда |
+el jueves | четверг |
+el viernes | пятница | Los viernes salgo con amigos.
+el sábado | суббота |
+el domingo | воскресенье | El domingo comemos en familia.
+el fin de semana | выходные | ¿Qué haces el fin de semana?
+enero | январь | En enero hace frío.
+febrero | февраль |
+marzo | март |
+abril | апрель |
+mayo | май |
+junio | июнь |
+julio | июль |
+agosto | август | En agosto hay muchos turistas.
+septiembre | сентябрь |
+octubre | октябрь |
+noviembre | ноябрь |
+diciembre | декабрь | Mi cumpleaños es en diciembre.
+la hora | час; время | ¿A qué hora empieza la clase?
+¿qué hora es? | который час? | Perdone, ¿qué hora es?
+el reloj | часы | Mi reloj va adelantado.
+de día | днём | De día hace calor.
+de noche | ночью | De noche la ciudad es tranquila.
+la zona horaria | часовой пояс | Moscú y Madrid tienen distinta zona horaria.
+el huso horario | часовой пояс | Hay dos horas de diferencia de huso horario.
+la fiesta | праздник; вечеринка | Mañana es fiesta.
+el día de fiesta | праздничный, выходной день | El 6 de enero es día de fiesta.
+celebrar | праздновать, отмечать | Celebramos mi cumpleaños en casa.
+el cumpleaños | день рождения | ¡Feliz cumpleaños!
+la semana | неделя | Voy al gimnasio tres veces a la semana.
+el mes | месяц | El mes que viene viajo a Rusia.
+el año | год | Llevo dos años en España.
+
+@id v-a-05
+@level A1
+@title En clase
+@ru На занятии: предметы и действия
+la academia | языковая школа, курсы | Estudio en una academia de idiomas.
+la clase | урок; класс | La clase empieza a las diez.
+el alumno, la alumna | ученик, ученица | Hay doce alumnos en mi clase.
+el profesor, la profesora | преподаватель | La profesora explica muy bien.
+el compañero, la compañera | одноклассник, коллега | Mi compañero es italiano.
+aprender | учить, учиться | Aprendo español todos los días.
+estudiar | учиться, учить (изучать) | Estudio por la tarde.
+entender | понимать | No entiendo la pregunta.
+comprender | понимать | ¿Comprendes la explicación?
+preguntar | спрашивать | Pregunto al profesor.
+escuchar | слушать | Escuchad el diálogo.
+escribir | писать | Escribe tu nombre aquí.
+dibujar | рисовать | Mi hijo dibuja muy bien.
+memorizar | запоминать | Memorizo diez palabras al día.
+practicar | практиковать | Practico la pronunciación.
+repasar | повторять (материал) | Repaso los verbos antes del examen.
+saber | знать | No sé la respuesta.
+el ejercicio | упражнение | Haz el ejercicio 3.
+la actividad | задание, деятельность | Hoy hacemos una actividad en parejas.
+los deberes | домашнее задание | Tengo muchos deberes.
+hacer los deberes | делать домашнее задание | Hago los deberes después de cenar.
+el examen | экзамен | Mañana tengo un examen.
+la prueba | тест, контрольная | La prueba es fácil.
+aprobar un examen | сдать экзамен | ¡He aprobado el examen!
+suspender un examen | провалить экзамен | Suspendí el examen de matemáticas.
+la nota | оценка; записка | Saqué buena nota.
+el error | ошибка | Es un error muy común.
+cometer un error | сделать ошибку | Todos cometemos errores.
+trabajar en grupo | работать в группе | Hoy trabajamos en grupo.
+el libro | книга, учебник | Abrid el libro por la página 20.
+el cuaderno | тетрадь | Escribo las palabras en el cuaderno.
+el diccionario | словарь | Busca la palabra en el diccionario.
+el bolígrafo | ручка | ¿Me dejas un bolígrafo?
+el lápiz | карандаш | Escribe con lápiz.
+la goma de borrar | ластик | No encuentro la goma de borrar.
+el sacapuntas | точилка | Necesito un sacapuntas.
+la hoja de papel | лист бумаги | Dame una hoja de papel.
+la pizarra | доска | El profesor escribe en la pizarra.
+la tiza | мел |
+el borrador | губка для доски; черновик | Limpia la pizarra con el borrador.
+borrar | стирать | Borra la frase.
+el mapa | карта | Mira el mapa de España.
+
+@id v-a-06
+@level A1
+@title La familia
+@ru Семья
+la familia | семья | Tengo una familia grande.
+el padre | отец | Mi padre es ingeniero.
+la madre | мать | Mi madre vive en Moscú.
+los padres | родители | Mis padres vienen en verano.
+papá | папа | Papá, ¿me ayudas?
+mamá | мама | Mamá cocina muy bien.
+el hijo, la hija | сын, дочь | Tengo un hijo de diez años.
+el hijo único, la hija única | единственный ребёнок | Mi hijo es hijo único.
+el hermano, la hermana | брат, сестра | Mi hermana es mayor que yo.
+el abuelo, la abuela | дедушка, бабушка | Mis abuelos viven en el campo.
+el nieto, la nieta | внук, внучка | La abuela juega con su nieta.
+el tío, la tía | дядя, тётя | Mi tío es médico.
+el primo, la prima | двоюродный брат, сестра | Mis primos viven en Valencia.
+el sobrino, la sobrina | племянник, племянница | Mi sobrina tiene cinco años.
+el cuñado, la cuñada | шурин, деверь; невестка, золовка | Mi cuñado es el marido de mi hermana.
+el yerno | зять (муж дочери) |
+la nuera | невестка (жена сына) |
+el marido | муж | Mi marido trabaja en un banco.
+la mujer | жена; женщина | Te presento a mi mujer.
+el esposo, la esposa | супруг, супруга | El esposo de Ana es simpático.
+el matrimonio | брак; супружеская пара | Son un matrimonio muy feliz.
+el ex marido | бывший муж |
+la ex mujer | бывшая жена |
+casado, -a | женатый, замужняя | Estoy casado desde 2010.
+soltero, -a | холостой, незамужняя | Mi hermano está soltero.
+divorciado, -a | разведённый | Mis padres están divorciados.
+separado, -a | живущий раздельно (в разводе) | Están separados desde hace un año.
+
+@id v-a-07
+@level A1
+@title Descripción física y colores
+@ru Внешность и цвета
+alto, -a | высокий | Mi hijo es muy alto.
+bajo, -a | низкий | Mi abuela es baja.
+bajito, -a | невысокий (ласк.) | Es bajito y moreno.
+delgado, -a | худой, стройный | Está muy delgada.
+gordo, -a | толстый | El gato está gordo.
+gordito, -a | полноватый (мягко) | Es un niño gordito.
+fuerte | сильный, крепкий | Es un hombre fuerte.
+guapo, -a | красивый | ¡Qué guapa estás!
+lindo, -a | милый, красивый (Лат. Ам.) | ¡Qué perro tan lindo!
+joven | молодой | Es una profesora joven.
+viejo, -a | старый | Es un coche viejo.
+moreno, -a | смуглый; темноволосый | Mi mujer es morena.
+rubio, -a | светловолосый | Su hija es rubia.
+calvo, -a | лысый | Mi padre es calvo.
+la barba | борода | Lleva barba.
+el bigote | усы | Mi abuelo tenía bigote.
+llevar gafas | носить очки | Llevo gafas para leer.
+el pelo largo | длинные волосы | Tiene el pelo largo.
+el pelo corto | короткие волосы |
+el pelo liso | прямые волосы |
+el pelo rizado | кудрявые волосы | Tiene el pelo rizado y negro.
+la peca | веснушка | Tiene pecas en la cara.
+blanco, -a | белый | Una camisa blanca.
+negro, -a | чёрный | Un coche negro.
+rojo, -a | красный | Un coche rojo.
+amarillo, -a | жёлтый | El sol es amarillo.
+azul | синий, голубой | El mar es azul.
+verde | зелёный | Tiene los ojos verdes.
+naranja | оранжевый | Una camiseta naranja.
+violeta | фиолетовый |
+gris | серый | Hoy el cielo está gris.
+marrón | коричневый | Zapatos marrones.
+rosa | розовый | Una flor rosa.
+
+@id v-a-08
+@level A1
+@title El carácter
+@ru Характер
+simpático, -a | приятный, симпатичный (по характеру) | Mi vecina es muy simpática.
+antipático, -a | неприятный | El camarero es antipático.
+amable | любезный, вежливый | Gracias, es usted muy amable.
+agradable | приятный | Es una persona muy agradable.
+alegre | весёлый | Es un chico alegre.
+abierto, -a | открытый, общительный | Mi mujer es muy abierta.
+sociable | общительный | Los españoles son sociables.
+tímido, -a | застенчивый | De niño era muy tímido.
+reservado, -a | сдержанный, замкнутый | Es reservado, habla poco.
+serio, -a | серьёзный | Mi jefe es muy serio.
+inteligente | умный | Es una niña muy inteligente.
+trabajador, -a | трудолюбивый | Mi padre es muy trabajador.
+ordenado, -a | аккуратный | Mi hijo no es nada ordenado.
+puntual | пунктуальный | Sé puntual, por favor.
+generoso, -a | щедрый | Mi abuelo es muy generoso.
+egoísta | эгоистичный | No seas egoísta.
+optimista | оптимистичный | Soy optimista.
+pesimista | пессимистичный |
+tranquilo, -a | спокойный | Es una persona tranquila.
+nervioso, -a | нервный | Estoy nervioso por el examen.
+sensible | чувствительный | Es muy sensible, llora con las películas.
+prudente | осторожный, благоразумный | Conduce, pero sé prudente.
+tolerante | терпимый | Hay que ser tolerante.
+maduro, -a | зрелый | Es muy maduro para su edad.
+equilibrado, -a | уравновешенный | Es una persona equilibrada.
+capaz | способный | Eres capaz de todo.
+humano, -a | человечный | Es un médico muy humano.
+contento, -a | довольный | Estoy contento con mi trabajo.
+triste | грустный | ¿Por qué estás triste?
+preocupado, -a | обеспокоенный | Estoy preocupado por mi hijo.
+enfadado, -a | сердитый | Mi mujer está enfadada conmigo.
+tener buen humor | быть в хорошем настроении; иметь чувство юмора | Mi padre siempre tiene buen humor.
+tener mal humor | быть не в духе | Por las mañanas tengo mal humor.
+
+@id v-a-09
+@level A1
+@title Acciones cotidianas
+@ru Повседневные действия
+levantarse | вставать | Me levanto a las siete.
+ducharse | принимать душ | Me ducho por la mañana.
+desayunar | завтракать | Desayuno café con tostadas.
+ir a trabajar | идти на работу | Voy a trabajar en coche.
+trabajar | работать | Trabajo ocho horas al día.
+comer | есть; обедать | Comemos a las dos.
+estudiar | учиться | Estudio español por la noche.
+salir | выходить; гулять | Salgo de casa a las ocho.
+reunirse | встречаться, собираться | Nos reunimos los viernes.
+ir al gimnasio | ходить в спортзал | Voy al gimnasio tres días a la semana.
+el gimnasio | спортзал |
+hacer la compra | делать покупки (продукты) | Hago la compra los sábados.
+hacer la cama | заправлять кровать | Haz la cama antes de salir.
+sacar al perro | выгуливать собаку | Saco al perro por la noche.
+preparar la cena | готовить ужин | Mi marido prepara la cena.
+cenar | ужинать | Cenamos a las nueve.
+la cena | ужин | La cena está lista.
+ver la televisión | смотреть телевизор | Vemos la televisión después de cenar.
+escuchar música | слушать музыку | Escucho música en el coche.
+escuchar la radio | слушать радио |
+leer un libro | читать книгу | Leo un libro antes de dormir.
+leer una revista | читать журнал |
+acostarse | ложиться спать | Me acuesto a las once.
+por la mañana | утром | Por la mañana trabajo.
+por la tarde | днём, после обеда, вечером | Por la tarde voy a clase.
+por la noche | вечером, ночью | Por la noche leo.
